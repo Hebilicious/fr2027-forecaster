@@ -1,0 +1,120 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-28T23:18:16Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-28T22:41:08Z",
+      "title": "Jordan Bardella, présidentielle 2027: l'interview de Bernard Henri-Lévy, écrivain et philosophe",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-presidentielle-2027-l-interview-de-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280468.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "hollande",
+        "le_pen",
+        "melenchon",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-28T22:25:43Z",
+      "title": "Primaire de la droite et du centre: \"Gagner une primaire ça ne suffit pas\", explique Gérard Longuet, ancien ministre de la Défense",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-gagner-une-primaire-ca-ne-suffit-pas-explique-gerard-longuet-ancien-ministre-de-la-defense_VN-202611280462.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "retailleau",
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-28T22:21:53Z",
+      "title": "Manifestation contre le banquet du Canon français: les réactions de Jordan Bardella, Marine Le Pen, Bruno Retailleau et Éric Zemmour",
+      "url": "https://www.bfmtv.com/politique/video-manifestation-contre-le-banquet-du-canon-francais-les-reactions-de-jordan-bardella-marine-le-pen-bruno-retailleau-et-eric-zemmour_VN-202611280459.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
