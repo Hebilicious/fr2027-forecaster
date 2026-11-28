@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-28T20:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-11-28T19:48:51Z",
+      "title": "«Je ne veux pas vous entendre vous plaindre» : Marine Le Pen veut des jeunes militants «polis» et «optimistes»",
+      "url": "https://www.liberation.fr/politique/elections/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-veut-des-jeunes-militants-polis-et-optimistes-20261128_5ZWGJ3U5ANCYRPB7S5PMYF22K4/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-11-28T19:43:19Z",
+      "title": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "hollande",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-28T20:02:32Z",
+      "title": "Présidentielle 2027: \"Je préfère Raphaël Glucksmann à David Lisnard\", déclare Bernard Henri-Lévy, écrivain et philosophe",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-prefere-raphael-glucksmann-a-david-lisnard-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280427.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-28T19:55:16Z",
+      "title": "Propos antisémites attribués à Jordan Bardella: \"L'enquête est accablante\" pour le président du RN, déclare Bernard Henri-Lévy, écrivain et philosophe",
+      "url": "https://www.bfmtv.com/politique/video-propos-antisemites-attribues-a-jordan-bardella-l-enquete-est-accablante-pour-le-president-du-rn-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280426.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "hollande",
+        "le_pen",
+        "melenchon",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-28T19:26:15Z",
+      "title": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-alexis-corbiere-depute-l-apres-a-manuel-bompard-coordinateur-national-de-lfi-tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-ce-n-est-pas-serieux_VN-202611280414.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
