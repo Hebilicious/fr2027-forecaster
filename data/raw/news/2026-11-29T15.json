@@ -1,0 +1,124 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-29T15:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« On ne lâche pas assez les chevaux » : Marine Le Pen, une campagne présidentielle sans prise de risque",
+      "url": "https://www.leparisien.fr/elections/presidentielle/on-ne-lache-pas-assez-les-chevaux-marine-le-pen-une-campagne-presidentielle-sans-prise-de-risque-29-11-2026-KTFXBQHC7VFSTKZ5XTVQ4RW44Y.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : imaginer un rapprochement de David Lisnard et Marine Le Pen est « juste honteux », s’insurge Hervé Morin",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-imaginer-un-rapprochement-de-david-lisnard-et-marine-le-pen-est-juste-honteux-sinsurge-herve-morin-29-11-2026-AEB4GLOBLBBT7IGXZUN6XW3VQA.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Bérénice Bejo votera pour Raphaël Glucksmann, rencontré alors qu’il faisait « de la figuration » sur le tournage d’OSS 117",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-a-fait-de-la-figuration-sur-le-tournage-doss-117-en-2005-raconte-berenice-bejo-29-11-2026-T5WE6YAOI5C53JYUEUCXG5ZWKU.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-11-29T15:10:28Z",
+      "title": "Présidentielle 2027 : Le porte-parole du PS affirme que Glucksmann serait prêt à soutenir François Hollande",
+      "url": "https://www.20minutes.fr/politique/4266588-20261129-presidentielle-2027-porte-parole-ps-affirme-glucksmann-pret-soutenir-francois-hollande"
+    }
+  ],
+  "schema_version": "1.0"
+}
