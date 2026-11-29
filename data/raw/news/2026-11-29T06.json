@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-29T06:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-11-29T06:00:00Z",
+      "title": "Il bouscule le jeu politique bien huilé : David Lisnard, un espoir pour la droite",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/il-bouscule-le-jeu-politique-bien-huile-david-lisnard-un-espoir-pour-la-droite-20261129"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-11-29T05:54:01Z",
+      "title": "\"Echanges tronqués\", \"propos déformés\", \"méthodes staliniennes\"... On décrypte la défense de Jordan Bardella face aux accusations d'antisémitisme",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/echanges-tronques-propos-deformes-methodes-staliniennes-on-decrypte-la-defense-de-jordan-bardella-face-aux-accusations-d-antisemitisme_8304696.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T05:20:29Z",
+      "title": "Présidentielle 2027: face aux jeunes du RN, Marine Le Pen, candidate à l'élection présidentielle, lance: \"Je ne veux pas vous entendre vous plaindre\"",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-face-aux-jeunes-du-rn-marine-le-pen-candidate-a-l-election-presidentielle-lance-je-ne-veux-pas-vous-entendre-vous-plaindre_VN-202611290096.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T05:15:21Z",
+      "title": "Présidentielle 2027: la soirée de lancement du mouvement de jeunesse de Marine Le Pen perturbée par des militants antifascistes",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-perturbee-par-des-militants-antifascistes_VN-202611290094.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
