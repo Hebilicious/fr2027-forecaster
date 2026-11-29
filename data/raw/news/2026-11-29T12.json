@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-29T12:18:11Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T11:55:32Z",
+      "title": "\"Nous respectons la démocratie, nous serons en opposition républicaine\", répond Sébastien Chenu à l'hypothèse de la victoire de Jean-Luc Mélenchon en 2027",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-respectons-la-democratie-nous-serons-en-opposition-republicaine-repond-sebastien-chenu-a-l-hypothese-de-la-victoire-de-jean-luc-melenchon-en-2027_VN-202611290237.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T11:46:40Z",
+      "title": "\"Quand on veut rompre avec le macronisme, on ne fait pas de primaire avec des macronistes\", réagit Sébastien Chenu à la candidature à la présidentielle de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-on-veut-rompre-avec-le-macronisme-on-ne-fait-pas-de-primaire-avec-des-macronistes-reagit-sebastien-chenu-a-la-candidature-a-la-presidentielle-de-david-lisnard_VN-202611290232.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Écrits antisémites de Bardella : pour le patron du Crif, le RN « reste un parti refuge pour les identitaires »",
+      "url": "https://www.leparisien.fr/politique/ecrits-antisemites-de-bardella-pour-le-patron-du-crif-le-rn-reste-un-parti-refuge-pour-les-identitaires-29-11-2026-IPQCIB55NRHZXGLXFSCRFXNOJU.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
