@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-29T10:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T09:52:34Z",
+      "title": "Meeting du RN perturbé: \"On voit les prémices de ce conflit entre les deux extrêmes dans notre pays\", analyse Julien Cornillet, porte-parole de la campagne de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-on-voit-les-premices-de-ce-conflit-entre-les-deux-extremes-dans-notre-pays-analyse-julien-cornillet-porte-parole-de-la-campagne-de-gabriel-attal_VN-202611290195.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : Marine Le Pen attendue dans la Vienne, Teddy Riner va s'exprimer à 20 heures",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
+      "url": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
