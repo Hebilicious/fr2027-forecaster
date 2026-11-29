@@ -1,0 +1,105 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-29T18:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "riner"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-11-29T17:24:16Z",
+      "title": "Présidentielle 2027 : de Marine Le Pen à Teddy Riner, la « prime à l’inexpérience » ou quand n’avoir jamais gouverné devient un atout",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-de-marine-le-pen-a-teddy-riner-la-prime-a-l-inexperience-ou-quand-n-avoir-jamais-gouverne-devient-un-atout-20261129"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-11-29T17:08:01Z",
+      "title": "« La situation des agriculteurs ne vous intéresse pas ? » : Marine Le Pen au contact d’une France rurale acquise à sa cause",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/la-situation-des-agriculteurs-ne-vous-interesse-pas-marine-le-pen-au-contact-d-une-france-rurale-acquise-a-sa-cause-20261129"
+    }
+  ],
+  "schema_version": "1.0"
+}
