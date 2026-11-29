@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-29T17:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T16:45:10Z",
+      "title": "Dieynaba Diop, porte-parole du PS: \"Si François Hollande voulait être candidat, il aurait dû participer à la primaire\"",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-dieynaba-diop-porte-parole-du-ps-si-francois-hollande-voulait-etre-candidat-il-aurait-du-participer-a-la-primaire_VN-202611290336.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T16:37:58Z",
+      "title": "\"Édouard Philippe dit qu'il faut un rassemblement de la droite et du centre\", affirme Julie Boillot, porte-parole du candidat Horizons",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-dit-qu-il-faut-un-rassemblement-de-la-droite-et-du-centre-affirme-julie-boillot-porte-parole-du-candidat-horizons_VN-202611290335.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-29T16:32:52Z",
+      "title": "Jad Zahab, porte-parole de Gabriel Attal: \"Tous ceux qui refusent la primaire sont irresponsables\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jad-zahab-porte-parole-de-gabriel-attal-tous-ceux-qui-refusent-la-primaire-sont-irresponsables_VN-202611290332.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Apparemment, mon style ne plaît pas à certains » : Teddy Riner, une campagne contre vents et marées",
+      "url": "https://www.leparisien.fr/elections/presidentielle/apparemment-mon-style-ne-plait-pas-a-certains-teddy-riner-une-campagne-contre-vents-et-marees-29-11-2026-GWCY574LSJA7FDEYH7MRQ53UGE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
