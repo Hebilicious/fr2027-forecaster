@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-30T18:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-11-30T17:30:00Z",
+      "title": "Présidentielle 2027 : Gérard Larcher, inamovible figure de la conciliation pour une primaire de la droite et du centre",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-gerard-larcher-inamovible-figure-de-la-conciliation-pour-une-primaire-de-la-droite-et-du-centre-20261130"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-11-30T17:29:12Z",
+      "title": "Présidentielle 2027 : le responsable des parrainages dans l’équipe de Teddy Riner claque la porte",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-responsable-des-parrainages-dans-lequipe-de-teddy-riner-claque-la-porte-20261130_JVML7I6ED5A73NFFX2YAG5ELHQ/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« C’est Le Pen qui décidera » : le budget 2027 entre dans l’heure de vérité",
+      "url": "https://www.leparisien.fr/politique/cest-le-pen-qui-decidera-le-budget-2027-entre-dans-lheure-de-verite-30-11-2026-CDGA4M3RGNB27AS73OBSIPYKJ4.php"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« L’Ukraine a été une position très surprenante » : dans la difficulté, Teddy Riner perd plusieurs de ses soutiens",
+      "url": "https://www.leparisien.fr/elections/presidentielle/lukraine-a-ete-une-position-tres-surprenante-dans-la-difficulte-teddy-riner-perd-plusieurs-de-ses-soutiens-30-11-2026-35UEYUK5SVDEXEV2VSODNGBDFY.php"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-11-30T17:37:59Z",
+      "title": "Après le « traître à la nation » de Fabien Roussel au PDG Patrick Pouyanné, TotalEnergies se défend",
+      "url": "https://www.20minutes.fr/politique/4266978-20261130-apres-traitre-nation-fabien-roussel-pdg-patrick-pouyanne-totalenergies-defend"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-11-30T17:46:36Z",
+      "title": "« Le monde il est méchant »… En parlant comme un enfant, Teddy Riner veut-il se rapprocher des vraies gens ?",
+      "url": "https://www.20minutes.fr/politique/4266908-20261130-monde-mechant-parlant-comme-enfant-teddy-riner-veut-rapprocher-vraies-gens"
+    }
+  ],
+  "schema_version": "1.0"
+}
