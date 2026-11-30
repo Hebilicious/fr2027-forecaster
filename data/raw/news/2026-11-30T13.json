@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-30T13:18:09Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-11-29T19:17:57Z",
+      "title": "Nicolas Sarkozy ou la tentation de l’extrême droite",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-ou-la-tentation-de-lextreme-droite-20261129_Y7H2W7FSGFCRLOBBDZTJOKRTGI/"
+    },
+    {
+      "candidate_ids": [
+        "faure",
+        "hollande"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-11-30T13:05:02Z",
+      "title": "Présidentielle : Olivier Faure demande à François Hollande de préciser ses intentions",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-olivier-faure-demande-a-francois-hollande-de-preciser-ses-intentions_8306943.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T12:18:10Z",
+      "title": "Othman Nasrou, porte-parole de Bruno Retailleau: \"Je ne suis absolument pas favorable à ce qu'il puisse y avoir une alliance entre la droite et l'extrême droite dans notre pays\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
