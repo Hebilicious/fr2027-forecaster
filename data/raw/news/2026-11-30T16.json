@@ -1,0 +1,116 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-30T16:18:31Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-11-30T15:50:35Z",
+      "title": "Un dîner autour de Gérard Larcher pourra-t-il départager les candidats de la droite ?",
+      "url": "https://www.franceinfo.fr/elections/un-diner-autour-de-gerard-larcher-pourra-t-il-departager-les-candidats-de-la-droite_8307063.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T15:34:03Z",
+      "title": "Référendums \"réguliers\", soutien à l'Ukraine, vote à 16 ans... Les mesures phares du programme de Dominique de Villepin pour la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/referendums-reguliers-soutien-a-l-ukraine-vote-a-16-ans-les-mesures-phares-du-programme-de-dominique-de-villepin-pour-la-presidentielle_AN-202611300581.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Jean-Luc Mélenchon à plus de 50 % chez les 18-34 ans dans tous les scénarios testés, selon un sondage",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-a-plus-de-50-chez-les-18-34-ans-dans-tous-les-scenarios-testes-selon-un-sondage-30-11-2026-IXZNY6RKXZBD3GJDV44QAY6JMM.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
