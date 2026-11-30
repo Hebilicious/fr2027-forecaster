@@ -1,0 +1,158 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-30T17:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-11-30T16:47:55Z",
+      "title": "Présidentielle 2027 : le groupe Libertés, indépendants, outre-mer et territoires rattrapé par ses divisions à cinq mois du scrutin",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-groupe-libertes-independants-outre-mer-et-territoires-rattrape-par-ses-divisions-a-cinq-mois-du-scrutin_6816659_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-11-30T16:39:10Z",
+      "title": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
+      "url": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-11-30T16:50:52Z",
+      "title": "Le responsable des parrainages en faveur de la candidature de Teddy Riner quitte la campagne présidentielle du judoka",
+      "url": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T17:01:13Z",
+      "title": "Primaire de la droite et du centre: \"Si on veut refuser le second tour LFI/RN, il faut qu'on mette de côté nos egos\", lance Jad Zahab, porte-parole de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/video-primaire-de-la-droite-et-du-centre-si-on-veut-refuser-le-second-tour-lfi-rn-il-faut-qu-on-mette-de-cote-nos-egos-lance-jad-zahab-porte-parole-de-gabriel-attal_VN-202611300660.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T16:47:13Z",
+      "title": "Union des droites: \"On essaie de rassembler une majorité de français, on n’essaie pas de rassembler des partis politiques\", déclare Gaëtan Dussausaye, député RN",
+      "url": "https://www.bfmtv.com/politique/video-union-des-droites-on-essaie-de-rassembler-une-majorite-de-francais-on-n-essaie-pas-de-rassembler-des-partis-politiques-declare-gaetan-dussausaye-depute-rn_VN-202611300648.html"
+    },
+    {
+      "candidate_ids": [
+        "faure",
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : François Hollande représentant du PS ? Raphaël Glucksmann est « notre candidat », répond Olivier Faure",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-francois-hollande-representant-du-ps-raphael-glucksmann-est-notre-candidat-repond-olivier-faure-30-11-2026-62YWW7J26VEWROQ3F44GMWVZHE.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : le RN accuse David Lisnard « de propos misogynes et orduriers » après des anciens tweets visant Marine Le Pen",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-accuse-david-lisnard-de-propos-misogynes-et-orduriers-apres-des-anciens-tweets-visant-marine-le-pen-30-11-2026-53PBXNNMRRCFVILHBHI426MX5Q.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
