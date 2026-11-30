@@ -1,0 +1,20 @@
+{
+  "detected_at": "2026-11-30T01:18:24Z",
+  "flags": [
+    {
+      "candidate_id": "melenchon",
+      "date": "2026-11-30",
+      "detail": "support 0.28 [0.22, 0.35] in the drop to 2026-11-28T00:00:00Z → 0.12 [0.08, 0.17] in the drop to 2026-11-30T00:00:00Z",
+      "kind": "x_shift",
+      "score": -0.1638
+    },
+    {
+      "candidate_id": "riner",
+      "date": "2026-11-30",
+      "detail": "support 0.24 [0.18, 0.30] in the drop to 2026-11-28T00:00:00Z → 0.10 [0.06, 0.15] in the drop to 2026-11-30T00:00:00Z",
+      "kind": "x_shift",
+      "score": -0.1422
+    }
+  ],
+  "schema_version": "1.0"
+}
