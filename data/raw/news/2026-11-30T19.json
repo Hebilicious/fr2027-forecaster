@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-30T19:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-11-30T19:00:02Z",
+      "title": "François Hollande va-t-il être candidat ?",
+      "url": "https://www.franceinfo.fr/elections/francois-hollande-va-t-il-etre-candidat_8307237.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Il a cru qu’il allait y passer » : l’agresseur d’Éric Zemmour au meeting de Villepinte en 2021 condamné à huit mois ferme",
+      "url": "https://www.leparisien.fr/seine-saint-denis-93/il-a-cru-quil-allait-y-passer-lagresseur-deric-zemmour-au-meeting-de-villepinte-en-2021-condamne-a-huit-mois-ferme-30-11-2026-3NIQYFEZEJDHRL37SCTW6GT7KE.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-11-30T18:51:38Z",
+      "title": "Raphaël Glucksmann est apparu dans le film « OSS 117 », une image ressort",
+      "url": "https://www.20minutes.fr/arts-stars/cinema/4266994-20261130-raphael-glucksmann-apparu-film-oss-117-image-ressort"
+    }
+  ],
+  "schema_version": "1.0"
+}
