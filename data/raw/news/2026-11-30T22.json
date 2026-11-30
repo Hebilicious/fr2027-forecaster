@@ -1,0 +1,142 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-11-30T22:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-11-30T21:22:37Z",
+      "title": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T21:52:51Z",
+      "title": "Présidentielle: \"Ce sera le relèvement, le sursaut ou le chaos\", estime Bruno Retailleau, candidat \"Les Républicains\" à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-ce-sera-le-relevement-le-sursaut-ou-le-chaos-estime-bruno-retailleau-candidat-les-republicains-a-l-election-presidentielle_VN-202611300862.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T20:24:56Z",
+      "title": "Présidentielle 2027: Gérard Larcher réunit Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard ce soir afin de trancher pour un mode de départage",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-gerard-larcher-reunit-edouard-philippe-gabriel-attal-bruno-retailleau-et-david-lisnard-ce-soir-afin-de-trancher-pour-un-mode-de-departage_VN-202611300840.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-11-30T20:12:11Z",
+      "title": "Présidentielle: Édouard Philippe \"disposé\" à évoquer \"un système de départage\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-dispose-a-evoquer-un-systeme-de-departage_VN-202611300834.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Je soutiens cet accord et j’appelle les écologistes à le voter » : Marine Tondelier a topé avec LFI pour 2027",
+      "url": "https://www.leparisien.fr/elections/presidentielle/je-soutiens-cet-accord-et-jappelle-les-ecologistes-a-le-voter-marine-tondelier-a-tope-avec-lfi-pour-2027-30-11-2026-PKIKGTA7VVHRDAGJNEDYQSW4C4.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
