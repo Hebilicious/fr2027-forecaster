@@ -1,0 +1,234 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T09:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_maire"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-01T08:45:14Z",
+      "title": "Présidentielle 2027 : Bruno Le Maire annonce ne pas être candidat à l’élection",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T09:04:18Z",
+      "title": "\"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\" (Jordan Bardella)",
+      "url": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-jordan-bardella_8308251.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T08:45:23Z",
+      "title": "La droite au pouvoir en Espagne, Nicolas Sarkozy re condamné, Jean-Luc Mélenchon et l'étranger... Le \"8h30 franceinfo\" de Jean-Noël Barrot",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-droite-au-pouvoir-en-espagne-nicolas-sarkozy-re-condamne-jean-luc-melenchon-et-l-etranger-le-8h30-franceinfo-de-jean-noel-barrot_8285651.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T08:26:51Z",
+      "title": "EDITO. François Hollande et Nicolas Sarkozy, pas facile la vie d’un ex",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-francois-hollande-et-nicolas-sarkozy-pas-facile-la-vie-d-un-ex_8285666.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T09:01:13Z",
+      "title": "Présidentielle 2027 : \"Aucun candidat n'est en capacité de passer au second tour\", estime Agnès Pannier-Runacher à propos du bloc central et de la droite",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-01-decembre-2026_8291264.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T09:12:24Z",
+      "title": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Écologistes et La France insoumise \"respecte tout le monde\", salue Manuel Bompard",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T09:06:03Z",
+      "title": "Éric Ciotti juge \"un peu pathétique\" le dîner autour de Gérard Larcher entre les candidats de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/eric-ciotti-juge-un-peu-pathetique-le-diner-autour-de-gerard-larcher-entre-les-candidats-de-la-droite-et-du-centre_AV-202612010360.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T08:56:02Z",
+      "title": "Coalition gouvernementale, 95 circonscriptions, Ukraine... Que contient l'accord entre LFI et les Écologistes?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/coalition-gouvernementale-95-circonscriptions-ukraine-que-contient-l-accord-entre-lfi-et-les-ecologistes_AN-202612010347.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T08:51:27Z",
+      "title": "François Hollande \"abîme son camp\" et \"doit arrêter de semer la confusion partout\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/video-francois-hollande-abime-son-camp-et-doit-arreter-de-semer-la-confusion-partout-estime-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612010344.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T08:50:36Z",
+      "title": "\"Le Rassemblement national n'a absolument pas rompu avec l'antisémitisme\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/front-national/video-le-rassemblement-national-n-a-absolument-pas-rompu-avec-l-antisemitisme-estime-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612010342.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T08:48:37Z",
+      "title": "Yannick Jadot, soutien de Raphaël Glucksmann dénonce \"la dérive de Marine Tondelier et de la direction des Écologistes\" après l'accord avec Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-yannick-jadot-soutien-de-raphael-glucksmann-denonce-la-derive-de-marine-tondelier-et-de-la-direction-des-ecologistes-apres-l-accord-avec-jean-luc-melenchon_VN-202612010339.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T08:47:47Z",
+      "title": "\"Un sentiment de trahison\": Yannick Jadot, soutien de Raphaël Glucksmann, réagit à l'\"accord de coalition gouvernementale\" avec LFI annoncé par Marine Tondelier",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-un-sentiment-de-trahison-yannick-jadot-soutien-de-raphael-glucksmann-reagit-a-l-accord-de-coalition-gouvernementale-avec-lfi-annonce-par-marine-tondelier_VN-202612010337.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-01T09:02:05Z",
+      "title": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
+      "url": "https://www.20minutes.fr/politique/4267048-20261201-presidentielle-2027-maire-annule-visite-teddy-riner-cause-position-ukraine"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-01T04:42:13Z",
+      "title": "EN DIRECT Présidentielle 2027 : Un dîner chez Larcher infructueux, encore des défections dans l’équipe Riner…",
+      "url": "https://www.20minutes.fr/politique/4267027-20261201-direct-presidentielle-2027-diner-larcher-fait-avancer-question-departage-droite"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-01T08:25:50Z",
+      "title": "Primaire de la droite : « Les divergences demeurent », Gérard Larcher ne parvient pas à mettre d’accord Édouard Philippe et David Lisnard",
+      "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+    }
+  ],
+  "schema_version": "1.0"
+}
