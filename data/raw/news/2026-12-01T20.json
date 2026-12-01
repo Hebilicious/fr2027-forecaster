@@ -1,0 +1,163 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T20:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T20:03:52Z",
+      "title": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/presidentielle-2027-entre-les-generations-la-discorde-melenchon-20261201_OSINQ7OVRVBGZINB7E45V6QYNU/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T19:43:00Z",
+      "title": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
+      "url": "https://www.liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T19:35:00Z",
+      "title": "Présidentielle 2027 : une campagne marquée par une fracture générationnelle renforcée",
+      "url": "https://www.liberation.fr/politique/presidentielle-2027-une-campagne-marquee-par-une-fracture-generationnelle-renforcee-20261201_QF5TKWR2KBD77IIWHQHHTSUJEY/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T19:19:57Z",
+      "title": "Pour l’emporter au second tour, La France insoumise mise sur une stratégie de «conversion familiale»",
+      "url": "https://www.liberation.fr/politique/pour-lemporter-au-second-tour-la-france-insoumise-mise-sur-une-strategie-de-conversion-familiale-20261201_4AF7AINBV5DTJMIT7YOBOGADMU/"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T19:19:49Z",
+      "title": "«Quand les gens partent, ça ne se passe jamais bien» : Pierre-Edouard Stérin refuse de payer son ancien associé, François Durvye",
+      "url": "https://www.liberation.fr/politique/elections/quand-les-gens-partent-ca-ne-se-passe-jamais-bien-pierre-edouard-sterin-refuse-de-payer-son-ancien-associe-francois-durvye-20261201_MQFGSRSWMFBSLA5F5V5MEMIVVA/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T20:13:14Z",
+      "title": "Présidentielle 2027: David Lisnard, s’il était candidat unique de la droite et du centre, donné au second tour face à Marine Le Pen selon un dernier sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-david-lisnard-s-il-etait-candidat-unique-de-la-droite-et-du-centre-donne-au-second-tour-face-a-marine-le-pen-selon-un-dernier-sondage_VN-202612010889.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Primaire, débats, sondages et guerre de tweets : entre David Lisnard et Édouard Philippe, le duel se durcit",
+      "url": "https://www.leparisien.fr/elections/presidentielle/primaire-debats-sondages-et-guerre-de-tweets-entre-david-lisnard-et-edouard-philippe-le-duel-se-durcit-01-12-2026-WPFCRAONVNACVHRGRTH27OSZUY.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-01T20:02:58Z",
+      "title": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+      "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier"
+    }
+  ],
+  "schema_version": "1.0"
+}
