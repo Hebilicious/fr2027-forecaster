@@ -1,0 +1,283 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T18:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-01T17:35:41Z",
+      "title": "Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche",
+      "url": "https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-01T18:00:32Z",
+      "title": "Présidentielle 2027 : Marine Le Pen résiste malgré la dynamique de David Lisnard et la polémique Jordan Bardella",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-resiste-malgre-la-dynamique-de-david-lisnard-et-la-polemique-jordan-bardella-20261201"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-01T17:59:21Z",
+      "title": "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:54:45Z",
+      "title": "Accord entre les Écologistes et LFI: \"Nous sommes cohérents\" sur le nucléaire\", souligne Cyrielle Chatelain, députée Écologiste et Social",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-nous-sommes-coherents-sur-le-nucleaire-souligne-cyrielle-chatelain-deputee-ecologiste-et-social_VN-202612010802.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:47:26Z",
+      "title": "L'EFFET GRABLY - Accord entre les Écologistes et LFI: quand Marine Tondelier étrillait les propos de Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-accord-entre-les-ecologistes-et-lfi-quand-marine-tondelier-etrillait-les-propos-de-jean-luc-melenchon_VN-202612010792.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:44:46Z",
+      "title": "\"LE 20.27\" - Présidentielle: Yannick Jadot déplore l'accord de coalition entre les Écologistes et LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-20-27-presidentielle-yannick-jadot-deplore-l-accord-de-coalition-entre-les-ecologistes-et-lfi_VN-202612010788.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:28:01Z",
+      "title": "Budget 2027: \"Le gouvernement fait ce qu'il peut dans une situation abominable et sans majorité\", déclare Édouard Philippe",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-le-gouvernement-fait-ce-qu-il-peut-dans-une-situation-abominable-et-sans-majorite-declare-edouard-philippe_VN-202612010765.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:26:42Z",
+      "title": "Primaire de la droite et du centre: \"On a besoin de savoir si David Lisnard est d'accord avec les trois principes qu'a rappelé Édouard Philippe\", explique Nathalie Loiseau",
+      "url": "https://www.bfmtv.com/politique/video-primaire-de-la-droite-et-du-centre-on-a-besoin-de-savoir-si-david-lisnard-est-d-accord-avec-les-trois-principes-qu-a-rappele-edouard-philippe-explique-nathalie-loiseau_VN-202612010763.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:23:43Z",
+      "title": "Primaire de la droite et du centre: \"L'enjeu aujourd'hui ce n'est pas de montrer qu'on est des opposants politiques mais que nos opposants politiques premiers sont le RN et LFI\", rappelle Prisca Thevenot, soutien de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-l-enjeu-aujourd-hui-ce-n-est-pas-de-montrer-qu-on-est-des-opposants-politiques-mais-que-nos-opposants-politiques-premiers-sont-le-rn-et-lfi-rappelle-prisca-thevenot-soutien-de-gabriel-attal_VN-202612010760.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:21:42Z",
+      "title": "Primaire de la droite et du centre: \"Aujourd'hui quand on regarde comment se passent les débats, il faut peut-être parler un peu plus de fond que de parler comment est-ce qu'on départage\", souligne Christophe Naegelen, soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-aujourd-hui-quand-on-regarde-comment-se-passent-les-debats-il-faut-peut-etre-parler-un-peu-plus-de-fond-que-de-parler-comment-est-ce-qu-on-departage-souligne-christophe-naegelen-soutien-de-david-lisnard_VN-202612010751.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T17:09:06Z",
+      "title": "Édouard Philippe: \"Une bonne façon de développer le tourisme en France, c'est de vérifier qu'on ne perd pas trop de temps quand on arrive dans les aéroports français\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-une-bonne-facon-de-developper-le-tourisme-en-france-c-est-de-verifier-qu-on-ne-perd-pas-trop-de-temps-quand-on-arrive-dans-les-aeroports-francais_VN-202612010732.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T16:38:42Z",
+      "title": "Tourisme: \"Un secteur économique aussi important doit évidemment avoir un ministère de plein exercice\", estime Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-tourisme-un-secteur-economique-aussi-important-doit-evidemment-avoir-un-ministere-de-plein-exercice-estime-marine-le-pen_VN-202612010697.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T16:37:49Z",
+      "title": "LES ÉCLAIREURS - Départager les candidats de la droite et du centre: que disent les sondages?",
+      "url": "https://www.bfmtv.com/politique/sondages/video-les-eclaireurs-departager-les-candidats-de-la-droite-et-du-centre-que-disent-les-sondages_VN-202612010695.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T16:31:35Z",
+      "title": "Marine Le Pen: \"Nous entendons faire une simplification massive des normes qui sont applicables aux différents secteurs\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-nous-entendons-faire-une-simplification-massive-des-normes-qui-sont-applicables-aux-differents-secteurs_VN-202612010692.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T16:18:55Z",
+      "title": "Crise climatique: \"On ne peut pas demander les mêmes efforts a des personnes qui n'ont pas les mêmes revenus\", affirme Marine Tondelier",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-climatique-on-ne-peut-pas-demander-les-memes-efforts-a-des-personnes-qui-n-ont-pas-les-memes-revenus-affirme-marine-tondelier_VN-202612010679.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : David Lisnard, s’il était candidat unique de la droite et du centre, se qualifierait au second tour selon un sondage",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-sil-etait-candidat-unique-de-la-droite-et-du-centre-se-qualifierait-au-second-tour-selon-un-sondage-01-12-2026-QMAIXQZN7VECLBYRMELMNK6FFI.php"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-01T17:25:10Z",
+      "title": "Présidentielle 2027 : Toujours pas de rassemblement dans le bloc central, à qui la faute ?",
+      "url": "https://www.20minutes.fr/politique/4267055-20261201-presidentielle-2027-toujours-rassemblement-bloc-central-faute"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau",
+        "zemmour"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-01T17:55:43Z",
+      "title": "« Plus le temps passe, plus on voit qu’il n’y a pas d’issue » : la situation de blocage entre Philippe, Lisnard, Retailleau et Attal « inquiète » à droite",
+      "url": "https://www.publicsenat.fr/actualites/politique/plus-le-temps-passe-plus-on-voit-quil-ny-a-pas-dissue-la-situation-de-blocage-entre-philippe-lisnard-retailleau-et-attal-inquie"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-01T17:10:35Z",
+      "title": "« La fracture, Raphaël Glucksmann l’a construite lui-même » … L’accord entre les Écologistes et LFI complique le pari du candidat PS-Place Publique",
+      "url": "https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique"
+    }
+  ],
+  "schema_version": "1.0"
+}
