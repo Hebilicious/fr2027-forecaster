@@ -1,0 +1,163 @@
+schema_version: "1.0"
+poll_id: ifop-2026-11-30-lci-figaro-sud-radio
+firm: ifop
+sponsor: LCI / Le Figaro / Sud Radio
+field_start: "2026-11-27"
+field_end: "2026-11-30"
+published_at: "2026-12-01"
+sample_size: 1820
+method: online
+population: registered
+source_url: >-
+  https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf
+notice_url: null
+index_url: null
+retrieved_at: "2026-12-01T20:30:58Z"
+entry: primary
+notes: >-
+  Ifop-Fiducial barometer wave 8 for LCI, Le Figaro and Sud Radio; 1,694
+  registered voters drawn from 1,820 adults, online 27-30 November. Shares of expressed
+  votes as published. Bouamrane is printed as '-' in the extended-field scenario and
+  entered as 0. Entered from Ifop's own results report; no Commission notice number
+  was found at the time of entry.
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-01T20:24Z
+  skill_version: polls-2
+scenarios:
+- label: Extended field with Riner, Villepin, Polony and Bouamrane
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 0.5
+    attal: 3
+    bouamrane: 0
+    dupont_aignan: 1.5
+    glucksmann: 8
+    le_pen: 34
+    lisnard: 15
+    melenchon: 17
+    philippe: 8
+    polony: 1
+    retailleau: 3
+    riner: 1.5
+    roussel: 1.5
+    tondelier: 2
+    villepin: 2
+    zemmour: 2
+- label: Attal+Philippe+Retailleau+Lisnard
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 0.5
+    attal: 3.5
+    dupont_aignan: 1.5
+    glucksmann: 8
+    le_pen: 35
+    lisnard: 15
+    melenchon: 17.5
+    philippe: 8
+    retailleau: 3
+    roussel: 2
+    tondelier: 2
+    villepin: 2
+    zemmour: 2
+- label: Philippe and Lisnard
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 1.5
+    glucksmann: 9.5
+    le_pen: 36
+    lisnard: 16.5
+    melenchon: 17.5
+    philippe: 10
+    roussel: 2
+    tondelier: 2.5
+    villepin: 2
+    zemmour: 2
+- label: Attal sole candidate of the right and centre
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 1.5
+    attal: 13
+    dupont_aignan: 3
+    glucksmann: 16
+    le_pen: 39
+    melenchon: 20
+    roussel: 3.5
+    zemmour: 4
+- label: Philippe sole candidate of the right and centre
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 1
+    dupont_aignan: 3.5
+    glucksmann: 13
+    le_pen: 36
+    melenchon: 20
+    philippe: 19
+    roussel: 3
+    zemmour: 4.5
+- label: Retailleau sole candidate of the right and centre
+  round: 1
+  scenario_id: S6
+  shares:
+    arthaud: 1
+    dupont_aignan: 3.5
+    glucksmann: 17
+    le_pen: 37
+    melenchon: 21
+    retailleau: 13
+    roussel: 3.5
+    zemmour: 4
+- label: Lisnard sole candidate of the right and centre
+  round: 1
+  scenario_id: S7
+  shares:
+    arthaud: 1
+    dupont_aignan: 2.5
+    glucksmann: 14
+    le_pen: 34
+    lisnard: 22
+    melenchon: 20
+    roussel: 3
+    zemmour: 3.5
+- label: Mélenchon vs Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 68
+    melenchon: 32
+- label: Glucksmann vs Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    glucksmann: 41
+    le_pen: 59
+- label: Attal vs Le Pen
+  round: 2
+  scenario_id: H3
+  shares:
+    attal: 40
+    le_pen: 60
+- label: Philippe vs Le Pen
+  round: 2
+  scenario_id: H4
+  shares:
+    le_pen: 57
+    philippe: 43
+- label: Retailleau vs Le Pen
+  round: 2
+  scenario_id: H5
+  shares:
+    le_pen: 61
+    retailleau: 39
+- label: Lisnard vs Le Pen
+  round: 2
+  scenario_id: H6
+  shares:
+    le_pen: 53
+    lisnard: 47
