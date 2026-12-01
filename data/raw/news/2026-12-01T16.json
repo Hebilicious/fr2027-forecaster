@@ -1,0 +1,152 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;c753d117&#46;1796141902&#46;800b2a01\n<P>https&#58;&#47;&#47;errors",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-01T16:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:57:59Z",
+      "title": "Marine Tondelier: \"On a décidé de mettre toutes nos forces dans la bataille pour aider Jean-Luc Mélenchon\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-tondelier-on-a-decide-de-mettre-toutes-nos-forces-dans-la-bataille-pour-aider-jean-luc-melenchon_VN-202612010655.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:53:03Z",
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon a \"toujours du mal à comprendre pourquoi les communistes ne sont pas\" avec LFI",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/presidentielle-2027-jean-luc-melenchon-a-toujours-du-mal-a-comprendre-pouquoi-les-communistes-ne-sont-pas-avec-lfi_AV-202612010653.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:41:48Z",
+      "title": "IA et numérique: \"Si on veut rivaliser avec les États-Unis et la Chine, il va falloir qu'on fasse disparaître les frontières économiques entre les pays membre de l'UE\", déclare Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-numerique-si-on-veut-rivaliser-avec-les-etats-unis-et-la-chine-il-va-falloir-qu-on-fasse-disparaitre-les-frontieres-economiques-entre-les-pays-membre-de-l-ue-declare-gabriel-attal_VN-202612010645.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:27:16Z",
+      "title": "Fiscalité: \"Je ne veux pas de hausse d'impôts\" réaffirme Gabriel Attal lors de son grand oral sur le tourisme",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fiscalite-je-ne-veux-pas-de-hausse-d-impots-reaffirme-gabriel-attal-lors-de-son-grand-oral-sur-le-tourisme_VN-202612010634.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:18:20Z",
+      "title": "Jordan Bardella accueilli par des opposants au RN à son arrivée en Martinique",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-accueilli-par-des-opposants-au-rn-a-son-arrivee-en-martinique_VN-202612010626.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Une faillite morale », le projet d’accord entre LFI et Les Écologistes critiqué par Yannick Jadot et Raphaël Glucksmann",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Avec les ex, on ne sait jamais quoi faire »... Mélenchon « préférerait » une meilleure relation avec le PCF de Roussel",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avec-les-ex-on-ne-sait-jamais-quoi-faire-melenchon-prefererait-une-meilleure-relation-avec-le-pcf-de-roussel-01-12-2026-W45OUIRPJBHSDFHXYCWICQ7OQQ.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
