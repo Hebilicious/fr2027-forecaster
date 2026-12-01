@@ -1,0 +1,176 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T12:18:29Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T11:31:33Z",
+      "title": "Mélenchon - Tondelier : le calice de la paix",
+      "url": "https://www.liberation.fr/politique/melenchon-tondelier-le-calice-de-la-paix-20261201_XXZQRH6LNREDLIVX4RYSIMMWBU/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T11:14:16Z",
+      "title": "Contre le Canon français, Glucksmann propose «les couscous de la République, les pots de la liberté, l’apéro de la solidarité»",
+      "url": "https://www.liberation.fr/politique/contre-le-canon-francais-glucksmann-propose-les-couscous-de-la-republique-les-pots-de-la-liberte-lapero-de-la-solidarite-20261201_SWCGA2J43FDBBGYFVJYPVGSUGE/"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T12:05:45Z",
+      "title": "Nicolas Sarkozy et François Hollande : deux ex inséparables",
+      "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/nicolas-sarkozy-et-francois-hollande-deux-ex-inseparables_8309472.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T11:58:07Z",
+      "title": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
+      "url": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T11:31:49Z",
+      "title": "Présidentielle 2027: les défections se poursuivent dans le camp de Teddy Riner",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-defections-se-poursuivent-dans-le-camp-de-teddy-riner_VN-202612010461.html"
+    },
+    {
+      "candidate_ids": [
+        "le_maire"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Bruno Le Maire n’est « pas candidat » à l’élection... mais continue de défendre son projet",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-nest-pas-candidat-a-lelection-mais-continue-de-defendre-son-projet-01-12-2026-66MFN5XCDFAWHEXPT3FIXVNOA4.php"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Teddy Riner n’est plus le bienvenu dans cette commune des Yvelines à cause de ses positions sur l’Ukraine",
+      "url": "https://www.leparisien.fr/yvelines-78/presidentielle-2027-teddy-riner-nest-plus-le-bienvenu-dans-cette-commune-des-yvelines-a-cause-de-ses-positions-sur-lukraine-01-12-2026-HKGOTX7STBFAJHR2IKQ4A4HP6Y.php"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "bardella",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Mélenchon, Bardella, Attal… Nos 25 photos qui ont marqué le début de campagne",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-bardella-attal-nos-25-photos-qui-ont-marque-le-debut-de-campagne-01-12-2026-A67MFG7YD5CORD6EEMQHQ5TEV4.php"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-01T11:34:04Z",
+      "title": "« Malheureusement, c’est un dîner qui n’a débouché sur rien du tout » : Bruno Retailleau met en garde, après sa rencontre avec Edouard Philippe, David Lisnard et Gabriel Attal",
+      "url": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+    }
+  ],
+  "schema_version": "1.0"
+}
