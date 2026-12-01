@@ -1,0 +1,202 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T11:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-01T10:57:34Z",
+      "title": "« David Lisnard est-il en train de s’imposer comme l’adversaire du RN ou comme celui qui achèvera de lui dégager le terrain ? »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/01/david-lisnard-est-il-en-train-de-s-imposer-comme-l-adversaire-du-rn-ou-comme-celui-qui-achevera-de-lui-degager-le-terrain_6817185_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T11:08:17Z",
+      "title": "Entre LFI et les écolos, vrai accord de fond ou entourloupe électorale ?",
+      "url": "https://www.liberation.fr/politique/elections/entre-lfi-et-les-ecolos-vrai-accord-de-fond-ou-entourloupe-electorale-20261201_HC2LE6J43BAMHPBHKYDRCRMY74/"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T11:00:20Z",
+      "title": "Financement libyen : Jordan Bardella réagit",
+      "url": "https://www.franceinfo.fr/politique/financement-libyen-jordan-bardella-reagit_8309373.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T10:14:19Z",
+      "title": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T10:30:17Z",
+      "title": "Les Écologistes font \"allégeance au programme présidentiel de Jean-Luc Mélenchon\", affirme Laurence Rossignol, sénatrice PS et porte-parole de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-ecologistes-font-allegeance-au-programme-presidentiel-de-jean-luc-melenchon-affirme-laurence-rossignol-senatrice-ps-et-porte-parole-de-raphael-glucksmann_VN-202612010421.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T10:24:40Z",
+      "title": "\"La trahison serait d'abandonner toutes celles et ceux qui seraient les premières victimes du RN\": Léa Balage El Mariky, députée Les Écologistes, sur l'accord avec LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-trahison-serait-d-abandonner-toutes-celles-et-ceux-qui-seraient-les-premieres-victimes-du-rn-lea-balage-el-mariky-deputee-les-ecologistes-sur-l-accord-avec-lfi_VN-202612010412.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Glucksmann suggère d’organiser des « couscous de la République » plutôt que d’interdire les banquets du Canon français",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-glucksmann-suggere-dorganiser-des-couscous-de-la-republique-plutot-que-dinterdire-les-banquets-du-canon-francais-01-12-2026-IZDY4WWNARDXJD3SH5AGRVNPSQ.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : face à Le Pen au second tour, Mélenchon sera « un candidat en soutien de la résistance ukrainienne », assure Tondelier",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-le-pen-au-second-tour-melenchon-sera-un-candidat-en-soutien-de-la-resistance-ukrainienne-assure-tondelier-01-12-2026-VUX4SPC6GBANRIV5C6A27PZCWI.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-01T10:32:41Z",
+      "title": "Présidentielle 2027 : que contient l’accord « historique » conclu entre les Écologistes et LFI ?",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:00:46Z",
+      "title": "Bonjour chez vous ! — 10 ans après, François Hollande, le retour ?",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/10-ans-apres-francois-hollande-le-retour-e0"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen",
+        "lisnard",
+        "philippe",
+        "retailleau",
+        "zemmour"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:00:45Z",
+      "title": "Bonjour chez vous ! — Laurent Marcangeli : « Les valeurs de l’extrême-droite ne sont pas celles d’Edouard Philippe »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/laurent-marcangeli-les-valeurs-de-lextreme-droite-ne-sont-pas-celles-dedouard-philippe-e0"
+    }
+  ],
+  "schema_version": "1.0"
+}
