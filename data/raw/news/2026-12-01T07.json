@@ -1,0 +1,125 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T07:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-01T06:17:31Z",
+      "title": "Primaire à droite : arrivés au fromage, c’est toujours le blocage",
+      "url": "https://www.liberation.fr/politique/elections/primaire-a-droite-arrives-au-fromage-cest-toujours-le-blocage-20261201_BB7ZCBCR55ETJIDTXB3QD6AKSU/"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T06:26:07Z",
+      "title": "La condamnation de Nicolas Sarkozy est \"évidemment très lourde, mais il faut respecter l'État de droit\", réagit Jordan Bardella",
+      "url": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-evidemment-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-reagit-jordan-bardella_8308041.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T06:33:51Z",
+      "title": "\"Couscous de la République\" ou \"pot de la liberté\": Raphaël Glucksmann prône des \"banquets festifs\" en réponse à \"l'entreprise idéologique\" derrière le Canon Français",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/couscous-de-la-republique-ou-pot-de-la-liberte-raphael-glucksmann-prone-des-banquets-festifs-en-reponse-a-l-entreprise-ideologique-derriere-le-canon-francais_AV-202612010191.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
+      "url": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
