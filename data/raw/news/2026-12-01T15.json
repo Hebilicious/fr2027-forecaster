@@ -1,0 +1,169 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T15:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-01T15:15:25Z",
+      "title": "Présidentielle 2027 : «tonton flingueur» «pseudo leader», «roi du cimetière»… quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:13:03Z",
+      "title": "Présidentielle: \"Si on n'est pas capables d'aller au premier tour avec un seul candidat on sera éliminés\", alerte Bruno Retailleau",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-si-on-n-est-pas-capables-d-aller-au-premier-tour-avec-un-seul-candidat-on-sera-elimines-alerte-bruno-retailleau_VN-202612010623.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:09:55Z",
+      "title": "David Lisnard: \"Il faut que l'État revienne à un rôle, non pas de planification, mais pour créer l'agilité du tourisme, qu'il nous laisse investir\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-il-faut-que-l-etat-revienne-a-un-role-non-pas-de-planification-mais-pour-creer-l-agilite-du-tourisme-qu-il-nous-laisse-investir_VN-202612010621.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T15:00:16Z",
+      "title": "Bruno Retailleau: \"L'échec le plus grave et le plus scandaleux, c'est l'école\"",
+      "url": "https://www.bfmtv.com/politique/gouvernement/video-bruno-retailleau-l-echec-le-plus-grave-et-le-plus-scandaleux-c-est-l-ecole_VN-202612010618.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T14:48:09Z",
+      "title": "Bruno Retailleau: \"Il ne peut pas y avoir un secteur touristique dans une économie qui s'appauvrit\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-il-ne-peut-pas-y-avoir-un-secteur-touristique-dans-une-economie-qui-s-appauvrit_VN-202612010609.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T14:46:49Z",
+      "title": "Grand oral sur le tourisme: Fabien Roussel veut \"nationaliser une grande assurance\" pour avoir des \"tarifs fixés par l'État\"",
+      "url": "https://www.bfmtv.com/politique/video-grand-oral-sur-le-tourisme-fabien-roussel-veut-nationaliser-une-grande-assurance-pour-avoir-des-tarifs-fixes-par-l-etat_VN-202612010607.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T14:46:11Z",
+      "title": "Accord entre LFI et les Écologistes: \"Une très bonne nouvelle\" salue Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-lfi-et-les-ecologistes-une-tres-bonne-nouvelle-salue-jean-luc-melenchon_VN-202612010605.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T14:21:23Z",
+      "title": "Fabien Roussel: \"Il nous faut un véritable ministre de plein droit au tourisme et qui a des moyens\"",
+      "url": "https://www.bfmtv.com/politique/gouvernement/video-fabien-roussel-il-nous-faut-un-veritable-ministre-de-plein-droit-au-tourisme-et-qui-a-des-moyens_VN-202612010590.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Marine Le Pen, accompagnée de Marion Maréchal, rencontrera Giorgia Meloni dimanche à Rome",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-accompagnee-de-marion-marechal-rencontrera-giorgia-meloni-dimanche-a-rome-01-12-2026-RL6MOVVVXBCBLDTWHSNX5TSQMU.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
