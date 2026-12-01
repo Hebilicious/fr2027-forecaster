@@ -1,0 +1,107 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T05:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T04:59:49Z",
+      "title": "\"La notoriété ouvre la porte, elle ne remplit pas l'urne\" : on vous raconte les débuts \"laborieux\" de Teddy Riner sur le tatami politique",
+      "url": "https://www.franceinfo.fr/elections/la-notoriete-ouvre-la-porte-elle-ne-remplit-pas-l-urne-on-vous-raconte-les-debuts-laborieux-de-teddy-riner-sur-le-tatami-politique_8306604.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T04:47:02Z",
+      "title": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
