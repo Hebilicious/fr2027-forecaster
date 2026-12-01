@@ -2,6 +2,19 @@
 
 Dated entries for every assumption, parameter change, source added or dropped, and the reason. Newest first within a day.
 
+## 2026-12-01
+
+### Field: 2026-12-01-le-maire-not-candidate (via Grok Bot field_change `2026-12-01-le-maire-not-candidate`)
+
+Bruno Le Maire said on LCI on 1 December 2026 that he is not a candidate for the presidential election. He said he would continue to defend a government project and called for debates early next year among right and centre contenders.
+
+Bruno Le Maire said on LCI on 1 December 2026: 'I am not a candidate' for the presidential election (Le Parisien, TF1info, Ouest-France). Status changes from possible to withdrawn. Slot le_maire probability set from 0.1 to 0: he remains in the slot at p 0. Event 2026-12-01-le-maire-not-candidate.
+
+- `config/candidates.yaml`: `le_maire` status possible → withdrawn; slot `le_maire` le_maire 0.1 → le_maire 0; `as_of` 2026-12-01.
+- Sources: [Présidentielle 2027 : Bruno Le Maire n’est « pas candidat » à l’élection... mais continue de défendre son projet](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-nest-pas-candidat-a-lelection-mais-continue-de-defendre-son-projet-01-12-2026-66MFN5XCDFAWHEXPT3FIXVNOA4.php), [Présidentielle de 2027 : « Je ne suis pas candidat », annonce Bruno Le Maire](https://www.tf1info.fr/politique/videos/video-presidentielle-de-2027-je-ne-suis-pas-candidat-annonce-bruno-le-maire-78757-2479157.html), [Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6).
+- Events: `2026-12-01-le-maire-not-candidate`.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2026-12-01T21:25Z`); checked and applied by the Live workflow.
+
 ## 2026-11-21
 
 ### Field: 2026-11-21-ruffin-withdraws (via Grok Bot field_change `2026-11-21-ruffin-withdraws`)

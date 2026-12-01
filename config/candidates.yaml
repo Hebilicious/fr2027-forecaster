@@ -4,7 +4,7 @@
 # Each candidate belongs to exactly one slot. A slot draws at most one option, and an option lists
 # the candidates who run together; 1 - sum(p) is the chance nobody from the slot runs.
 schema_version: "1.0"
-as_of: 2026-11-21
+as_of: 2026-12-01
 blocs: [far_left, left, centre, right, far_right, other]
 candidates:
   - id: arthaud
@@ -211,11 +211,13 @@ candidates:
     name: "Bruno Le Maire"
     party: "Renaissance (RE)"
     bloc: centre
-    status: possible
-    notes: "Said on 22 Jun 2026 (BFMTV) 'Ma reponse sera donnee en octobre'. No decision found as of 2026-10-09. Tested at 3-6% in two polls."
+    status: withdrawn
+    notes: "Said on LCI on 1 December 2026 he is not a candidate for the presidential election. He said he would continue to defend a government project and called for debates early next year to decide which right and centre contender should carry it."
     sources:
       - url: "https://lcp.fr/actualites/presidentielle-2027-bruno-le-maire-dira-en-octobre-s-il-est-candidat-437967"
         date: 2026-06-23
+      - url: "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-nest-pas-candidat-a-lelection-mais-continue-de-defendre-son-projet-01-12-2026-66MFN5XCDFAWHEXPT3FIXVNOA4.php"
+        date: 2026-12-01
   - id: becht
     name: "Olivier Becht"
     party: "Renaissance (RE)"
@@ -436,9 +438,9 @@ slots:
       - { run: [attal], p: 0.13 }
       - { run: [philippe, attal], p: 0.07 }
   - id: le_maire
-    rationale: "Said he would decide in October 2026; no decision found by 2026-10-09."
+    rationale: "Said on LCI on 1 December 2026 he is not a candidate for the presidential election; remains in the slot at p 0."
     options:
-      - { run: [le_maire], p: 0.1 }
+      - { run: [le_maire], p: 0 }
   - id: becht
     rationale: "Declared 24 September 2026 (Renaissance); not tested in any poll."
     options:
