@@ -1,0 +1,140 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T06:18:09Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-01T05:45:00Z",
+      "title": "« On aura Mélenchon-Le Pen » : les électeurs de droite et du centre « déboussolés » par les divisions",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/on-aura-melenchon-le-pen-les-electeurs-de-droite-et-du-centre-deboussoles-par-les-divisions-20261201"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T05:25:54Z",
+      "title": "À suivre Loïc de la Mornais : l'accord conclu entre les Ecologistes et LFI pour l'élection présidentielle de 2027",
+      "url": "https://www.franceinfo.fr/elections/a-suivre-loic-de-la-mornais-l-accord-conclu-entre-les-ecologistes-et-lfi-pour-l-election-presidentielle-de-2027_8307993.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T05:15:11Z",
+      "title": "DOCUMENT FRANCEINFO. Jordan Bardella continue de contester \"formellement les accusations de Mediapart\" sur des écrits antisémites et assure n'avoir \"jamais douté\" de sa stratégie de défense",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/jordan-bardella-continue-de-contester-formellement-les-accusations-de-mediapart-sur-des-ecrits-antisemites-et-assure-n-avoir-jamais-doute-de-sa-strategie-de-defense_8307975.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "bardella",
+        "lisnard",
+        "philippe",
+        "retailleau",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T06:04:36Z",
+      "title": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-01T05:20:05Z",
+      "title": "Échec du dîner de la dernière chance entre les quatre prétendants à l'Élysée du centre et de la droite autour de Gérard Larcher",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-echec-du-diner-de-la-derniere-chance-entre-les-quatre-pretendants-a-l-elysee-du-centre-et-de-la-droite-autour-de-gerard-larcher_VN-202612010103.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
