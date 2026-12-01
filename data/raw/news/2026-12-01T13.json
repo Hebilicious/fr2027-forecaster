@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-01T13:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-01T13:00:29Z",
+      "title": "Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-01T12:29:42Z",
+      "title": "Marine Le Pen participera à un événement organisé par le parti d'extrême droite de Giorgia Meloni",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen-participera-a-un-evenement-organise-par-le-parti-d-extreme-droite-de-giorgia-meloni_8309481.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "villepin"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« C’est la tronçonneuse et la déchiqueteuse » : Dominique De Villepin critique le projet politique de David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/cest-la-tronconneuse-et-la-dechiqueteuse-dominique-de-villepin-critique-le-projet-politique-de-david-lisnard-01-12-2026-CGGH2S4VHFGRHGFHC45VGO6MXU.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-01T12:58:28Z",
+      "title": "Présidentielle 2027 : Glucksmann propose des « couscous de la République » pour contrer le Canon français",
+      "url": "https://www.20minutes.fr/politique/4267123-20261201-presidentielle-2027-glucksmann-propose-couscous-republique-contrer-canon-francais"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-01T12:17:49Z",
+      "title": "Guerre en Ukraine : Respect des frontières, aide… Que contient l’accord entre LFI et les Écologistes ?",
+      "url": "https://www.20minutes.fr/politique/4267121-20261201-guerre-ukraine-respect-frontieres-aide-contient-accord-entre-lfi-ecologistes"
+    }
+  ],
+  "schema_version": "1.0"
+}
