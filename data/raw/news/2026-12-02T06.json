@@ -1,0 +1,129 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T06:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T05:41:00Z",
+      "title": "Présidentielle 2027 : dans l’ombre du match Philippe-Lisnard, la lente glissade d’Attal et Retailleau",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-dans-lombre-du-match-philippe-lisnard-la-lente-glissade-dattal-et-retailleau-20261202_3ZFBT76ZIRE2LG5YZEOROTDEPE/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T05:54:16Z",
+      "title": "À suivre Loïc de la Mornais : David Lisnard devance Jean-Luc Mélenchon dans un sondage de la présidentielle 2027",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/a-suivre-loic-de-la-mornais-david-lisnard-devance-jean-luc-melenchon-dans-un-sondage-de-la-presidentielle-2027_8310570.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T05:56:51Z",
+      "title": "DIRECT. Présidentielle 2027: un sondage place David Lisnard au second tour s'il était candidat unique de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T05:20:16Z",
+      "title": "David Lisnard donné au second tour face à Marine Le Pen s'il était candidat unique de la droite et du centre dans le dernier baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-donne-au-second-tour-face-a-marine-le-pen-s-il-etait-candidat-unique-de-la-droite-et-du-centre-dans-le-dernier-barometre-ifop-fiducial-pour-le-figaro-lci-et-sud-radio_VN-202612020117.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
