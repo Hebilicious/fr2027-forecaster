@@ -1,0 +1,105 @@
+schema_version: "1.0"
+poll_id: cluster17-2026-11-26-10404
+supersedes: cluster17-2026-11-26-politico
+firm: cluster17
+sponsor: Politico
+field_start: "2026-11-24"
+field_end: "2026-11-26"
+published_at: "2026-11-30"
+sample_size: 1640
+method: online
+population: likely
+source_url: >-
+  https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf
+index_url: null
+retrieved_at: "2026-12-01T21:32:03Z"
+entry: primary
+notes: >-
+  Entered from Commission notice 10404, superseding
+  cluster17-2026-11-26-politico. Sample of 1,534 registered voters drawn from 1,640 adults, online 24-26
+  November; published figures are percent of expressed votes, weighted by
+  socio-demographics and declared likelihood of voting, in five first-round hypotheses (no round 2).
+agent:
+  name: Grok Bot fr2027
+  run_id: checks-2026-12-01T21:25Z
+  skill_version: checks-1
+scenarios:
+- label: Extended field with Villepin, Polony, Riner and Asselineau
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 0.5
+    asselineau: 1.5
+    attal: 2.5
+    dupont_aignan: 2
+    glucksmann: 9
+    le_pen: 28.5
+    lisnard: 10
+    melenchon: 20
+    philippe: 8
+    polony: 2
+    retailleau: 5
+    riner: 2
+    roussel: 2
+    tondelier: 2
+    villepin: 3
+    zemmour: 2
+- label: Attal, Philippe, Retailleau, Lisnard and Villepin
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 0.5
+    attal: 2.5
+    dupont_aignan: 2.5
+    glucksmann: 10
+    le_pen: 29
+    lisnard: 11
+    melenchon: 21
+    philippe: 8.5
+    retailleau: 5.5
+    roussel: 2
+    tondelier: 2
+    villepin: 3
+    zemmour: 2.5
+- label: Philippe and Lisnard
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 3
+    glucksmann: 11
+    le_pen: 31
+    lisnard: 14
+    melenchon: 21
+    philippe: 12
+    roussel: 2
+    tondelier: 2.5
+    zemmour: 3
+- label: Philippe sole candidate of the right and centre
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 3.5
+    glucksmann: 13
+    le_pen: 35
+    melenchon: 22
+    philippe: 15.5
+    roussel: 2.5
+    tondelier: 2.5
+    zemmour: 5.5
+- label: Lisnard sole candidate of the right and centre
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 1
+    dupont_aignan: 3
+    glucksmann: 15
+    le_pen: 33
+    lisnard: 18
+    melenchon: 22
+    roussel: 2.5
+    tondelier: 2.5
+    zemmour: 3
