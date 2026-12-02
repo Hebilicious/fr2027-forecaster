@@ -1,0 +1,160 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T13:18:16Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-02T13:09:12Z",
+      "title": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T12:20:55Z",
+      "title": "Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de faux",
+      "url": "https://www.liberation.fr/politique/elections/ecrits-antisemites-une-enquete-ouverte-apres-la-plainte-de-jordan-bardella-pour-faux-et-usage-de-faux-20261202_3RZ6YCPMRRGQ7H2EH7SFBOIZ44/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T12:24:59Z",
+      "title": "ÉDITO. Jean-Luc Mélenchon est-il vraiment le vote utile à gauche ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/edito-jean-luc-melenchon-est-il-vraiment-le-vote-utile-a-gauche_8311038.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T12:17:17Z",
+      "title": "Marine Tondelier se rallie à Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T12:45:44Z",
+      "title": "Apprentissage : pour Gabriel Attal, \"il faut assumer de fermer des filières\" sans débouchés",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-apprentissage-pour-gabriel-attal-il-faut-assumer-de-fermer-des-filieres-sans-debouches_VN-202612020507.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T12:39:19Z",
+      "title": "Ukraine, OTAN, Union européenne... Ces concessions acceptées par La France insoumise pour parvenir à un accord avec les Écologistes",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/ukraine-otan-union-europeenne-ces-concessions-acceptees-par-la-france-insoumise-pour-parvenir-a-un-accord-avec-les-ecologistes_AN-202612020501.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Bruno Retailleau regrette une soirée « désolante » après le dîner de la droite organisé par Gérard Larcher",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-regrette-une-soiree-desolante-apres-le-diner-de-la-droite-organise-par-gerard-larcher-02-12-2026-E3XJDVECUVF2FFYG72L7UM3UUA.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Je n’irai plus te voir à Noël », la méthode de Mathilde Panot pour convaincre les grands-parents de voter Jean-Luc Mélenchon",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-nirai-plus-te-voir-a-noel-la-methode-de-mathilde-panot-pour-convaincre-les-grands-parents-de-voter-jean-luc-melenchon-02-12-2026-JHNRWHLWLFFEHJYN4IY7YKHUE4.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
