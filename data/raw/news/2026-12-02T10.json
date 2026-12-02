@@ -1,0 +1,178 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T10:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-02T09:55:12Z",
+      "title": "Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », affirme Christelle Morançais, la vice-présidente d’Horizons",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-02T10:00:23Z",
+      "title": "Teddy Riner dans « Le Monde », de grand espoir du judo français à candidat surprise à la présidentielle",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/02/teddy-riner-dans-le-monde-de-grand-espoir-du-judo-francais-a-candidat-surprise-a-la-presidentielle_6817524_4500055.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T09:13:15Z",
+      "title": "Présidentielle : Mélenchon sèche le premier débat sur l’intelligence artificielle",
+      "url": "https://www.liberation.fr/politique/melenchon-seche-le-premier-debat-sur-lintelligence-artificielle-20261202_Q6MCWUKCVFCKJLMS5IRLTNIOAE/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T09:56:19Z",
+      "title": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T10:13:22Z",
+      "title": "Bruno Retailleau: \"Je tiens à ce que l'Europe arrête d'être l'idiot utile du village global et se défende dans un monde qui est menaçant\"",
+      "url": "https://www.bfmtv.com/politique/les-republicains/video-bruno-retailleau-je-tiens-a-ce-que-l-europe-arrete-d-etre-l-idiot-utile-du-village-global-et-se-defende-dans-un-monde-qui-est-menacant_VN-202612020409.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T10:09:04Z",
+      "title": "Bruno Retailleau promet d'\"arracher à l'Éducation nationale toute la filière professionnelle\", en la faisant \"converger sur l'apprentissage\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-promet-d-arracher-a-l-education-nationale-toute-la-filiere-professionnelle-en-la-faisant-converger-sur-l-apprentissage_VN-202612020406.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T10:01:24Z",
+      "title": "Accusée d'avoir cautionné des écrits antisémites, Laure Lavalette présente ses excuses et évoque \"une négligence de jeunesse\"",
+      "url": "https://www.bfmtv.com/politique/front-national/accusee-d-avoir-cautionne-des-ecrits-antisemites-laure-lavalette-presente-ses-excuses-et-evoque-une-negligence-de-jeunesse_AV-202612020400.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T09:47:28Z",
+      "title": "Marine Tondelier défend \"le choix de la responsabilité\" après l'accord entre les Écologistes et La France insoumise",
+      "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/marine-tondelier-defend-le-choix-de-la-responsabilite-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_AV-202612020385.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-presidentielle",
+      "published_at": "2026-12-02T10:15:56Z",
+      "title": "Fiscalité: \"La France est en train de devenir un pays d'héritiers et non plus un pays de travailleurs\", dénonce Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fiscalite-la-france-est-en-train-de-devenir-un-pays-d-heritiers-et-non-plus-un-pays-de-travailleurs-denonce-raphael-glucksmann_VN-202612020411.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
+      "url": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
