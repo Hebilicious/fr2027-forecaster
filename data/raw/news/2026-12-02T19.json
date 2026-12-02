@@ -1,0 +1,432 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T19:20:09Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-02T17:47:37Z",
+      "title": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-02T18:53:11Z",
+      "title": "Patrick Baudouin, président d’honneur de la LDH : « Personne ne pourra prétendre ne pas avoir vu venir la fin de la liberté associative »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/02/patrick-baudouin-president-d-honneur-de-la-ldh-personne-ne-pourra-pretendre-ne-pas-avoir-vu-venir-la-fin-de-la-liberte-associative_6817599_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-02T16:46:40Z",
+      "title": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
+      "url": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-02T18:55:47Z",
+      "title": "« Est-ce qu’on est complètement adaptés à cette campagne ? » : Édouard Philippe, l’heure des doutes",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/est-ce-qu-on-est-completement-adaptes-a-cette-campagne-edouard-philippe-l-heure-des-doutes-20261202"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-02T17:00:00Z",
+      "title": "Cotes d’avenir des personnalités politiques : David Lisnard confirme son incroyable percée, Édouard Philippe poursuit son décrochage",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/cotes-d-avenir-des-personnalites-politiques-david-lisnard-confirme-son-incroyable-percee-edouard-philippe-poursuit-son-decrochage-20261202"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T19:09:14Z",
+      "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-sur-linternational-edouard-philippe-dans-les-pas-de-macron-sauf-sur-lalgerie-20261202_KVFPWZ7KJNF63PPCPLRJL3Y4QY/"
+    },
+    {
+      "candidate_ids": [
+        "le_maire"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T18:01:36Z",
+      "title": "L’ex-ministre de l’Economie Bruno Le Maire visé par une plainte pour avoir dissimulé le désastre budgétaire français",
+      "url": "https://www.liberation.fr/societe/police-justice/lex-ministre-de-leconomie-bruno-le-maire-vise-par-une-plainte-pour-avoir-dissimule-le-desastre-budgetaire-francais-20261202_BF2RKEJZLNGE5NK3RA2REKHKZI/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T18:00:58Z",
+      "title": "Le porte-parole de la campagne de Marine Le Pen était présent au mariage du néofasciste Frédéric Chatillon",
+      "url": "https://www.liberation.fr/politique/elections/le-porte-parole-de-la-campagne-de-marine-le-pen-etait-present-au-mariage-du-neofasciste-frederic-chatillon-20261202_JZIQJTVNIFH6FP5KQ26SBVYKZM/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T17:22:12Z",
+      "title": "Cyrielle Chatelain, cheffe des députés écolos : «L’idée de cet accord n’est pas de se fondre dans les insoumis»",
+      "url": "https://www.liberation.fr/politique/cyrielle-chatelain-cheffe-des-deputes-ecolos-lidee-de-cet-accord-nest-pas-de-se-fondre-dans-les-insoumis-20261202_GFH3I5FV3RFIDCG2BATM3CVKGQ/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T18:05:02Z",
+      "title": "Dans une interview à \"Valeurs actuelles\", Marine Le Pen assure qu'\"il n'y a aucune chance\" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue",
+      "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T17:44:39Z",
+      "title": "“Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T19:05:49Z",
+      "title": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T19:08:52Z",
+      "title": "\"On verra\": Bruno Retailleau n'exclut pas un soutien à Édouard Philippe s'il accède au second tour de l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-verra-bruno-retailleau-n-exclut-pas-un-soutien-a-edouard-philippe-s-il-accede-au-second-tour-de-l-election-presidentielle_VN-202612020852.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T19:08:18Z",
+      "title": "Max Brisson, sénateur LR soutien de Bruno Retailleau: \"Entre Marine Le Pen et Édouard Philippe, en ce qui me concerne, je voterai Édouard Philippe\"",
+      "url": "https://www.bfmtv.com/politique/les-republicains/video-max-brisson-senateur-lr-soutien-de-bruno-retailleau-entre-marine-le-pen-et-edouard-philippe-en-ce-qui-me-concerne-je-voterai-edouard-philippe_VN-202612020850.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T19:03:41Z",
+      "title": "\"C'est désolant\": Bruno Retailleau accuse les autres candidats de la droite et du centre de \"tourner en rond\" sur la question d'une primaire",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-desolant-bruno-retailleau-accuse-les-autres-candidats-de-la-droite-et-du-centre-de-tourner-en-rond-sur-la-question-d-une-primaire_VN-202612020844.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T19:00:50Z",
+      "title": "\"En 2032, le bilan catastrophique n'aura pas été oublié par les Français\": Bruno Retailleau réagit aux propos d'Emmanuel Macron",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-2032-le-bilan-catastrophique-n-aura-pas-ete-oublie-par-les-francais-bruno-retailleau-reagit-aux-propos-d-emmanuel-macron_VN-202612020840.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:54:28Z",
+      "title": "\"Je ne tolérerai pas que l'Algérie traite la France comme un paillasson\", déclare Bruno Retailleau, candidat LR à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-tolererai-pas-que-l-algerie-traite-la-france-comme-un-paillasson-declare-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612020837.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:46:22Z",
+      "title": "Bruno Retailleau, candidat LR à l'élection présidentielle, estime que le syndicat de la magistrature \"se croit au-dessus des lois\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-candidat-lr-a-l-election-presidentielle-estime-que-le-syndicat-de-la-magistrature-se-croit-au-dessus-des-lois_VN-202612020832.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:43:57Z",
+      "title": "Bruno Retailleau, candidat LR à l'élection présidentielle, souhaite \"une révision constitutionnelle\" après la condamnation de Robert Ménard pour avoir refusé de marier une personne sous OQTF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-candidat-lr-a-l-election-presidentielle-souhaite-une-revision-constitutionnelle-apres-la-condamnation-de-robert-menard-pour-avoir-refuse-de-marier-une-personne-sous-oqtf_VN-202612020831.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:35:17Z",
+      "title": "Pour Bruno Retailleau, candidat LR à l'élection présidentielle, le projet de Marine Le Pen sur les retraites est \"de gauche\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-bruno-retailleau-candidat-lr-a-l-election-presidentielle-le-projet-de-marine-le-pen-sur-les-retraites-est-de-gauche_VN-202612020822.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:31:52Z",
+      "title": "Hypothèse d'un duel RN/LFI: \"Je m'interdis de parler du second tour\", déclare Bruno Retailleau, candidat LR à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-hypothese-d-un-duel-rn-lfi-je-m-interdis-de-parler-du-second-tour-declare-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612020820.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:27:03Z",
+      "title": "Bruno Retailleau, candidat LR à l'élection présidentielle, prône \"une rupture politique\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-candidat-lr-a-l-election-presidentielle-prone-une-rupture-politique_VN-202612020816.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:26:44Z",
+      "title": "Bruno Retailleau accuse Jean-Luc Mélenchon de \"brutaliser le débat\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-accuse-jean-luc-melenchon-de-brutaliser-le-debat_VN-202612020812.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:25:15Z",
+      "title": "Banquet du Canon français: Bruno Retailleau, candidat LR à la présidentielle, est \"absolument contre\" leur interdiction",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-bruno-retailleau-candidat-lr-a-la-presidentielle-est-absolument-contre-leur-interdiction_VN-202612020811.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T18:20:56Z",
+      "title": "Bruno Retailleau, candidat LR à la présidentielle, estime que le \"projet de LFI\" est \"totalitaire\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-candidat-lr-a-la-presidentielle-estime-que-le-projet-de-lfi-est-totalitaire_VN-202612020803.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T17:58:02Z",
+      "title": "Présidentielle 2027: \"Je pense que la priorité c'est que Gabriel Attal et Édouard Philippe se parlent\", explique Antoine Armand, soutien de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-pense-que-la-priorite-c-est-que-gabriel-attal-et-edouard-philippe-se-parlent-explique-antoine-armand-soutien-de-gabriel-attal_VN-202612020783.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T17:42:03Z",
+      "title": "\"LE 20.27\" - Primaire de la droite et du centre: Gabriel Attal appelle à \"décider d'un mode de départage\" d'ici Noël",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-20-27-primaire-de-la-droite-et-du-centre-gabriel-attal-appelle-a-decider-d-un-mode-de-departage-d-ici-noel_VN-202612020768.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T17:41:29Z",
+      "title": "\"Incontestablement, il a réussi sa percée\": Brice Hortefeux, député européen LR, réagit à la candidature de David Lisnard à l'élection présidentielle.",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-incontestablement-il-a-reussi-sa-percee-brice-hortefeux-depute-europeen-lr-reagit-a-la-candidature-de-david-lisnard-a-l-election-presidentielle_VN-202612020763.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T17:39:07Z",
+      "title": "\"Le choix de ma famille a été un très bon choix\": Brice Hortefeux, eurodéputé LR, soutient la candidature de Bruno Retailleau à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-choix-de-ma-famille-a-ete-un-tres-bon-choix-brice-hortefeux-eurodepute-lr-soutient-la-candidature-de-bruno-retailleau-a-l-election-presidentielle_VN-202612020761.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T17:28:57Z",
+      "title": "Présidentielle: Édouard Philippe veut \"changer d'approche\" avec Alger, notamment en dénonçant le traité de 1968",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-veut-changer-d-approche-avec-alger-notamment-en-denoncant-le-traite-de-1968_AD-202612020751.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T16:58:20Z",
+      "title": "L'EFFET GRABLY - Qui se cache derrière l'armée numérique de David Lisnard?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-qui-se-cache-derriere-l-armee-numerique-de-david-lisnard_VN-202612020717.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T16:36:10Z",
+      "title": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Jamais nous n’avons été aussi faibles »… Le camp d’Édouard Philippe se fissure",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-nous-navons-ete-aussi-faibles-le-camp-dedouard-philippe-se-fissure-02-12-2026-AMZECPS43VGU5OADAW35VLCNBE.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-02T18:20:47Z",
+      "title": "Présidentielle : Emmanuel Macron estime qu’il battrait Marine Le Pen « sans aucun doute » s’il pouvait se présenter en 2027 et ouvre la porte à un retour",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:11:58Z",
+      "title": "Sens Public — Présidentielle : pourquoi la droite s’attaque aux fonctionnaires ?",
+      "url": "https://www.publicsenat.fr/emission/sens-public/presidentielle-pourquoi-la-droite-sattaque-aux-fonctionnaires-e0"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-02T17:19:47Z",
+      "title": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
+      "url": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-02T17:19:18Z",
+      "title": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+      "url": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau"
+    }
+  ],
+  "schema_version": "1.0"
+}
