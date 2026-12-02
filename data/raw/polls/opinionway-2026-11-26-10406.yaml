@@ -1,0 +1,49 @@
+schema_version: "1.0"
+poll_id: opinionway-2026-11-26-10406
+firm: opinionway
+sponsor: RCF Notre Dame / La Vie
+field_start: "2026-11-25"
+field_end: "2026-11-26"
+published_at: "2026-12-02"
+sample_size: 1020
+method: online
+population: likely
+source_url: >-
+  https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf
+index_url: null
+retrieved_at: "2026-12-02T20:34:27Z"
+entry: primary
+notes: >-
+  Entered from Commission notice 10406 (Baromètre élection présidentielle 2027,
+  first wave). 912 registered voters drawn from a sample of 1,020, online (CAWI),
+  25–26 November; the published column is weighted on socio-demographics, 2022
+  presidential and 2024 legislative first-round vote among voters certain to vote (9–10
+  out of 10, 632 respondents; 578 expressed a first-round vote). 15% did not express
+  a voting intention (socio-demographic weighting on all respondents). First
+  published for RCF Notre Dame and La Vie on 2 December 2026. No round-2 scenarios in
+  the notice.
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-02T20:29Z
+  skill_version: polls-2
+scenarios:
+- label: Attal+Philippe+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 1
+    attal: 5
+    dupont_aignan: 1
+    glucksmann: 10
+    le_pen: 33
+    lisnard: 11
+    melenchon: 16
+    philippe: 7
+    retailleau: 4
+    riner: 2
+    roussel: 2
+    tondelier: 2
+    villepin: 3
+    zemmour: 3
