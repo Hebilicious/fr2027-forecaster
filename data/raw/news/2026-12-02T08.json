@@ -1,0 +1,105 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T08:18:11Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T08:05:20Z",
+      "title": "\"Début janvier, c’est à celui qui sera le mieux placé d’y aller\": le coup de pression de la vice-présidente d'Horizons Christelle Morançais à Édouard Philippe pour 2027",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-le-coup-de-pression-de-la-vice-presidente-d-horizons-christelle-morancais-a-edouard-philippe-pour-2027_AV-202612020323.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T07:47:16Z",
+      "title": "Présidentielle: \"Je suis comme François Hollande, je constate qu'il n'y a pas de personnalités qui peuvent battre madame Le Pen\", assure Thierry Breton, ancien commissaire européen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-comme-francois-hollande-je-constate-qu-il-n-y-a-pas-de-personnalites-qui-peuvent-battre-madame-le-pen-assure-thierry-breton-ancien-commissaire-europeen_VN-202612020307.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
