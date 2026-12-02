@@ -1,0 +1,199 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T12:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-02T11:28:38Z",
+      "title": "Note de l’entourage du ministre du Travail sur la réforme des retraites du RN : Jean-Philippe Tanguy annonce saisir la justice",
+      "url": "https://www.liberation.fr/politique/note-de-lentourage-du-ministre-du-travail-sur-la-reforme-des-retraites-du-rn-jean-philippe-tanguy-annonce-saisir-la-justice-20261202_NSS6U3L3OND2PDEMVRQHA2YRZU/"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-02T12:06:16Z",
+      "title": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T12:14:48Z",
+      "title": "Dépenses publiques: \"L'année blanche, n'importe quel gamin de CM1 est capable de le faire\", estime Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-depenses-publiques-l-annee-blanche-n-importe-quel-gamin-de-cm1-est-capable-de-le-faire-estime-marine-le-pen_VN-202612020494.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T12:06:02Z",
+      "title": "Écrits antisémites attribués à Jordan Bardella: une enquête ouverte pour faux et usage de faux",
+      "url": "https://www.bfmtv.com/politique/video-ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-pour-faux-et-usage-de-faux_VN-202612020490.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T11:57:31Z",
+      "title": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-primaire-est-bloquee-regrette-gabriel-attal-qui-invite-edouard-philippe-a-proposer-d-autres-modalites_VN-202612020484.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T11:44:31Z",
+      "title": "Écrits antisémites attribués à Jordan Bardella: une enquête ouverte pour faux et usage de faux après la plainte du président du RN visant Mediapart",
+      "url": "https://www.bfmtv.com/politique/video-ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-pour-faux-et-usage-de-faux-apres-la-plainte-du-president-du-rn-visant-mediapart_VN-202612020475.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T11:34:59Z",
+      "title": "Otan: Jean-Noël Barrot \"consterné\" par les positions \"anachroniques, inconséquentes et dangereuses\" de Jean-Luc Mélenchon et Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-otan-jean-noel-barrot-consterne-par-les-positions-anachroniques-inconsequentes-et-dangereuses-de-jean-luc-melenchon-et-marine-le-pen_VN-202612020466.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Je le soutiens, mais… » Édouard Philippe bientôt lâché par la vice-présidente de son parti Horizons pour David Lisnard ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-le-soutiens-mais-edouard-philippe-bientot-lache-par-la-vice-presidente-de-son-parti-horizons-pour-david-lisnard-02-12-2026-ZQ6LZS2GA5A4TCM3GMN54BEWRI.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : le président argentin Javier Milei salue le « phénomène » David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-president-argentin-javier-milei-salue-le-phenomene-david-lisnard-02-12-2026-DZTMLHX5SZALNNPNCAT7ZC2TBQ.php"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Accusation d’écrits antisémites : une enquête pour faux et usage de faux ouverte après une plainte de Jordan Bardella visant Mediapart",
+      "url": "https://www.leparisien.fr/politique/accusation-decrits-antisemites-une-enquete-pour-faux-et-usage-de-faux-ouverte-apres-une-plainte-de-jordan-bardella-visant-mediapart-02-12-2026-GEIUQONVNBEU7IOKIIWPRCYL6Y.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:00:47Z",
+      "title": "Bonjour chez vous ! — Patrick Kanner : « On ne peut pas continuer à marteler les plus modestes »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/patrick-kanner-on-ne-peut-pas-continuer-a-marteler-les-plus-modestes-e0"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-02T12:04:25Z",
+      "title": "Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages"
+    }
+  ],
+  "schema_version": "1.0"
+}
