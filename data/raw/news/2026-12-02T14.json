@@ -1,0 +1,158 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T14:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-02T14:08:01Z",
+      "title": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-02T14:01:20Z",
+      "title": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos tenus par le chef du service politique de France Inter",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-tenus-par-le-chef-du-service-politique-de-france-inter_6817557_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-02T13:41:15Z",
+      "title": "Présidentielle 2027 : Gabriel Attal veut mener sa campagne « jusqu’à son terme », malgré des sondages défavorables, et continue de plaider pour une primaire",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-et-continue-de-plaider-pour-une-primaire_6817554_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T13:41:07Z",
+      "title": "Environnement : Marine Le Pen veut un référendum pour retirer le \"principe de précaution\" de la Constitution",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-de-la-constitution_VN-202612020553.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T13:41:04Z",
+      "title": "Primaire de la droite et du centre: \"On a jusqu'à Noël pour décider d'un mode de départage\", estime Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-on-a-jusqu-a-noel-pour-decider-d-un-mode-de-departage-estime-gabriel-attal_VN-202612020552.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T13:40:00Z",
+      "title": "Présidentielle: \"C'est la France du terrain qui est en train de se lever\", affirme David Lisnard, donné au second tour pour la première fois dans un sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-c-est-la-france-du-terrain-qui-est-en-train-de-se-lever-affirme-david-lisnard-donne-au-second-tour-pour-la-premiere-fois-dans-un-sondage_VN-202612020551.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Emmanuel Macron assure qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-assure-quil-serait-en-mesure-de-battre-marine-le-pen-une-troisieme-fois-sil-pouvait-se-representer-02-12-2026-KCB7LITYQFHXVDG3C4ZRIYZNQQ.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-02T13:42:02Z",
+      "title": "Présidentielle 2027 : Un sondage qualifie Lisnard pour le deuxième tour, s’il est seul candidat à droite",
+      "url": "https://www.20minutes.fr/politique/4267351-20261202-presidentielle-2027-sondage-qualifie-lisnard-deuxieme-tour-seul-candidat-droite"
+    }
+  ],
+  "schema_version": "1.0"
+}
