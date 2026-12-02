@@ -1,0 +1,125 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-02T23:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T22:52:04Z",
+      "title": "\"Je pense qu'il sera le plus raté de la Ve République\": Edouard Philippe tacle le second quinquennat d'Emmanuel Macron",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-pense-qu-il-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-tacle-le-second-quinquennat-d-emmanuel-macron_AN-202612020973.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-02T22:41:04Z",
+      "title": "Présidentielle: \"Édouard Philippe ne propose rien de fondamentalement différent de ce qu'a fait Emmanuel Macron\", assure Arthur Delaporte, porte-parole du groupe Socialistes à l'Assemblée",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-ne-propose-rien-de-fondamentalement-different-de-ce-qu-a-fait-emmanuel-macron-assure-arthur-delaporte-porte-parole-du-groupe-socialistes-a-l-assemblee_VN-202612020969.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-02T22:15:22Z",
+      "title": "Présidentielle 2027 : « Si Edouard Philippe ne veut pas de la primaire, la primaire n’aura pas lieu », estime Gabriel Attal",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-si-edouard-philippe-ne-veut-pas-de-la-primaire-la-primaire-naura-pas-lieu-estime-gabriel-attal"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-02T21:56:37Z",
+      "title": "« La République a un moteur, c’est l’école » : Gabriel Attal place l’éducation au cœur de ses propositions",
+      "url": "https://www.publicsenat.fr/actualites/education/la-republique-a-un-moteur-cest-lecole-gabriel-attal-place-leducation-au-coeur-de-ses-propositions"
+    }
+  ],
+  "schema_version": "1.0"
+}
