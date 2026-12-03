@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T06:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-03T06:10:00Z",
+      "title": "Parler de fond, l’impossible mission d’une droite perdue dans ses divisions",
+      "url": "https://www.liberation.fr/politique/elections/parler-de-fond-limpossible-mission-dune-droite-perdue-dans-ses-divisions-20261203_BUY5ENCEDNC7BDNS35X5OHNVBA/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T05:46:24Z",
+      "title": "À suivre Loïc de la Mornais : Édouard Philiipe, l'horizon s'assombrit ?",
+      "url": "https://www.franceinfo.fr/politique/a-suivre-loic-de-la-mornais-edouard-philiipe-l-horizon-s-assombrit_8312196.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T06:13:21Z",
+      "title": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T06:15:41Z",
+      "title": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - \"Le quinquennat le plus raté\": Édouard Philippe désigne Emmanuel Macron comme le pire président de la Ve République",
+      "url": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-le-quinquennat-le-plus-rate-edouard-philippe-designe-emmanuel-macron-comme-le-pire-president-de-la-ve-republique_VN-202612030176.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T06:13:38Z",
+      "title": "DIRECT. Présidentielle 2027: Édouard Philippe étrille le second quinquennat \"raté\" d'Emmanuel Macron et provoque la colère de l'entourage du président",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
