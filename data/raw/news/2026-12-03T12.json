@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T12:18:30Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-03T11:42:32Z",
+      "title": "Présidentielle 2027 : les sociétés de Teddy Riner condamnées pour impayés à hauteur de 100 000 euros",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-societes-de-teddy-riner-condamnees-pour-impayes-a-hauteur-de-100-000-euros-20261203_PAAEEI2RFBGAJHHFTRDIC6OQ4M/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T11:44:51Z",
+      "title": "Mathieu Lefèvre, porte-parole du gouvernement, et soutien d'Édouard Philippe",
+      "url": "https://www.franceinfo.fr/elections/mathieu-lefevre-porte-parole-du-gouvernement-et-soutien-d-edouard-philippe_8312610.html"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T11:42:01Z",
+      "title": "Présidentielle 2027: Raphaël Glucksmann promet que \"nous allons gagner ensemble\" après le ralliement de Karim Bouamrane",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-raphael-glucksmann-promet-que-nous-allons-gagner-ensemble-apres-le-ralliement-de-karim-bouamrane_AN-202612030468.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:10:47Z",
+      "title": "Bonjour chez vous ! — Que se passe-t-il avec David Lisnard ?",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/que-se-passe-t-il-avec-david-lisnard-e0"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:10:44Z",
+      "title": "Bonjour chez vous ! — Carole Delga : « A force de matraquer les régions, nous sommes exsangues ! »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/carole-delga-a-force-de-matraquer-les-regions-nous-sommes-exsangues-e0"
+    }
+  ],
+  "schema_version": "1.0"
+}
