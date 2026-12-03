@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;939eca17&#46;1796314699&#46;561f311\n<P>https&#58;&#47;&#47;errors&",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-03T16:18:16Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-03T16:08:56Z",
+      "title": "Reconquête ! confie ses comptes à un ancien proche de la « GUD connection » sanctionné pour manquements « graves »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/03/reconquete-confie-ses-comptes-a-un-ancien-proche-de-la-gud-connection-sanctionne-pour-manquements-graves_6817911_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Une honte » : Édouard Philippe ulcère chez Macron avec sa sortie sur le « quinquennat le plus raté de la Ve République »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/une-honte-edouard-philippe-ulcere-chez-macron-avec-sa-sortie-sur-le-quinquennat-le-plus-rate-de-la-ve-republique-03-12-2026-DAF5FD7IDVDRJGP2ALRYVB25ZA.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-03T15:23:09Z",
+      "title": "2027 : un collectif d’une douzaine de personnalités de la droite et du centre cherche à peser sur la présidentielle",
+      "url": "https://www.publicsenat.fr/actualites/politique/2027-un-collectif-dune-douzaine-de-personnalites-de-la-droite-et-du-centre-cherche-a-peser-sur-la-presidentielle"
+    }
+  ],
+  "schema_version": "1.0"
+}
