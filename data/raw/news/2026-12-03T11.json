@@ -1,0 +1,178 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T11:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-03T11:03:46Z",
+      "title": "Présidentielle 2027 : Marine Le Pen affirme qu’elle dénoncera la reconnaissance d’un Etat de Palestine si elle est élue",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-marine-le-pen-affirme-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue_6817865_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-03T10:45:31Z",
+      "title": "Pour mobiliser la jeunesse, Jean-Luc Mélenchon veut ancrer le droit de vote à 16 ans dans la Constitution",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/pour-mobiliser-la-jeunesse-jean-luc-melenchon-veut-ancrer-le-droit-de-vote-a-16-ans-dans-la-constitution-20261203"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-03T11:07:18Z",
+      "title": "Marine Le Pen dénoncera la reconnaissance d’un Etat de Palestine si elle est élue présidente",
+      "url": "https://www.liberation.fr/politique/elections/marine-le-pen-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-presidente-20261203_CTOFJM5H6NDRHMOWBFBR544NAQ/"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T10:42:08Z",
+      "title": "REPORTAGE. \"On voudrait un changement radical\" : en Guadeloupe, Jordan Bardella accueilli par les militants RN au premier jour d'une discrète visite",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/on-voudrait-un-changement-radical-en-guadeloupe-jordan-bardella-accueilli-par-les-militants-rn-mais-chahute-par-des-opposants_8312475.html"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T10:43:56Z",
+      "title": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html"
+    },
+    {
+      "candidate_ids": [
+        "le_maire"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T10:18:23Z",
+      "title": "L'ex-ministre de l'Economie Bruno Le Maire visé par une plainte pour \"faux et usage de faux\" concernant l'ampleur du déficit public",
+      "url": "https://www.franceinfo.fr/politique/bruno-le-maire/l-ex-ministre-de-l-economie-bruno-le-maire-vise-par-une-plainte-pour-faux-et-usage-de-faux-concernant-l-ampleur-du-deficit-public_8312418.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T10:39:57Z",
+      "title": "\"Un État terroriste\": Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue présidente en 2027",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-etat-terroriste-marine-le-pen-assure-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue-presidente-en-2027_AD-202612030421.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-03-12-2026-4YARNAHTXVHWNPJKDLBIK3VJLU.php"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et annonce son ralliement à Raphaël Glucksmann",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-annonce-son-ralliement-a-raphael-glucksmann-03-12-2026-PHKHW2GBQBGJHBAFQHFWMFJ6BA.php"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-03T10:31:07Z",
+      "title": "Présidentielle 2027 : Pourquoi les casseroles de Bardella (et des autres) ne plombent pas la popularité du RN ?",
+      "url": "https://www.20minutes.fr/politique/4267387-20261203-presidentielle-2027-pourquoi-casseroles-bardella-autres-plombent-popularite-rn"
+    }
+  ],
+  "schema_version": "1.0"
+}
