@@ -1,0 +1,181 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T17:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "zemmour"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-03T16:45:04Z",
+      "title": "Quand Sarah Knafo, numéro deux de Reconquête !, éclipse Eric Zemmour, son compagnon et candidat à la présidentielle",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/03/quand-sarah-knafo-numero-deux-de-reconquete-eclipse-eric-zemmour-son-compagnon-et-candidat-a-la-presidentielle_6817919_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-03T17:09:21Z",
+      "title": "«Il y a match» : à Ajaccio, Édouard Philippe durcit le ton contre David Lisnard et prend encore ses distances avec Emmanuel Macron",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/il-y-a-match-a-ajaccio-edouard-philippe-durcit-le-ton-contre-lisnard-et-prend-ses-distances-avec-macron-20261203"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-03T16:15:00Z",
+      "title": "« C’est notre Chirac » : David Lisnard, la percée dans les territoires ruraux ?",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-notre-chirac-david-lisnard-la-percee-dans-les-territoires-ruraux-20261203"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T17:12:28Z",
+      "title": "David Lisnard: \"Il y a un vrai travail de fond et de terrain\", affirme Quentin Hoster, directeur adjoint de Nouvelle Énergie",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-il-y-a-un-vrai-travail-de-fond-et-de-terrain-affirme-quentin-hoster-directeur-adjoint-de-nouvelle-energie_VN-202612030712.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T17:08:45Z",
+      "title": "LES ÉCLAIREURS - Ce que disait David Lisnard sur Twitter entre 2010 et 2013",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-eclaireurs-ce-que-disait-david-lisnard-sur-twitter-entre-2010-et-2013_VN-202612030709.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : David Lisnard vise les 200 000 adhérents d’ici la fin d’année",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-vise-les-200-000-adherents-dici-la-fin-dannee-03-12-2026-VYNJ7OJJQFHVNIJGDJARXCG6WU.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Je n’irai plus te voir à Noël » : critiquée, Mathilde Panot défend son idée pour « convaincre » parents et grands-parents de voter Mélenchon",
+      "url": "https://www.leparisien.fr/elections/presidentielle/je-nirai-plus-te-voir-a-noel-critiquee-mathilde-panot-defend-son-idee-pour-convaincre-parents-et-grands-parents-de-voter-melenchon-03-12-2026-4EZLXPAZV5D5ZH7S4HRRBH2OYU.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-03T16:33:00Z",
+      "title": "Présidentielle 2027 : Revirement, blagues douteuses… Faut-il faire le ménage dans ses tweets quand on est candidat ?",
+      "url": "https://www.20minutes.fr/politique/4267593-20261203-presidentielle-2027-revirement-blagues-douteuses-faut-faire-menage-tweets-quand-candidat"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "philippe",
+        "riner"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-11-30T08:11:58Z",
+      "title": "Sens Public — Présidentielle : L’homme providentiel, une obsession française",
+      "url": "https://www.publicsenat.fr/emission/sens-public/presidentielle-lhomme-providentiel-une-obsession-francaise-e0"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-03T16:00:58Z",
+      "title": "Le quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", tacle Édouard Philippe",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-le-quinquennat-d-emmanuel-macron-sera-le-plus-rat%C3%A9-de-la-ve-r%C3%A9publique-tacle-%C3%A9douard-philippe"
+    }
+  ],
+  "schema_version": "1.0"
+}
