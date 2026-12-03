@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T13:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T12:37:36Z",
+      "title": "ÉDITO. Emmanuel Macron battrait-il Marine Le Pen une troisième fois ?",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-battrait-il-marine-le-pen-une-troisieme-fois_8312679.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-03T12:27:17Z",
+      "title": "Edouard Philippe sous pression... jusque dans son camp ? Les Informés du mercredi 2 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/edouard-philippe-sous-pression-jusque-dans-son-camp-les-informes-du-mercredi-2-decembre-2026_8296545.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T12:33:27Z",
+      "title": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
+      "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
