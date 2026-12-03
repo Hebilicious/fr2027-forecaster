@@ -1,0 +1,18 @@
+# Candidates' portraits (app/web/src/assets/portraits/<id>.webp), made by `moon run web:portraits`.
+# The Live workflow runs it after a field change adds a candidate: for each candidate without a file
+# it takes the lead image of their French Wikipedia article (config/sources.yaml), else the image
+# of their Wikidata item, finds the face and crops it. Nothing here is needed for that.
+
+# An image address for a candidate whose Wikipedia article has no usable image (or has none). It is
+# used before Wikipedia. Add one, then run `moon run web:portraits`.
+image_urls:
+  # Selma Labib has no Wikipedia article. Her portrait of the NPA-Révolutionnaires campaign leaflet and this video
+  # frame (Candidator, from her campaign video) show the same person.
+  labib: https://www.candidator.fr/assets/img/candidats/selma_labib_presi2027.webp
+  # Sébastien Bonnal has no Wikipedia article. His publisher's author page for "Un chemin" (the book that
+  # announces his candidacy, https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2) carries this photo.
+  bonnal: https://res.cloudinary.com/librinova/image/upload/c_limit,w_1280,f_auto,q_auto/files/202608/115590/author-115590.jpg
+
+# Candidates shown with initials, and why. The portrait step adds a line here when it finds nothing
+# for a new candidate, and a test fails for a candidate who has neither a file nor a line.
+no_portrait: {}

@@ -50,6 +50,14 @@ tasks:
       cache: false
       runInCI: false
 
+  portraits:
+    description: "Make src/assets/portraits/<id>.webp for each candidate without one: the lead image of their Wikipedia article, cropped around the face (needs Python with scripts/requirements.txt)."
+    command: "node"
+    args: ["scripts/portraits.ts"]
+    options:
+      cache: false
+      runInCI: false
+
   i18n-check:
     description: "Fail when a dictionary lacks a locale listed in intlayer.config.ts."
     command: "intlayer"
