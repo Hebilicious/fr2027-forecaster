@@ -5,7 +5,8 @@ name: Live
 # changed, commit the new data to main, and publish the public site to Cloudflare.
 # From the inbox: X drops and events are committed; polls are proposed in a pull request and
 # committed when a blind poll_check from another Grok Bot run matches them; field changes are
-# applied to config/candidates.yaml and logged in research/LOG.md (docs/grok-bot.md).
+# applied to config/candidates.yaml and logged in research/LOG.md (docs/grok-bot.md). A candidate
+# a field change adds gets a portrait from their Wikipedia article in the same run.
 # It also runs on every merge to main, so the page follows main. Its own data commits are pushed
 # with GITHUB_TOKEN, which starts no workflow, so they don't start it again.
 on:
@@ -167,6 +168,29 @@ jobs:
               echo "::warning title=format::oxfmt failed; the field change is committed unformatted"
           fi
 
+      # A candidate the inbox just added has no portrait yet: make it from their Wikipedia article's
+      # image (docs/grok-bot.md, config/portraits.yaml), refresh the Wikipedia links, and rebuild the
+      # site so the photo is in this run's deploy. Also retries a candidate whose image could not be
+      # fetched earlier. Never stops the run: without a portrait the site shows initials.
+      - name: Make portraits for new candidates
+        id: portraits
+        run: |
+          pending=$(cd app/web && node scripts/portraits.ts --pending)
+          if [ -z "$pending" ]; then exit 0; fi
+          echo "Candidates without a portrait: $(echo $pending)"
+          if python3 -m venv "$RUNNER_TEMP/portraits-venv" &&
+            "$RUNNER_TEMP/portraits-venv/bin/pip" install -q -r app/web/scripts/requirements.txt; then
+            PORTRAIT_PYTHON="$RUNNER_TEMP/portraits-venv/bin/python" moon run web:portraits ||
+              echo "::warning title=portraits::some portraits could not be made; the next run tries again"
+            moon run web:articles || echo "::warning title=portraits::the Wikipedia links could not be refreshed"
+            pnpm exec oxfmt app/web/src/articles.ts config/portraits.yaml ||
+              echo "::warning title=format::oxfmt failed; the portrait files are committed unformatted"
+            moon run web:build || { echo "::error::the site no longer builds with the new portraits"; exit 1; }
+            echo "ids=$(echo $pending | tr ' ' ',')" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning title=portraits::could not install OpenCV; the next run tries again"
+          fi
+
       - name: Ingest, refit, validate
         run: |
           $FR2027 ingest
@@ -177,12 +201,18 @@ jobs:
       # Only data/, plus the field files when the inbox applied a field change in this run.
       - name: Commit data to main
         id: commit
+        env:
+          PORTRAITS: ${{ steps.portraits.outputs.ids }}
         run: |
           field_files=(config/candidates.yaml config/sources.yaml research/LOG.md)
+          portrait_files=(app/web/src/assets/portraits app/web/src/articles.ts config/portraits.yaml)
           changes=$(jq -r 'join(", ")' .inbox/field-changes.json 2>/dev/null || true)
           allowed=(':(exclude)data')
           if [ -n "$changes" ]; then
             for f in "${field_files[@]}"; do allowed+=(":(exclude)$f"); done
+          fi
+          if [ -n "$PORTRAITS" ]; then
+            for f in "${portrait_files[@]}"; do allowed+=(":(exclude)$f"); done
           fi
           stray=$(git status --porcelain --untracked-files=all -- . "${allowed[@]}")
           if [ -n "$stray" ]; then
@@ -190,10 +220,12 @@ jobs:
           fi
           git add -A -- data
           if [ -n "$changes" ]; then git add -- "${field_files[@]}"; fi
+          if [ -n "$PORTRAITS" ]; then git add -A -- "${portrait_files[@]}"; fi
           if git diff --cached --quiet; then echo "No new data."; exit 0; fi
           areas=$(git diff --cached --name-only | awk -F/ '$2 == "raw" { print $3 } $2 == "forecasts" { print "forecast" } $2 == "forward" { print "forward" }' | sort -u | paste -sd, -)
           message="chore(data): ${areas:-clean files} $(date -u +%Y-%m-%dT%H)Z"
           if [ -n "$changes" ]; then message="$message; field: $changes (Grok Bot field_change)"; fi
+          if [ -n "$PORTRAITS" ]; then message="$message; portraits: $PORTRAITS"; fi
           git commit -q -m "$message"
           for attempt in 1 2 3; do
             if git push -q origin HEAD:main; then

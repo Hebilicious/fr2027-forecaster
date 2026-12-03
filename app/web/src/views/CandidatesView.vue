@@ -6,10 +6,9 @@ import { articleFor, byFamily } from "../candidates"
 import CandidateAvatar from "../components/CandidateAvatar.vue"
 import FieldFilter from "../components/FieldFilter.vue"
 import { standing } from "../field"
-import { list, probability, safeUrl, shareWithInterval } from "../format"
+import { probability, safeUrl, shareWithInterval } from "../format"
 import { labelOf } from "../labels"
 import { PARTY_SITES, PROGRAMMES } from "../links"
-import { CREDITS } from "../portraits"
 import { useFieldFilter } from "../useFieldFilter"
 
 const props = defineProps<{ forecast: Forecast }>()
@@ -27,21 +26,6 @@ const standings = computed(
 // The reader's own Wikipedia when it has the article, else the French one, labelled as such.
 const articles = computed(
   () => new Map(props.forecast.candidates.map((c) => [c.candidate_id, articleFor(c.candidate_id, locale.value)])),
-)
-const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name, "fr")
-const credited = computed(() =>
-  props.forecast.candidates
-    .flatMap((c) => {
-      const credit = CREDITS[c.candidate_id]
-      return credit ? [{ id: c.candidate_id, name: c.name, credit }] : []
-    })
-    .toSorted(byName),
-)
-const uncredited = computed(() =>
-  props.forecast.candidates
-    .filter((c) => !CREDITS[c.candidate_id])
-    .toSorted(byName)
-    .map((c) => c.name),
 )
 </script>
 
@@ -136,25 +120,6 @@ const uncredited = computed(() =>
           </p>
         </li>
       </ul>
-    </section>
-
-    <section aria-labelledby="credits-title" class="card rise" :style="{ '--i': groups.length }">
-      <header class="card-head">
-        <h2 id="credits-title">{{ content.photoCredits }}</h2>
-        <p class="secondary small">{{ content.photoCreditsNote }}</p>
-      </header>
-      <ul class="credits small">
-        <li v-for="c in credited" :key="c.id">
-          <span class="credit-name">{{ c.name }}</span>
-          <span class="secondary">{{ c.credit.author }}</span>
-          <span>
-            <a v-if="c.credit.licenseUrl" :href="safeUrl(c.credit.licenseUrl)" rel="noopener noreferrer">{{ c.credit.license }}</a>
-            <span v-else>{{ c.credit.license }}</span>
-            · <a :href="safeUrl(c.credit.file)" rel="noopener noreferrer">{{ content.commons }}</a>
-          </span>
-        </li>
-      </ul>
-      <p v-if="uncredited.length" class="muted small none">{{ content.photoCreditsNone({ names: list(uncredited, locale) }) }}</p>
     </section>
   </div>
 </template>
@@ -298,31 +263,5 @@ h3 {
   flex-wrap: wrap;
   gap: 4px 16px;
   font-size: 0.8rem;
-}
-
-.credits {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 2px 28px;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
-}
-
-.credits li {
-  display: grid;
-  gap: 1px;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--grid);
-  overflow-wrap: anywhere;
-}
-
-.credit-name {
-  color: var(--ink);
-  font-weight: 500;
-}
-
-.none {
-  margin-top: 16px;
 }
 </style>

@@ -1,4 +1,4 @@
-import { insert, t, type Dictionary } from "intlayer"
+import { t, type Dictionary } from "intlayer"
 
 export default {
   key: "candidates-view",
@@ -149,75 +149,5 @@ export default {
       "zh-Hans": "竞选纲领尚未发布",
       th: "ยังไม่เผยแพร่นโยบายหาเสียง",
     }),
-    photoCredits: t({
-      fr: "Crédits photographiques",
-      "en-GB": "Photo credits",
-      de: "Bildnachweise",
-      it: "Crediti fotografici",
-      "es-ES": "Créditos fotográficos",
-      "pt-PT": "Créditos fotográficos",
-      nl: "Fotocredits",
-      pl: "Autorzy zdjęć",
-      ru: "Авторы фотографий",
-      uk: "Автори фотографій",
-      ja: "写真クレジット",
-      ko: "사진 출처",
-      "zh-Hans": "图片来源",
-      th: "เครดิตภาพ",
-    }),
-    photoCreditsNote: t({
-      fr: "Chaque portrait est l'image principale de l'article Wikipédia en français du candidat, retenue seulement sous licence libre, recadrée sur le visage selon la même règle pour tous et montrée en noir et blanc.",
-      "en-GB":
-        "Each portrait is the lead image of the candidate's French Wikipedia article, taken only under a free licence, cropped around the face by the same rule for everyone and shown in black and white.",
-      de: "Jedes Porträt ist das Hauptbild des französischen Wikipedia-Artikels der Person, nur unter freier Lizenz übernommen, nach derselben Regel für alle auf das Gesicht zugeschnitten und in Schwarz-Weiß gezeigt.",
-      it: "Ogni ritratto è l'immagine principale della voce di Wikipedia in francese del candidato, ripresa solo se sotto licenza libera, ritagliata sul volto con la stessa regola per tutti e mostrata in bianco e nero.",
-      "es-ES":
-        "Cada retrato es la imagen principal del artículo de Wikipedia en francés del candidato, tomada solo si tiene licencia libre, recortada sobre el rostro con la misma regla para todos y mostrada en blanco y negro.",
-      "pt-PT":
-        "Cada retrato é a imagem principal do artigo da Wikipédia em francês do candidato, usada apenas sob licença livre, recortada no rosto segundo a mesma regra para todos e mostrada a preto e branco.",
-      nl: "Elk portret is de hoofdafbeelding van het Franstalige Wikipedia-artikel over de kandidaat, alleen gebruikt onder een vrije licentie, voor iedereen volgens dezelfde regel op het gezicht bijgesneden en in zwart-wit weergegeven.",
-      pl: "Każdy portret to główne zdjęcie artykułu o kandydacie w francuskiej Wikipedii, wykorzystane wyłącznie na wolnej licencji, przycięte do twarzy według tej samej zasady dla wszystkich i pokazane w czerni i bieli.",
-      ru: "Каждый портрет — главное изображение статьи кандидата во французской Википедии, взятое только по свободной лицензии, обрезанное по лицу по единому для всех правилу и показанное в чёрно-белом виде.",
-      uk: "Кожен портрет — головне зображення статті кандидата у франкомовній Вікіпедії, узяте лише за вільною ліцензією, обрізане по обличчю за єдиним для всіх правилом і показане чорно-білим.",
-      ja: "各肖像は、候補者のフランス語版ウィキペディア記事のメイン画像のうち自由ライセンスのものに限って使用し、全員同じ基準で顔を中心に切り抜き、白黒で表示しています。",
-      ko: "각 인물 사진은 후보의 프랑스어 위키백과 문서 대표 이미지 가운데 자유 라이선스인 것만 사용했으며, 모두 같은 기준으로 얼굴을 중심으로 잘라 흑백으로 표시합니다.",
-      "zh-Hans":
-        "每张肖像均取自候选人法语维基百科条目的主图，仅采用自由许可的图片，按统一规则以面部为中心裁切，并以黑白显示。",
-      th: "ภาพบุคคลแต่ละภาพเป็นภาพหลักของบทความวิกิพีเดียภาษาฝรั่งเศสของผู้สมัคร ใช้เฉพาะภาพที่มีสัญญาอนุญาตเสรี ครอบตัดที่ใบหน้าตามเกณฑ์เดียวกันสำหรับทุกคน และแสดงเป็นขาวดำ",
-    }),
-    commons: t({
-      fr: "Wikimedia Commons",
-      "en-GB": "Wikimedia Commons",
-      de: "Wikimedia Commons",
-      it: "Wikimedia Commons",
-      "es-ES": "Wikimedia Commons",
-      "pt-PT": "Wikimedia Commons",
-      nl: "Wikimedia Commons",
-      pl: "Wikimedia Commons",
-      ru: "Викисклад",
-      uk: "Вікісховище",
-      ja: "ウィキメディア・コモンズ",
-      ko: "위키미디어 공용",
-      "zh-Hans": "维基共享资源",
-      th: "วิกิมีเดียคอมมอนส์",
-    }),
-    photoCreditsNone: insert(
-      t({
-        fr: "Pas de photographie sous licence libre : {{names}}.",
-        "en-GB": "No freely licensed photograph: {{names}}.",
-        de: "Kein frei lizenziertes Foto: {{names}}.",
-        it: "Nessuna foto con licenza libera: {{names}}.",
-        "es-ES": "Sin fotografía con licencia libre: {{names}}.",
-        "pt-PT": "Sem fotografia com licença livre: {{names}}.",
-        nl: "Geen foto onder een vrije licentie: {{names}}.",
-        pl: "Brak zdjęcia na wolnej licencji: {{names}}.",
-        ru: "Нет фотографии под свободной лицензией: {{names}}.",
-        uk: "Немає фотографії за вільною ліцензією: {{names}}.",
-        ja: "自由ライセンスの写真なし：{{names}}",
-        ko: "자유 라이선스 사진 없음: {{names}}",
-        "zh-Hans": "无自由许可照片：{{names}}。",
-        th: "ไม่มีภาพถ่ายที่มีสัญญาอนุญาตเสรี: {{names}}",
-      }),
-    ),
   },
 } satisfies Dictionary

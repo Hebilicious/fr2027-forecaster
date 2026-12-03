@@ -23,7 +23,8 @@ No person is in the loop. Grok Bot is the only agent that collects and edits: it
 checks each poll blind from another routine run before it counts, and sends sourced field
 changes ([grok-bot.md](grok-bot.md)). The Live workflow validates every item and commits only
 files under `data/`, plus `config/candidates.yaml`, `config/sources.yaml` and `research/LOG.md`
-when a field change it applied in the same run explains them.
+when a field change it applied in the same run explains them, and a new candidate's portrait
+(`app/web/src/assets/portraits/`, `app/web/src/articles.ts`, `config/portraits.yaml`) when the run made one.
 
 ## One-time setup
 

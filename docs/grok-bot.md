@@ -420,6 +420,13 @@ a schema error), or applies it: the changed candidate and slot blocks, `as_of`, 
 `config/sources.yaml` for a new candidate, and an entry in `research/LOG.md` marked
 "via Grok Bot field_change `<change_id>`", committed with the next data commit.
 
+A new candidate's portrait comes from the `wikipedia` title you send: Live takes the lead image of
+that French Wikipedia article (or the image of its Wikidata item), centres the crop on the face, and
+publishes it in the same run. So give the exact title of the person's own article whenever one exists,
+check that it is them and not a namesake, and send `null` only when there is none. You do not send a
+photo. Someone without an article or an image shows initials until a person adds an address in
+`config/portraits.yaml`.
+
 ## Checking that it works
 
 - `curl -s -H "Authorization: Bearer $INBOX_BOT_TOKEN" <INBOX>/inbox/items` lists each item and
