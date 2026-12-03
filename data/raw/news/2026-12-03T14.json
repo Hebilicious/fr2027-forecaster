@@ -1,0 +1,199 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T14:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-03T14:00:09Z",
+      "title": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T13:52:12Z",
+      "title": "\"Des propos misogynes et orduriers\" : il se passe quelque chose avec les vieux tweets de David Lisnard, relayés en masse par le RN",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/des-propos-misogynes-et-orduriers-il-se-passe-quelque-chose-avec-les-vieux-tweets-de-david-lisnard-relayes-en-masse-par-le-rn_8312466.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T13:30:01Z",
+      "title": "La condamnation de Robert Ménard pour avoir refusé de marier un étranger sous OQTF divise l'Association des maires de France",
+      "url": "https://www.franceinfo.fr/politique/la-condamnation-de-robert-menard-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf-divise-l-association-des-maires-de-france_8312748.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T13:17:54Z",
+      "title": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente_8312739.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T14:10:40Z",
+      "title": "Le déplacement de Jordan Bardella aux Antilles perturbé par une poignée d'opposants",
+      "url": "https://www.bfmtv.com/politique/front-national/video-le-deplacement-de-jordan-bardella-aux-antilles-perturbe-par-une-poignee-d-opposants_VN-202612030566.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T13:42:45Z",
+      "title": "Banquet du Canon français: \"C'est aussi un art de vivre à la française\", défend David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-c-est-aussi-un-art-de-vivre-a-la-francaise-defend-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030540.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T13:39:18Z",
+      "title": "\"Je ne veux pas faire du 'en même temps'\", assure David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, qui refuse les \"accords d'appareil\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-veux-pas-faire-du-en-meme-temps-assure-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-qui-refuse-les-accords-d-appareil_VN-202612030537.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T13:32:39Z",
+      "title": "\"Les 10 dernières années sont un échec\", juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/video-les-10-dernieres-annees-sont-un-echec-juge-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030529.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T13:27:09Z",
+      "title": "Présidentielle 2027: \"Je suis dans la compétition maintenant\", déclare David Lisnard, candidat Nouvelle Énergie à l'élection, concernant des sondages favorables",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-je-suis-dans-la-competition-maintenant-declare-david-lisnard-candidat-nouvelle-energie-a-l-election-concernant-des-sondages-favorables_VN-202612030521.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Andréa Kotarac, porte-parole de Marine Le Pen, était présent au mariage de Frédéric Chatillon, figure sulfureuse de l’extrême droite",
+      "url": "https://www.leparisien.fr/politique/andrea-kotarac-porte-parole-de-marine-le-pen-etait-present-au-mariage-de-frederic-chatillon-figure-sulfureuse-de-lextreme-droite-03-12-2026-VQ37LU67KNB4XPOTNIVK5BHKIA.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-03T13:07:03Z",
+      "title": "Primaire de la droite et du centre : « Si en février nous avons plus d’un candidat, alors on pourrait voir s’installer le duel entre Madame Le Pen et Monsieur Mélenchon », prévient Gérard Larcher",
+      "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-si-en-fevrier-nous-avons-plus-dun-candidat-alors-on-pourrait-voir-sinstaller-le-duel-entre-madame-le-pen-et-monsieur-melenchon"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-03T13:04:19Z",
+      "title": "Présidentielle 2027 : « Notre devoir, c’est d’éliminer Mélenchon au premier tour et Marine Le Pen au second », martèle Valérie Pécresse",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
+    }
+  ],
+  "schema_version": "1.0"
+}
