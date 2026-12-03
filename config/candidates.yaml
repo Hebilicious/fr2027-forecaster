@@ -4,7 +4,7 @@
 # Each candidate belongs to exactly one slot. A slot draws at most one option, and an option lists
 # the candidates who run together; 1 - sum(p) is the chance nobody from the slot runs.
 schema_version: "1.0"
-as_of: 2026-12-01
+as_of: 2026-12-03
 blocs: [far_left, left, centre, right, far_right, other]
 candidates:
   - id: arthaud
@@ -153,14 +153,16 @@ candidates:
     name: "Karim Bouamrane"
     party: "Parti socialiste (PS)"
     bloc: left
-    status: declared
+    status: withdrawn
     declared_on: 2026-06-09
-    notes: "Declared 9 Jun 2026; confirmed (26 Aug 2026) he will not take part in the PS primary."
+    notes: "Withdrew on 3 December 2026 on BFMTV-RMC and endorsed Raphaël Glucksmann. Had declared on 9 June 2026 and confirmed on 26 August 2026 that he would not take part in the PS primary."
     sources:
       - url: "https://www.lefigaro.fr/politique/presidentielle-2027-je-suis-candidat-annonce-karim-bouamrane-ps-20260609"
         date: 2026-06-09
       - url: "https://www.bfmtv.com/politique/parti-socialiste/se-renfermer-entre-nous-karim-bouamrane-confirme-sa-non-participation-a-la-primaire-socialiste-pour-la-presidentielle-2027_AN-202608260150.html"
         date: 2026-08-26
+      - url: "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-de-saint-ouen-sur-seine-karim-bouamrane-retire-sa-candidature-et-soutient-desormais-raphael-glucksmann_AN-202612030280.html"
+        date: 2026-12-03
   - id: cazeneuve
     name: "Bernard Cazeneuve"
     party: "La Convention"
@@ -475,9 +477,9 @@ slots:
     options:
       - { run: [ruffin], p: 0 }
   - id: bouamrane
-    rationale: "Declared 9 June 2026 outside the primary."
+    rationale: "Withdrew on 3 December 2026 on BFMTV-RMC and endorsed Raphaël Glucksmann (BFMTV, Le Parisien with AFP, Le Figaro). Remains in the slot at p 0."
     options:
-      - { run: [bouamrane], p: 0.15 }
+      - { run: [bouamrane], p: 0 }
   - id: cazeneuve
     rationale: "Declared 16 July 2026 outside the primary; not tested in any poll."
     options:

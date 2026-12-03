@@ -4,6 +4,17 @@ Dated entries for every assumption, parameter change, source added or dropped, a
 
 ## 2026-12-03
 
+### Field: 2026-12-03-bouamrane-withdraws (via Grok Bot field_change `2026-12-03-bouamrane-withdraws`)
+
+Karim Bouamrane, the Socialist mayor of Saint-Ouen-sur-Seine, withdrew from the 2027 presidential election on 3 December 2026 on BFMTV-RMC and said he now supports Raphaël Glucksmann.
+
+Karim Bouamrane withdrew on 3 December 2026 on BFMTV-RMC (BFMTV; Le Parisien with AFP; Le Figaro), saying Raphaël Glucksmann is 'the best candidate to embody social democracy' and that he would attend Glucksmann's rally on 6 December. Status changes from declared to withdrawn. Slot bouamrane probability set from 0.15 to 0: a withdrawn candidate stays in the slot at p 0.
+
+- `config/candidates.yaml`: `bouamrane` status declared → withdrawn; slot `bouamrane` bouamrane 0.15 → bouamrane 0; `as_of` 2026-12-03.
+- Sources: [Présidentielle 2027: le maire de Saint-Ouen-sur-Seine Karim Bouamrane retire sa candidature et "soutient désormais Raphaël Glucksmann"](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-de-saint-ouen-sur-seine-karim-bouamrane-retire-sa-candidature-et-soutient-desormais-raphael-glucksmann_AN-202612030280.html), [Présidentielle 2027 : Karim Bouamrane retire sa candidature et annonce son ralliement à Raphaël Glucksmann](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-annonce-son-ralliement-a-raphael-glucksmann-03-12-2026-PHKHW2GBQBGJHBAFQHFWMFJ6BA.php), [Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann](https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2026-12-03T21:31Z`); checked and applied by the Live workflow.
+
 ### Web: portraits come with new candidates, and the licence rules are gone
 
 Candidates added by a field change (Natacha Polony, Teddy Riner, Christine Lagarde) showed initials: portraits had been made once, by hand, on 16 October, and nothing made one for anybody added later. The owner decided to drop the licence rules and make the pipeline do it.
