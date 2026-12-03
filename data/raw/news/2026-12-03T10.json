@@ -1,0 +1,166 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T10:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-03T09:30:07Z",
+      "title": "Présidentielle 2027 : la dangereuse trumpisation de la campagne",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-la-dangereuse-trumpisation-de-la-campagne_6817852_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-03T10:09:49Z",
+      "title": "Voter Philippe face à Le Pen ? Bruno Retailleau attend de voir",
+      "url": "https://www.liberation.fr/politique/voter-philippe-face-a-le-pen-bruno-retailleau-attend-de-voir-20261203_5RQR2JZCQVCN7NUKM66LXQFHWM/"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-03T10:09:39Z",
+      "title": "N’ayant pas réussi à convaincre, Karim Bouamrane retire sa candidature à l’élection présidentielle et se rallie à Raphaël Glucksmann",
+      "url": "https://www.liberation.fr/politique/elections/nayant-pas-reussi-a-convaincre-karim-bouamrane-retire-sa-candidature-a-lelection-presidentielle-et-se-rallie-a-raphael-glucksmann-20261203_LZ2MQOFVEJGVFED375C7IJ4VCM/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-03T09:17:03Z",
+      "title": "2027, une présidentielle sans écolo ? Nos journalistes répondent dans «Chez Pol, l’émission»",
+      "url": "https://www.liberation.fr/politique/elections/2027-une-presidentielle-sans-ecolo-nos-journalistes-repondent-dans-chez-pol-lemission-20261204_HHAW7RMNWVCKTKRBGJ4LHQJ5ZU/"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-03T09:54:26Z",
+      "title": "Présidentielle 2027 : « Je n’ai jamais renoncé à un combat », malgré les couacs et les défections, Riner ne lâche pas",
+      "url": "https://www.20minutes.fr/politique/4267526-20261203-presidentielle-2027-jamais-renonce-combat-malgre-couacs-defections-riner-lache"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-03T09:18:43Z",
+      "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-03T09:10:29Z",
+      "title": "Présidentielle 2027 : qui pour se hisser au second tour ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261203-pr%C3%A9sidentielle-2027-qui-pour-se-hisser-au-second-tour"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-02T00:13:31Z",
+      "title": "Emmanuel Macron est sûr qu'il battrait Marine Le Pen s'il pouvait se représenter",
+      "url": "https://www.france24.com/fr/france/20261202-emmanuel-macron-certain-de-battre-marine-le-pen-s-il-pouvait-se-repr%C3%A9senter"
+    }
+  ],
+  "schema_version": "1.0"
+}
