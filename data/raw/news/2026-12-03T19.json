@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T19:18:33Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-03T19:00:19Z",
+      "title": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-03T18:30:06Z",
+      "title": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-03T18:57:46Z",
+      "title": "Frais de campagnes du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-03T18:52:20Z",
+      "title": "«Quinquennat le plus raté de la Ve République» : Édouard Philippe braque Emmanuel Macron et se fâche avec les ministres",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-braque-emmanuel-macron-et-se-fache-avec-les-ministres-20261203"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-03T18:15:00Z",
+      "title": "Guillaume Tabard : « Marine Le Pen, une candidate déjà la tête dans le second tour »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-marine-le-pen-une-candidate-deja-la-tete-dans-le-second-tour-20261203"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T18:03:49Z",
+      "title": "Deuxième mandat d'Emmanuel Macron \"le plus raté\" de la Ve République selon Édouard Philippe: \"Il y a trois ans d'impuissance\", observe Sylvain Berrios, député Horizons",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-deuxieme-mandat-d-emmanuel-macron-le-plus-rate-de-la-ve-republique-selon-edouard-philippe-il-y-a-trois-ans-d-impuissance-observe-sylvain-berrios-depute-horizons_VN-202612030768.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
