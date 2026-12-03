@@ -1,0 +1,134 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-03T15:18:31Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-03T15:09:59Z",
+      "title": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli ces soutiens fidèles mais sceptiques",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T15:11:35Z",
+      "title": "\"Le quinquennat le plus raté de la Ve République\" : Édouard Philippe, sous pression, charge Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/le-quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-sous-pression-charge-emmanuel-macron_8312835.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T15:01:21Z",
+      "title": "Mathilde Panot appelle les jeunes à convaincre \"leurs parents et grands-parents\" de voter LFI",
+      "url": "https://www.franceinfo.fr/politique/la-france-insoumise/mathilde-panot-appelle-les-jeunes-a-convaincre-leurs-parents-et-grands-parents-de-voter-lfi_8312880.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-03T14:35:15Z",
+      "title": "\"Il perd ses moyens et son honneur\" : des macronistes réagissent aux propos d'Edouard Philippe qui qualifie le second quinquennat d'Emmanuel Macron du \"plus raté de la cinquième République\"",
+      "url": "https://www.franceinfo.fr/elections/il-perd-ses-moyens-et-son-honneur-des-macronistes-reagissent-aux-propos-d-edouard-philippe-qui-qualifie-le-second-quinquennat-d-emmanuel-macron-du-plus-rate-de-la-cinquieme-republique_8312754.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-03T14:49:23Z",
+      "title": "\"Je ne veux pas faire du 'en même temps'\": David Lisnard refuse tout \"accord d'appareil\" et assure que \"sa porte est ouverte à tout le monde\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-faire-du-en-meme-temps-david-lisnard-refuse-tout-accord-d-appareil-et-assure-que-sa-porte-est-ouverte-a-tout-le-monde_AV-202612030594.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
