@@ -1,0 +1,165 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T12:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-04T11:41:13Z",
+      "title": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-04T11:15:39Z",
+      "title": "Les images de Jordan Bardella, pris à partie par des manifestants en Guadeloupe",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/04/les-images-de-jordan-bardella-pris-a-partie-par-des-manifestants-a-la-guadeloupe_6818224_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-04T12:00:00Z",
+      "title": "Présidentielle 2027 : après Édouard Philippe, qui sera la prochaine victime de la malédiction du favori ?",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-apres-edouard-philippe-qui-sera-la-prochaine-victime-de-la-malediction-du-favori-20261204"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T12:13:00Z",
+      "title": "Présidentielle : pourquoi tant de RN ? par Mathieu Lindon",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-pourquoi-tant-de-rn-par-mathieu-lindon-20261204_GOCWOBECAZCCZCNLN3ITIAHD3Y/"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T11:21:05Z",
+      "title": "Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite",
+      "url": "https://www.liberation.fr/politique/affaire-des-statuettes-lenquete-ciblant-dominique-de-villepin-classee-sans-suite-20261204_HI7LFN2D7NHLNDGTYBDT2LSQW4/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T12:14:50Z",
+      "title": "ÉDITO. Le vote Jean-Luc Mélenchon va-t-il pourrir le réveillon de Noël ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/edito-le-vote-melenchon-va-t-il-pourrir-le-reveillon-de-noel_8314350.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : après Édouard Philippe et Gabriel Attal, David Lisnard sera l’invité de « L’Heure de vérité » sur France 2",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-edouard-philippe-et-gabriel-attal-david-lisnard-sera-linvite-de-lheure-de-verite-sur-france-2-04-12-2026-WB5GUDXXENETLMIDHW4GN3PPWM.php"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Fabien Roussel affirme qu’un « candidat unique de la gauche, ça ne permet pas de gagner »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-fabien-roussel-affirme-quun-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-04-12-2026-GKOI244RAJB3FNX22KBJ2NUJIY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
