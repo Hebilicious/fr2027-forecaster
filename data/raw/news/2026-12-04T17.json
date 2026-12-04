@@ -1,0 +1,175 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T17:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-04T17:08:16Z",
+      "title": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T16:37:17Z",
+      "title": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
+      "url": "https://www.liberation.fr/checknews/desindexation-abattement-fiscal-david-lisnard-a-t-il-discretement-amende-son-programme-pour-les-retraites-20261204_V5KEWNKJYBH3NG3HXDL2JTDLXM/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T17:05:11Z",
+      "title": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+      "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T16:22:04Z",
+      "title": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
+      "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T17:06:18Z",
+      "title": "Jordan Bardella pris à partie en Guadeloupe: le président du RN accuse directement LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-pris-a-partie-en-guadeloupe-le-president-du-rn-accuse-directement-lfi_VN-202612040693.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T16:50:56Z",
+      "title": "Chat GPT: Gabriel Attal raconte le moment où il a envoyé une photo à l'intelligence artificielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-chat-gpt-gabriel-attal-raconte-le-moment-ou-il-a-envoye-une-photo-a-l-intelligence-artificielle_VN-202612040676.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T16:35:57Z",
+      "title": "Reconnaissance faciale: Édouard Philippe favorable à une \"autorisation particulière\" au cas par cas",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-edouard-philippe-favorable-a-une-autorisation-particuliere-au-cas-par-cas_VN-202612040662.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T16:13:06Z",
+      "title": "IA: le débat présidentiel (Le Pen, Retailleau, Attal, Philippe, Glucksmann) en intégralité",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-le-debat-presidentiel-le-pen-retailleau-attal-philippe-glucksmann-en-integralite_VN-202612040674.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-04T17:14:45Z",
+      "title": "Macron, Chirac, Mitterrand... Quel président est responsable du « mandat le plus raté » de la Ve République ?",
+      "url": "https://www.20minutes.fr/politique/4267900-20261204-macron-chirac-mitterrand-president-responsable-mandat-plus-rate-ve-republique"
+    }
+  ],
+  "schema_version": "1.0"
+}
