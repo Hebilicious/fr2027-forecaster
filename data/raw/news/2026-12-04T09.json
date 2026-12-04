@@ -1,0 +1,179 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T09:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-04T09:00:08Z",
+      "title": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T09:11:24Z",
+      "title": "«Lui, il ne parle pas comme les autres» : à Salon-de-Provence, le peuple de droite en pleine «Lisnard mania»",
+      "url": "https://www.liberation.fr/politique/lui-il-ne-parle-pas-comme-les-autres-a-salon-de-provence-le-peuple-de-droite-en-pleine-lisnard-mania-20261204_FEOVWILXGNCZLGD5RRNEFTDAGA/"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T08:40:51Z",
+      "title": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T09:12:29Z",
+      "title": "\"Vous avez raison de vous méfier\": Apolline de Malherbe a interrogé Mistral sur la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-raison-de-vous-mefier-apolline-de-malherbe-a-interroge-mistral-sur-la-presidentielle_VN-202612040362.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T08:57:46Z",
+      "title": "Présidentielle 2027: David Lisnard se hisse sur le podium des personnalités politiques préférées des Français, selon un sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-se-hisse-sur-le-podium-des-personnalites-politiques-preferees-des-francais-selon-un-sondage_AV-202612040350.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T08:44:59Z",
+      "title": "Jordan Bardella chahuté en Guadeloupe: Jean-Noël Barrot, ministre des Affaires étrangères, \"condamne\" ces comportements mais n'est pas étonné des \"réactions de répulsion\" face à des propos \"qui séparent, qui divisent\"",
+      "url": "https://www.bfmtv.com/politique/front-national/video-jordan-bardella-chahute-en-guadeloupe-jean-noel-barrot-ministre-des-affaires-etrangeres-condamne-ces-comportements-mais-n-est-pas-etonne-des-reactions-de-repulsion-face-a-des-propos-qui-separent-qui-divisent_VN-202612040341.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T08:42:26Z",
+      "title": "“Je peux créer de faux contenus convaincants”: Apolline de Malherbe a interrogé ChatGPT",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-peux-creer-de-faux-contenus-convaincants-apolline-de-malherbe-a-interroge-chat-gpt_VN-202612040338.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T08:28:20Z",
+      "title": "Le véhicule de Jordan Bardella chahuté par des opposants en Guadeloupe",
+      "url": "https://www.bfmtv.com/politique/video-le-vehicule-de-jordan-bardella-chahute-par-des-opposants-en-guadeloupe_VN-202612040324.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "riner"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-03T18:04:09Z",
+      "title": "Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
+      "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261203-pr%C3%A9sidentielle-2027-lisnard-monte-dans-les-sondages-visite-%C3%A0-rome-de-marine-le-pen"
+    }
+  ],
+  "schema_version": "1.0"
+}
