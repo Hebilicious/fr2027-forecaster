@@ -1,0 +1,132 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T18:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-04T18:00:00Z",
+      "title": "Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-04T17:24:37Z",
+      "title": "« Si on continue comme ça… » : aux côtés d’Édouard Philippe, les impatiences de Gérald Darmanin",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/si-on-continue-comme-ca-aux-cotes-d-edouard-philippe-les-impatiences-de-gerald-darmanin-20261204"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T17:15:01Z",
+      "title": "DIRECT. \"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
+      "url": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle : la voiture de Bardella encerclée, heurts lors d’une convention... la campagne du RN de plus en plus sous tension",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-la-voiture-de-bardella-encerclee-heurts-lors-dune-convention-la-campagne-du-rn-de-plus-en-plus-sous-tension-04-12-2026-SRJUZA2C7NF3ZEBOOCQPQLQDXQ.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Qu’on arrête de me prendre pour un con », Raphaël Glucksmann assure proposer un projet « de gauche » aux Français",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quon-arrete-de-me-prendre-pour-un-con-raphael-glucksmann-assure-proposer-un-projet-de-gauche-aux-francais-04-12-2026-BMY2M76K2ZCR7ODA6KH7CCK3JU.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
