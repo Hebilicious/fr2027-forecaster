@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T10:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-04T10:00:01Z",
+      "title": "Présidentielle 2027 : la candidature de David Lisnard sème le trouble dans la campagne d’Edouard Philippe",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-04T10:03:31Z",
+      "title": "« Ce ne sera pas le choix du cœur » : Renaud votera pour Jean-Luc Mélenchon en cas de second tour contre Marine Le Pen",
+      "url": "https://www.lefigaro.fr/musique/ce-ne-sera-pas-le-choix-du-coeur-renaud-votera-pour-jean-luc-melenchon-en-cas-de-second-tour-contre-marine-le-pen-20261204"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T09:56:31Z",
+      "title": "L’inconfort des ministres, entre remaniement voulu par Lecornu et bilan de Macron à défendre",
+      "url": "https://www.liberation.fr/politique/linconfort-des-ministres-entre-remaniement-voulu-par-lecornu-et-bilan-de-macron-a-defendre-20261204_BWY4ZAXADVC5JLG236USHO5IT4/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T09:55:01Z",
+      "title": "Présidentielle : Le Pen se distancie de la Russie et désavoue Macron sur la Palestine",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-le-pen-se-distancie-de-la-russie-et-desavoue-macron-sur-la-palestine-20261204_7HWJMMTBVZGQLEINOS7IKXFI5U/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-04T09:41:04Z",
+      "title": "Bilan de Macron : Edouard Philippe contredit par les ministres qui le soutiennent",
+      "url": "https://www.liberation.fr/politique/bilan-de-macron-edouard-philippe-contredit-par-les-ministres-qui-le-soutiennent-20261204_5CE7ISLYR5GODP3RQ7MFH36P5Y/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T09:38:50Z",
+      "title": "Sébastien Lecornu adresse \"les condoléances de la Nation\" aux proches de Pengo Bossio Wengi, tué dans l'attentat raciste de Trappes",
+      "url": "https://www.bfmtv.com/politique/video-sebastien-lecornu-adresse-les-condoleances-de-la-nation-aux-proches-de-pengo-bossio-wengi-tue-dans-l-attentat-raciste-de-trappes_VN-202612040379.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
