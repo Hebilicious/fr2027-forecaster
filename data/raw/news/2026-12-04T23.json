@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T23:18:28Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T23:03:14Z",
+      "title": "Jordan Bardella pris à partie en Guadeloupe, propos de Jean-Noël Barrot: \"Ce qu'il dit est indigne\", estime Max Brisson, sénateur LR",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-pris-a-partie-en-guadeloupe-propos-de-jean-noel-barrot-ce-qu-il-dit-est-indigne-estime-max-brisson-senateur-lr_VN-202612040883.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Jordan Bardella fustige « des manquements » de la part de l’État après avoir été chahuté en Guadeloupe",
+      "url": "https://www.leparisien.fr/politique/jordan-bardella-fustige-des-manquements-de-la-part-de-letat-apres-avoir-ete-chahute-en-guadeloupe-04-12-2026-TSIRDLTWXJDKRKUU3PAJ6WRQDE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
