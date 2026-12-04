@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T04:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-04T04:00:10Z",
+      "title": "Dix ans après, l’espoir trahi des anciens salariés de Whirlpool : « M. Macron, il m’avait regardée dans les yeux : “On vous laissera pas tomber” »",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/dix-ans-apres-l-espoir-trahi-des-anciens-salaries-de-whirlpool-m-macron-il-m-avait-regardee-dans-les-yeux-on-vous-laissera-pas-tomber_6818169_4500055.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Il n’est pas le bienvenu ici » : le patron du RN Jordan Bardella chahuté en Guadeloupe sur le chemin d’un plateau télé",
+      "url": "https://www.leparisien.fr/elections/presidentielle/il-nest-pas-le-bienvenu-ici-le-patron-du-rn-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-04-12-2026-R3MCCDLNWVHMXDNRSL6MD7PYGI.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
