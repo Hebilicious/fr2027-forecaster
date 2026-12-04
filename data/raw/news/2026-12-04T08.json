@@ -1,0 +1,131 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T08:12:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-04T07:59:37Z",
+      "title": "DIRECT. Présidentielle 2027 : \"La vie politique est de plus en plus violente\", déplore le ministre des Comptes publics, après le blocage du convoi de Jordan Bardella",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T07:57:39Z",
+      "title": "Présidentielle 2027: “Une élection [de Marine Le Pen] provoquerait des convulsions du corps social et des réactions insurrectionnelles”, pressent Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-une-election-de-marine-le-pen-provoquerait-des-convulsions-du-corps-social-et-des-reactions-insurrectionnelles-pressent-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres_VN-202612040295.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T07:53:31Z",
+      "title": "Annulation de la reconnaissance de la Palestine en cas d'élection: \"Marine Le Pen tourne le dos à la ligne historique de la France\", réagit Jean-Noël Barrot, ministre des Affaires étrangères",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-annulation-de-la-reconnaissance-de-la-palestine-en-cas-d-election-marine-le-pen-tourne-le-dos-a-la-ligne-historique-de-la-france-reagit-jean-noel-barrot-ministre-des-affaires-etrangeres_VN-202612040290.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T07:50:11Z",
+      "title": "\"Le quinquennat le plus raté de la cinquième République\": le ministre des Affaires étrangères \"n'accepte pas\" les propos d'Édouard Philippe, candidat à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/horizons/video-le-quinquennat-le-plus-rate-de-la-cinquieme-republique-le-ministre-des-affaires-etrangeres-n-accepte-pas-les-propos-d-edouard-philippe-candidat-a-l-election-presidentielle_VN-202612040282.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T07:48:56Z",
+      "title": "\"J'étais affligé\": le ministre des Affaires étrangères répond aux propos sur l'Ukraine tenus par Teddy Riner, candidat à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-j-etais-afflige-le-ministre-des-affaires-etrangeres-repond-aux-propos-sur-l-ukraine-tenus-par-teddy-riner-candidat-a-l-election-presidentielle_VN-202612040278.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
