@@ -1,0 +1,169 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-04T06:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-04T05:15:00Z",
+      "title": "« Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table",
+      "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-04T05:40:00Z",
+      "title": "Lisnard, Macron, Mélenchon, Le Pen : qui fait bouger les taux d’intérêt de la France sur les marchés ?",
+      "url": "https://www.lefigaro.fr/conjoncture/lisnard-macron-melenchon-le-pen-qui-fait-bouger-les-taux-d-interet-de-la-france-sur-les-marches-20261204"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T06:10:14Z",
+      "title": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T05:53:48Z",
+      "title": "Jordan Bardella envisage de déposer plainte \"pour des agressions physiques, des violences\" après le blocage de son convoi en Guadeloupe",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T05:47:59Z",
+      "title": "Jordan Bardella chahuté en Guadeloupe, le président du RN dénonce un \"guet-apens\" et annonce déposer des plaintes",
+      "url": "https://www.bfmtv.com/politique/front-national/jordan-bardella-chahute-en-guadeloupe-le-president-du-rn-denonce-un-guet-apens-et-annonce-deposer-des-plaintes_AV-202612040136.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T05:42:00Z",
+      "title": "40 jours après l'attentat de Trappes et de La Verrière, pourquoi l'hommage national rendu aux victimes crispe",
+      "url": "https://www.bfmtv.com/politique/40-jours-apres-l-attentat-de-trappes-et-de-la-verriere-pourquoi-l-hommage-national-rendu-aux-victimes-crispe_AN-202612040062.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Attentat raciste de Trappes : « La République ne peut pas être à la carte », Jordan Bardella confirme qu’il « y aura des représentants du RN » à l’hommage aux Invalides",
+      "url": "https://www.leparisien.fr/politique/attentat-raciste-de-trappes-nous-representons-une-partie-du-peuple-francais-jordan-bardella-confirme-quil-y-aura-des-representants-du-rn-a-lhommage-aux-invalides-04-12-2026-DUW2OHXDSBHEFCRHTNAMRMLL3A.php"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-04T06:14:00Z",
+      "title": "Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe sur la route d’un plateau télé",
+      "url": "https://www.20minutes.fr/politique/4267779-20261204-presidentielle-2027-jordan-bardella-chahute-guadeloupe-route-plateau-tele"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-04T05:49:24Z",
+      "title": "EN DIRECT Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, des tweets surgis du passé…",
+      "url": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe"
+    }
+  ],
+  "schema_version": "1.0"
+}
