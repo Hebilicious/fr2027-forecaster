@@ -1,0 +1,168 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;4d4ddb17&#46;1796401120&#46;2ebe7cb\n<P>https&#58;&#47;&#47;errors&",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-04T16:18:34Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-04T15:28:42Z",
+      "title": "« Il aura ma voix ! » : sur ses terres du Limousin, François Hollande cultive sa candidature",
+      "url": "https://www.lefigaro.fr/politique/il-aura-ma-voix-sur-ses-terres-du-limousin-francois-hollande-cultive-sa-candidature-20261204"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T16:00:02Z",
+      "title": "Jordan Bardella chahuté en Guadeloupe",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-chahute-en-guadeloupe_8314953.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-04T15:49:11Z",
+      "title": "\"Franc-Jeu\". Avec Édouard Philippe",
+      "url": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T16:12:51Z",
+      "title": "Taxation de l'IA: vif échange entre Gabriel Attal et Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-taxation-de-l-ia-vif-echange-entre-gabriel-attal-et-raphael-glucksmann_VN-202612040651.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T16:08:38Z",
+      "title": "Reconnaissance faciale: \"Je n'ai pas envie de vivre dans un pays où tout le monde serait filmé en permanence\", déclare Édouard Philippe mais le candidat Horizons n'est pas contre un usage ponctuel",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-je-n-ai-pas-envie-de-vivre-dans-un-pays-ou-tout-le-monde-serait-filme-en-permanence-declare-edouard-philippe-mais-le-candidat-horizons-n-est-pas-contre-un-usage-ponctuel_VN-202612040645.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T16:05:55Z",
+      "title": "Marine Le Pen chez Giorgia Meloni dimanche: ce qui les rapproche, ce qui les divise",
+      "url": "https://www.bfmtv.com/politique/extreme-droite/video-marine-le-pen-chez-giorgia-meloni-dimanche-ce-qui-les-rapproche-ce-qui-les-divise_VN-202612040644.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-04T15:16:34Z",
+      "title": "DÉBAT SUR L'IA - Souveraineté numérique: échange tendu entre Marine Le Pen et Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-debat-sur-l-ia-souverainete-numerique-echange-tendu-entre-marine-le-pen-et-gabriel-attal_VN-202612040612.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Les idées nauséabondes du RN ne seront jamais les bienvenues » : c’est quoi l’Alyans Nasyonal Gwadloup, mobilisé contre Jordan Bardella en Guadeloupe ?",
+      "url": "https://www.leparisien.fr/politique/les-idees-nauseabondes-du-rn-ne-seront-jamais-les-bienvenues-cest-quoi-lalyans-nasyonal-gwadloup-mobilise-contre-jordan-bardella-en-guadeloupe-04-12-2026-UQTLZKCSQFF5VKEYMSJ46OWL2Q.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
