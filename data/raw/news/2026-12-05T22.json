@@ -1,0 +1,136 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T22:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T22:09:18Z",
+      "title": "Présidentielle: 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_AD-202612050451.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "guedj",
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T21:23:07Z",
+      "title": "Présidentielle: \"Le débat politique, c'est la dispute apaisée\", déclare Jérôme Guedj, député PS et porte-parole de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-le-debat-politique-c-est-la-dispute-apaisee-declare-jerome-guedj-depute-ps-et-porte-parole-de-raphael-glucksmann_VN-202612050435.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T21:22:18Z",
+      "title": "\"Je ne céderai pas\": Éric Zemmour a pris la parole après avoir été chahuté lors d'un déplacement à Amiens",
+      "url": "https://www.bfmtv.com/politique/video-je-ne-cederai-pas-eric-zemmour-a-pris-la-parole-apres-avoir-ete-chahute-lors-d-un-deplacement-a-amiens_VN-202612050434.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne",
+      "url": "https://www.leparisien.fr/politique/ces-gens-la-vont-nous-rendre-des-comptes-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-des-critiques-envers-la-chaine-05-12-2026-MHZ7HKE2TZAHBMAT4FWTFEUCU4.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Marine Le Pen annonce qu’elle ne se représentera plus à l’élection présidentielle en cas de défaite en 2027",
+      "url": "https://www.leparisien.fr/elections/presidentielle/marine-le-pen-annonce-quelle-ne-se-representera-plus-a-lelection-presidentielle-en-cas-de-defaite-en-2027-05-12-2026-7PYCQRUPPVHILMZLZRE7WDXBUY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
