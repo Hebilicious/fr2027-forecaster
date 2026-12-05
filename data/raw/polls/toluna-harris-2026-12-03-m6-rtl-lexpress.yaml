@@ -1,0 +1,144 @@
+schema_version: "1.0"
+poll_id: toluna-harris-2026-12-03-m6-rtl-lexpress
+firm: toluna-harris
+sponsor: M6 / RTL / L'Express
+field_start: "2026-12-02"
+field_end: "2026-12-03"
+published_at: "2026-12-05"
+sample_size: 2435
+method: online
+population: registered
+source_url: >-
+  https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf
+notice_url: null
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-05T20:32:35Z"
+entry: primary
+notes: >-
+  Wave 11, entered from Toluna Harris Interactive's own report (titled 7 December
+  2026). Sample of 2,435 adults including 2,103 registered voters; shares as
+  published, of expressed votes among registered voters. The report does not state a
+  certain-to-vote filter or the size of the expressed-vote base. Six first-round
+  scenarios (Attal, Philippe and Tondelier on or off the ballot; Villepin, Lisnard and
+  Riner in all six) and two runoffs (Mélenchon–Le Pen, Lisnard–Le Pen). First
+  published 5 December. No Commission notice found (Commission list through 10411; no
+  December Harris IV notice in search).
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-05T20:27Z
+  skill_version: polls-2
+scenarios:
+- label: Attal+Philippe+Tondelier+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 1
+    attal: 5
+    dupont_aignan: 1
+    glucksmann: 9
+    le_pen: 31
+    lisnard: 16
+    melenchon: 17
+    philippe: 6
+    retailleau: 4
+    riner: 1
+    roussel: 1
+    tondelier: 1
+    villepin: 2
+    zemmour: 5
+- label: Attal+Philippe+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 1
+    attal: 5
+    dupont_aignan: 1
+    glucksmann: 10
+    le_pen: 31
+    lisnard: 16
+    melenchon: 17
+    philippe: 6
+    retailleau: 4
+    riner: 1
+    roussel: 1
+    villepin: 2
+    zemmour: 5
+- label: Philippe+Tondelier+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 1
+    dupont_aignan: 1
+    glucksmann: 10
+    le_pen: 32
+    lisnard: 18
+    melenchon: 18
+    philippe: 8
+    retailleau: 3
+    riner: 1
+    roussel: 1
+    tondelier: 1
+    villepin: 2
+    zemmour: 4
+- label: Philippe+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 1
+    dupont_aignan: 1
+    glucksmann: 10
+    le_pen: 32
+    lisnard: 17
+    melenchon: 18
+    philippe: 8
+    retailleau: 4
+    riner: 1
+    roussel: 2
+    villepin: 2
+    zemmour: 4
+- label: Attal+Tondelier+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 1
+    attal: 6
+    dupont_aignan: 1
+    glucksmann: 11
+    le_pen: 33
+    lisnard: 16
+    melenchon: 17
+    retailleau: 5
+    riner: 1
+    roussel: 2
+    tondelier: 1
+    villepin: 2
+    zemmour: 4
+- label: Attal+Villepin+Lisnard+Riner
+  round: 1
+  scenario_id: S6
+  shares:
+    arthaud: 1
+    attal: 6
+    dupont_aignan: 1
+    glucksmann: 11
+    le_pen: 33
+    lisnard: 17
+    melenchon: 18
+    retailleau: 4
+    riner: 1
+    roussel: 2
+    villepin: 2
+    zemmour: 4
+- label: Jean-Luc Mélenchon v Marine Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 69
+    melenchon: 31
+- label: David Lisnard v Marine Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    le_pen: 50
+    lisnard: 50
