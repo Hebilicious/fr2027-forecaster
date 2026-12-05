@@ -1,0 +1,116 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T08:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-05T07:15:00Z",
+      "title": "Présidentielle 2027 : Fabien Roussel, le communiste qui fait de la résistance face à Jean-Luc Mélenchon",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-fabien-roussel-le-communiste-qui-fait-de-la-resistance-face-a-jean-luc-melenchon-20261205"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-05T07:28:00Z",
+      "title": "Soirées pizza 2027 : «On ne peut pas continuer à se diviser»",
+      "url": "https://www.liberation.fr/politique/elections/soirees-pizza-2027-on-ne-peut-pas-continuer-a-se-diviser-20261205_YKKAD5VIFFFXLBGVBDQAXVIDPA/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Édouard Philippe n’a pas encore disparu du tableau ! » : en meeting au Havre, Jean-Luc Mélenchon veut sonner « l’état d’alerte électoral »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/edouard-philippe-na-pas-encore-disparu-du-tableau-en-meeting-au-havre-jean-luc-melenchon-veut-sonner-letat-dalerte-electoral-05-12-2026-6BBJZHVDEVCATMI6UGL4FZEPKA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
