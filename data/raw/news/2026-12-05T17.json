@@ -1,0 +1,183 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T17:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-05T16:20:13Z",
+      "title": "«Ces gens détruisent tout» : au Havre, Jean-Luc Mélenchon snobe Édouard Philippe et charge David Lisnard",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/ces-gens-detruisent-tout-au-havre-jean-luc-melenchon-snobe-edouard-philippe-et-charge-david-lisnard-20261205"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-05T17:09:37Z",
+      "title": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
+      "url": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-05T17:00:37Z",
+      "title": "Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
+      "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T16:36:18Z",
+      "title": "Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T17:06:47Z",
+      "title": "Présidentielle: Jean-Luc Mélenchon estime \"qu'il fait bon d'être bousculé par les siens\", après l'appel de Mathilde Panot à convaincre les grands-parents de voter LFI",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/presidentielle-jean-luc-melenchon-estime-qu-il-fait-bon-d-etre-bouscule-par-les-siens-apres-l-appel-de-mathilde-panot-a-convaincre-les-grands-parents-de-voter-lfi_AV-202612050349.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T16:31:46Z",
+      "title": "\"Nous allons guérir le pays à coups de démocratie à la place de l'autorité absolue\", déclare Jean-Luc Mélenchon, candidat LFI à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-allons-guerir-le-pays-a-coups-de-democratie-a-la-place-de-l-autorite-absolue-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050338.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Jésus est antifasciste » : œufs, projectiles… Éric Zemmour chahuté lors d’un déplacement à Amiens",
+      "url": "https://www.leparisien.fr/elections/presidentielle/jesus-est-antifasciste-oeufs-projectiles-eric-zemmour-chahute-lors-dun-deplacement-a-amiens-05-12-2026-FVFWUJGD7NARRHFBKAGIWXMHIA.php"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-05T16:51:43Z",
+      "title": "Présidentielle 2027 : Le candidat d’extrême droite Éric Zemmour, chahuté au marché de Noël d’Amiens, écourte sa visite",
+      "url": "https://www.20minutes.fr/politique/4268071-20261205-presidentielle-2027-candidat-extreme-droite-eric-zemmour-chahute-marche-noel-amiens-ecourte-visite"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-05T16:44:51Z",
+      "title": "Mort de Quentin Deranque : Pour Bruno Retailleau, il est « impossible qu’on laisse siéger » Raphaël Arnault",
+      "url": "https://www.20minutes.fr/politique/assemblee_nationale/4268070-20261205-mort-quentin-deranque-bruno-retailleau-impossible-laisse-sieger-raphael-arnault"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-05T08:00:13Z",
+      "title": "EN DIRECT Présidentielle 2027 : LFI doit « impérativement élargir » sa base électorale, selon Mélenchon qui plaide pour le vote à 16 ans",
+      "url": "https://www.20minutes.fr/politique/4268010-20261205-direct-presidentielle-2027-philippe-doit-defendre-themes-droite-sociale-selon-darmanin"
+    }
+  ],
+  "schema_version": "1.0"
+}
