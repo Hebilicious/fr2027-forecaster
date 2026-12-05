@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T10:18:09Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-05T09:19:52Z",
+      "title": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-05T09:00:00Z",
+      "title": "Stéphane Azihari : «David Lisnard face à la tentation du libéralisme à la Javier Milei»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/stephane-azihari-david-lisnard-face-a-la-tentation-du-liberalisme-a-la-javier-milei-20261205"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T09:32:39Z",
+      "title": "\"Il ne faut surtout pas interdire\" les banquets du Canon français, selon Bruno Retailleau",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T09:29:56Z",
+      "title": "Droit de vote à 16 ans: sept Français sur dix opposés à cette proposition, selon un sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/droit-de-vote-a-16-ans-sept-francais-sur-dix-opposes-a-cette-proposition-selon-un-sondage_AN-202612050205.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
