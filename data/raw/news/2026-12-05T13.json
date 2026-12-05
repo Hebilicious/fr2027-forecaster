@@ -1,0 +1,153 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T13:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-05T13:07:38Z",
+      "title": "Présidentielle 2027 : à Lyon, Mathilde Panot démine la polémique sur le chantage au vote auprès des grands-parents",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-lyon-mathilde-panot-demine-la-polemique-sur-le-chantage-au-vote-aupres-des-grands-parents-20261205_VPE25XIYFBAWFDKMEUI5TWNK6A/"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T12:53:13Z",
+      "title": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T13:07:44Z",
+      "title": "Présidentielle 2027: Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat_AD-202612050281.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T12:57:00Z",
+      "title": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon en meeting au Havre, environ 5.000 sympathisants attendus",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T12:19:23Z",
+      "title": "Mort de Quentin Deranque: Bruno Retailleau juge \"impossible qu'on laisse siéger\" Raphaël Arnault et réclame sa démission",
+      "url": "https://www.bfmtv.com/politique/les-republicains/mort-de-quentin-deranque-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-raphael-arnault-et-reclame-sa-demission_AD-202612050264.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Mort de Quentin Deranque à Lyon : Raphaël Arnault « était informé », il est « impossible qu’on laisse siéger », dit Bruno Retailleau",
+      "url": "https://www.leparisien.fr/faits-divers/mort-de-quentin-deranque-a-lyon-raphael-arnault-etait-informe-il-est-impossible-quon-laisse-sieger-dit-bruno-retailleau-05-12-2026-UJAQ5MGFOVG4XCEB6BQLDHHXRE.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-05T09:31:33Z",
+      "title": "Mélenchon au Havre, Glucksmann à Paris : un duel à distance entre les deux figures de la gauche",
+      "url": "https://www.france24.com/fr/france/20261205-m%C3%A9lenchon-au-havre-glucksmann-%C3%A0-paris-un-duel-%C3%A0-distance-entre-les-deux-figures-de-la-gauche"
+    }
+  ],
+  "schema_version": "1.0"
+}
