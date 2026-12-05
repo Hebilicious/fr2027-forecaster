@@ -1,0 +1,169 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T19:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T18:51:40Z",
+      "title": "Conspué et visé par des projectiles, Eric Zemmour écourte sa visite à Amiens",
+      "url": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T18:18:02Z",
+      "title": "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T19:01:16Z",
+      "title": "Présidentielle: \"Il y a un climat de violence qui est absolument abominable et à condamner\", déclare Florence Portelli, vice-présidente des LR",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T18:46:03Z",
+      "title": "Présidentielle 2027: Éric Zemmour chahuté lors d'un déplacement sur le marché de Noël d'Amiens",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-eric-zemmour-chahute-lors-d-un-deplacement-sur-le-marche-de-noel-d-amiens_AP-202612050384.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T18:44:20Z",
+      "title": "Éric Zemmour a été chahuté lors d'un déplacement à Amiens ce samedi",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-eric-zemmour-a-ete-chahute-lors-d-un-deplacement-a-amiens-ce-samedi_VN-202612050388.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T18:29:27Z",
+      "title": "Présidentielle 2027: Bruno Retailleau, candidat LR à l'élection, saisit le Conseil constitutionnel pour changer les dates du vote",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-bruno-retailleau-candidat-lr-a-l-election-saisit-le-conseil-constitutionnel-pour-changer-les-dates-du-vote_VN-202612050379.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T18:24:49Z",
+      "title": "Élection, Quentin Deranque, Canon français: l'interview de Bruno Retailleau, candidat LR à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-quentin-deranque-canon-francais-l-interview-de-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612050377.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Un compliment de Trump sur le physique de Macron ? « Il ne me l’a pas dit à moi », blague François Hollande",
+      "url": "https://www.leparisien.fr/politique/un-compliment-de-trump-sur-le-physique-de-macron-il-ne-me-la-pas-dit-a-moi-blague-francois-hollande-05-12-2026-U7BO3C5I5RFXZGMJF2FNW6JVUA.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon dénonce « l’alignement » des « super Mileistes » Le Pen et Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-au-havre-jean-luc-melenchon-denonce-lalignement-des-super-mileistes-le-pen-et-lisnard-05-12-2026-XPOZ2DHAFBFKLM6MP5CBSR4TGI.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
