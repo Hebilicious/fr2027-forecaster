@@ -1,0 +1,196 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T16:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T16:00:04Z",
+      "title": "Quand Marine Le Pen est en visite à Rome, l'histoire n'est pas loin",
+      "url": "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T16:09:21Z",
+      "title": "Face à \"une France en récession\", Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, \"veut relancer une consommation populaire”",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-face-a-une-france-en-recession-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-veut-relancer-une-consommation-populaire_VN-202612050331.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T16:04:13Z",
+      "title": "\"On est au seuil d’une guerre généralisée\", observe Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-est-au-seuil-d-une-guerre-generalisee-observe-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050330.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:54:17Z",
+      "title": "Jean-Luc Mélenchon, candidat insoumis à la présidentielle, réitère \"qu'il faut augmenter le Smic et les salaires\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-candidat-insoumis-a-la-presidentielle-reitere-qu-il-faut-augmenter-le-smic-et-les-salaires_VN-202612050327.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:50:16Z",
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-a-elargir-la-base-electorale-de-lfi_VN-202612050326.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:44:58Z",
+      "title": "\"Il faut tourner la page\" du nucléaire, pour Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-tourner-la-page-du-nucleaire-pour-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050323.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:36:53Z",
+      "title": "\"La crise écologique est première, tout le reste en dépend\", affirme Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/video-la-crise-ecologique-est-premiere-tout-le-reste-en-depend-affirme-jean-luc-melenchon_VN-202612050319.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:36:30Z",
+      "title": "Présidentielle: Jean-Luc Mélenchon estime que LFI doit \"impérativement élargir\" sa \"base électorale\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-jean-luc-melenchon-estime-que-lfi-doit-imperativement-elargir-sa-base-electorale_AD-202612050318.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:28:40Z",
+      "title": "Code du travail: \"Le premier qui a commencé à le détruire, c'est Édouard Philippe\", déclare Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-code-du-travail-le-premier-qui-a-commence-a-le-detruire-c-est-edouard-philippe-declare-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050317.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:19:30Z",
+      "title": "Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, pointe \"un alignement entre madame Le Pen et monsieur Lisnard\"",
+      "url": "https://www.bfmtv.com/politique/video-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-pointe-un-alignement-entre-madame-le-pen-et-monsieur-lisnard_VN-202612050315.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Tous les droitards ne sont pas des fachos » : Jean-Luc Mélenchon appelle « ceux qui ne sont pas de (son) bord » à ne pas s’allier à Marine Le Pen",
+      "url": "https://www.leparisien.fr/elections/presidentielle/tous-les-droitards-ne-sont-pas-des-fachos-jean-luc-melenchon-appelle-ceux-qui-ne-sont-pas-de-son-bord-a-ne-pas-sallier-a-marine-le-pen-05-12-2026-2YZ4OG7MEZGE3DKDAT5NBEAACE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
