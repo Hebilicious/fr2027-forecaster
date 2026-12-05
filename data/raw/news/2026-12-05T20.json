@@ -1,0 +1,107 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T20:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon",
+        "philippe",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T19:51:29Z",
+      "title": "Faut-il abaisser le droit de vote à 16 ans ?: \"Notre jeunesse aujourd'hui s'exprime\", observe Alexis Corbière, député L'Après",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-faut-il-abaisser-le-droit-de-vote-a-16-ans-notre-jeunesse-aujourd-hui-s-exprime-observe-alexis-corbiere-depute-l-apres_VN-202612050417.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T19:50:30Z",
+      "title": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dans-une-video-generee-par-ia-gabriel-attal-candidat-a-l-election-presidentielle-souhaite-verser-1-000-euros-sur-un-fonds-pour-chaque-enfant-pour-financer-sa-retraite-par-capitalisation_VN-202612050416.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
