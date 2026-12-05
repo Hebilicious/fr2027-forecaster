@@ -1,0 +1,137 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T11:18:11Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon",
+        "philippe",
+        "roussel"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-05T11:02:49Z",
+      "title": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel et les derniers événements de la campagne",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-05T10:33:13Z",
+      "title": "Présidentielle 2027 : Retailleau craint «une atteinte grave à la sincérité du scrutin» et demande un changement de date",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-retailleau-craint-une-atteinte-grave-a-la-sincerite-du-scrutin-et-demande-un-changement-de-date-20261205_YNUA5E57F5G2NOTKO2C5SHPDCQ/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T10:37:25Z",
+      "title": "Présidentielle 2027: \"Ce qui compte ce n'est pas les sondages 4 mois avant\", souligne Édouard Philippe",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-ce-qui-compte-ce-n-est-pas-les-sondages-4-mois-avant-souligne-edouard-philippe_VN-202612050228.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T10:34:23Z",
+      "title": "Présidentielle 2027: \"Dans cette campagne, il y a eu des moments où la violence a pris le pas sur le débat\", déplore Édouard Philippe",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-dans-cette-campagne-il-y-a-eu-des-moments-ou-la-violence-a-pris-le-pas-sur-le-debat-deplore-edouard-philippe_VN-202612050227.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Nous verrons, mais les jeux ne sont pas faits », Bruno Retailleau n’exclut pas de se ranger derrière David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nous-verrons-mais-les-jeux-ne-sont-pas-faits-bruno-retailleau-nexclut-pas-de-se-ranger-derriere-david-lisnard-05-12-2026-7HYXFIIIWRFKFMY3ZXP27R2C2E.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
