@@ -1,0 +1,194 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-05T15:18:16Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-05T15:00:49Z",
+      "title": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon dit que LFI doit « impérativement élargir sa base électorale » au début de son meeting au Havre",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T14:40:24Z",
+      "title": "Ce que l'on sait de l'enquête sur les frais de campagne du RN en 2022 et 2024, après la mise en examen de deux ex-proches de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "villepin"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-05T14:39:20Z",
+      "title": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\" et d'être à la tête d'un \"mouvement ultralibéral\"",
+      "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:12:59Z",
+      "title": "\"N'écoutez pas ceux qui on dit qu'on allait faire je ne sais quelle menace [à Noël]\": Jean-Luc Mélenchon défend Mathilde Panot",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-n-ecoutez-pas-ceux-qui-on-dit-qu-on-allait-faire-je-ne-sais-quelle-menace-a-noel-jean-luc-melenchon-defend-mathilde-panot_VN-202612050314.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:10:26Z",
+      "title": "\"Plus j'ai, plus je dois partager\": Jean-Luc Mélenchon s'adresse a ceux qui ont \"des bons revenus\"",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-plus-j-ai-plus-je-dois-partager-melanchon-s-adresse-a-ceux-qui-ont-des-bons-revenus_VN-202612050313.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T15:02:23Z",
+      "title": "\"Soyez vigilants face aux ingérences étrangères\": l'appel de Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, à ses militants",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-soyez-vigilants-face-aux-ingerences-etrangeres-l-appel-de-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-a-ses-militants_VN-202612050311.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T14:57:13Z",
+      "title": "Attentat raciste à Trappes: \"Ça n'est pas le premier crime raciste du pays, mais nous savons tous qu'un seuil a été franchi\", assure Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-attentat-raciste-a-trappes-ca-n-est-pas-le-premier-crime-raciste-du-pays-mais-nous-savons-tous-qu-un-seuil-a-ete-franchi-assure-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050310.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T14:51:31Z",
+      "title": "Présidentielle: \"Nous devons impérativement élargir la base électorale qui nous permet pour l'instant, si l'on en croit ce que l'on nous dit, d'être au second tour\", affirme Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-nous-devons-imperativement-elargir-la-base-electorale-qui-nous-permet-pour-l-instant-si-l-on-en-croit-ce-que-l-on-nous-dit-d-etre-au-second-tour-affirme-jean-luc-melenchon_VN-202612050308.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T14:44:02Z",
+      "title": "Droite de vote à 16 ans: \"La meilleure solution que l'on puisse apporter à l'abandon de la jeunesse\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-droite-de-vote-a-16-ans-la-meilleure-solution-que-l-on-puisse-apporter-a-l-abandon-de-la-jeunesse_VN-202612050306.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T14:42:43Z",
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon appelle ses militants à \"entrer en état d'alerte électorale\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-ses-militants-a-entrer-en-etat-d-alerte-electorale_VN-202612050305.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-05T14:32:42Z",
+      "title": "\"Je vais démarrer avec vous\": Jean-Luc Mélenchon commence son meeting en saluant la foule restée à l'extérieur de la salle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-vais-demarrer-avec-vous-jean-luc-melenchon-commence-son-meeting-en-saluant-la-foule-restee-a-l-exterieur-de-la-salle_VN-202612050300.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
