@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T13:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T13:10:15Z",
+      "title": "Présidentielle: François Bayrou, ancien Premier ministre, estime que David Lisnard veut \"détruire un certain nombre de piliers qui ont fait notre pays\"",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-francois-bayrou-ancien-premier-ministre-estime-que-david-lisnard-veut-detruire-un-certain-nombre-de-piliers-qui-ont-fait-notre-pays_VN-202612060240.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T12:32:26Z",
+      "title": "François Bayrou assure que la stratégie d'Édouard Philippe consistant à se démarquer d'Emmanuel Macron \"est vouée à l'échec\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-assure-que-la-strategie-d-edourd-philippe-consistant-a-se-demarquer-d-emmanuel-macron-est-vouee-a-l-echec_AV-202612060222.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-05T18:52:56Z",
+      "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+      "url": "https://www.france24.com/fr/france/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale"
+    }
+  ],
+  "schema_version": "1.0"
+}
