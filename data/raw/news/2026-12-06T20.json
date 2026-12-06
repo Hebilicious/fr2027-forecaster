@@ -1,0 +1,166 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T20:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-06T19:24:36Z",
+      "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-06T17:43:19Z",
+      "title": "EN DIRECT, présidentielle 2027 | Enquête électorale : « David Lisnard mord un peu sur l’électorat de Marine Le Pen mais surtout sur celui d’Edouard Philippe et encore plus de Bruno Retailleau »",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-posez-vos-questions-sur-notre-enquete-electorale-a-adelaide-zulfikarpasic-directrice-generale-du-pole-societe-d-ipsos-bva_6818550_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-06T19:35:50Z",
+      "title": "À Rome, Marine Le Pen et Giorgia Meloni mettent en scène leur rapprochement",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-06T19:02:42Z",
+      "title": "Présidentielle 2027 : de Raphaël Glucksmann à Jean-Luc Mélenchon, la gauche fait son show avant les fêtes",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-de-raphael-glucksmann-a-jean-luc-melenchon-la-gauche-fait-son-show-avant-les-fetes-20261206"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-06T20:04:17Z",
+      "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-06T20:04:08Z",
+      "title": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "polony"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T19:25:14Z",
+      "title": "\"Je ne suis pas à vendre\": évoquée comme ministre, Natacha Polony écarte toute entrée dans un gouvernement de Marine Le Pen en cas de victoire du RN",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-suis-pas-a-vendre-evoquee-comme-ministre-natacha-polony-ecarte-toute-entree-dans-un-gouvernement-de-marine-le-pen-en-cas-de-victoire-du-rn_AV-202612060399.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : Lisnard talonne Mélenchon, Glucksmann en embuscade, les enseignements d’une nouvelle étude d’opinion",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-lisnard-talonne-melenchon-glucksmann-en-embuscade-les-enseignements-dune-nouvelle-etude-dopinion-06-12-2026-VKB6CJEUZRBGVAZELEIEEXUHH4.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
