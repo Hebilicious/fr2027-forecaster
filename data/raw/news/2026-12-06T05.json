@@ -1,0 +1,116 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T05:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T05:13:18Z",
+      "title": "Présidentielle 2027: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_AD-202612060066.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T05:11:04Z",
+      "title": "Présidentielle: 187 parlementaires réclament un débat entre les candidats de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-187-parlementaires-reclament-un-debat-entre-les-candidats-de-la-droite-et-du-centre_VN-202612060067.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
+      "url": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
