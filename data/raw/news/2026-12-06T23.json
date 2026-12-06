@@ -1,0 +1,119 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T23:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:57:22Z",
+      "title": "Fin du 49.3 avec Raphaël Glucksmann : \"C'est une erreur, il doit exister\", estime Patrick Vignal, conseiller politique de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fin-du-49-3-avec-raphael-glucksmann-c-est-une-erreur-il-doit-exister-estime-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202612060467.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:41:31Z",
+      "title": "Présidentielle: \"Aujourd'hui, il y a quatre blocs qui se dessinent\", détaille Flora Ghebali, essayiste",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-aujourd-hui-il-y-a-quatre-blocs-qui-se-dessinent-detaille-flora-ghebali-essayiste_VN-202612060460.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Meute contre meute, Poutine contre Poutine » : les propos de Glucksmann sur Mélenchon provoquent l’indignation de LFI",
+      "url": "https://www.leparisien.fr/elections/presidentielle/meute-contre-meute-poutine-contre-poutine-les-propos-de-glucksmann-sur-melenchon-provoquent-lindignation-de-lfi-06-12-2026-2DRC2VCKVVBVFBHDPKO23XNYJE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
