@@ -1,0 +1,153 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T07:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-06T07:03:07Z",
+      "title": "Mort de Quentin Deranque : Bruno Retailleau et David Lisnard réclament la démission du député LFI Raphaël Arnault",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-06T06:19:40Z",
+      "title": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+      "url": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "roussel"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-06T07:14:31Z",
+      "title": "Présidentielle 2027 : suivez la journée du dimanche 6 décembre marquée par les meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-06T07:09:00Z",
+      "title": "TEMOIGNAGES. \"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « David Lisnard est un concurrent redoutable pour Marine Le Pen »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-concurrent-redoutable-pour-marine-le-pen-06-12-2026-24T56F3KKZEBXFHLD3QVU4LSNY.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
+      "url": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-06T04:35:39Z",
+      "title": "À Rome, Marine Le Pen cherche de nouvelles alliances européennes",
+      "url": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes"
+    }
+  ],
+  "schema_version": "1.0"
+}
