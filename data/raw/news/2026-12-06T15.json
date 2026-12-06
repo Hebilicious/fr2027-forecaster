@@ -1,0 +1,276 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T15:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "roussel"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-06T14:19:40Z",
+      "title": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-06T15:10:07Z",
+      "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+      "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T15:09:32Z",
+      "title": "Présidentielle: \"Nous proposons de produire en France un million de petits véhicules électriques accessibles à tous à moins de 10.000 euros à l’achat\", annonce Fabien Roussel, candidat PCF",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-de-produire-en-france-un-million-de-petits-vehicules-electriques-accessibles-a-tous-a-moins-de-10-000-euros-a-l-achat-annonce-fabien-roussel-candidat-pcf_VN-202612060294.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T15:08:23Z",
+      "title": "Présidentielle: \"Une certitude, j'y serai\", lance Fabien Roussel, candidat PCF, pendant son meeting",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-une-certitude-j-y-serai-lance-fabien-roussel-candidat-pcf-pendant-son-meeting_VN-202612060292.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T15:04:21Z",
+      "title": "Présidentielle: \"Nous proposons qu’un individu condamné par la justice pour fraude fiscale soit automatiquement privé de ses droits civiques\", déclare Fabien Roussel, candidat PCF",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-qu-un-individu-condamne-par-la-justice-pour-fraude-fiscale-soit-automatiquement-prive-de-ses-droits-civiques-declare-fabien-roussel-candidat-pcf_VN-202612060290.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:50:23Z",
+      "title": "\"Ces grandes fortunes à millions paient moins d'impôts qu'une infirmière, c'est un scandale d'État\", lance Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ces-grandes-fortunes-a-millions-paient-moins-d-impots-qu-une-infirmiere-c-est-un-scandale-d-etat-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612060286.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:42:33Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle: \"La France n'est pas pauvre; elle est très, très, très, très riche\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-la-france-n-est-pas-pauvre-elle-est-tres-tres-tres-tres-riche_VN-202612060284.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:39:12Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle, veut \"un choc d'investissement dans le logement pour faire baisser le prix des loyers\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-un-choc-d-investissement-dans-le-logement-pour-faire-baisser-le-prix-des-loyers_VN-202612060282.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:38:10Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle: \"Le grand remplacement que nous dénonçons, c'est celui des financiers à la place des travailleurs\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-le-grand-remplacement-que-nous-denoncons-c-est-celui-des-financiers-a-la-place-des-travailleurs_VN-202612060281.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:35:39Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle: \"Le 100% sécu, c'est possible\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-le-100-secu-c-est-possible_VN-202612060280.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:35:19Z",
+      "title": "Nationalisation de Total: \"C'est tout simplement reprendre nos outils de production et les mettre au service du peuple\", lance Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nationalisation-de-total-c-est-tout-simplement-reprendre-nos-outils-de-production-et-les-mettre-au-service-du-peuple-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612060279.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:32:03Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle, ne veut \"plus aucune pension de retraite inférieure au SMIC\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-ne-veut-plus-aucune-pension-de-retraite-inferieure-au-smic_VN-202612060277.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:31:50Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle, veut \"renouer avec une France où le travail permet de vivre dignement\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-renouer-avec-une-france-ou-le-travail-permet-de-vivre-dignement_VN-202612060278.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:31:11Z",
+      "title": "Présidentielle: Fabien Roussel, candidat PCF, accuse David Lisnard et Marine Le Pen de \"taper sur les fonctionnaires à coups de tronçonneuse\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-fabien-roussel-candidat-pcf-accuse-david-lisnard-et-marine-le-pen-de-taper-sur-les-fonctionnaires-a-coups-de-tronconneuse_VN-202612060276.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:29:25Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle, souhaite un SMIC à \"2.200 euros brut\" et \"indexer tous les salaires sur l'inflation\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-souhaite-un-smic-a-2-200-euros-brut-et-indexer-tous-les-salaires-sur-l-inflation_VN-202612060274.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:25:20Z",
+      "title": "\"Qu'ils rendent l'argent !\": Fabien Roussel, candidat PCF à la présidentielle, veut être \"intraitable avec les patrons voyous\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-qu-ils-rendent-l-argent-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-etre-intraitable-avec-les-patrons-voyous_VN-202612060272.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:22:04Z",
+      "title": "François Bayrou accuse David Lisnard de vouloir \"la destruction de tous les piliers sur lesquels nous avons construit la société\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-accuse-david-lisnard-de-vouloir-la-destruction-de-tous-les-piliers-sur-lesquels-nous-avons-construit-la-societe_AD-202612060270.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:17:09Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle: \"N'empêchez personne de rentrer chez vous parce qu'ils ne votent pas comme vous\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-n-empechez-personne-de-rentrer-chez-vous-parce-qu-ils-ne-votent-pas-comme-vous_VN-202612060269.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:15:22Z",
+      "title": "Présidentielle: \"Il y a une chose que je peux vous dire avec certitude, c'est que j'y serai\", lance Fabien Roussel, candidat PCF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-une-chose-que-je-peux-vous-dire-avec-certitude-c-est-que-j-y-serai-lance-fabien-roussel-candidat-pcf_VN-202612060268.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
