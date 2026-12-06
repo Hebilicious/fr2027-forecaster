@@ -1,0 +1,146 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T09:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-06T08:52:33Z",
+      "title": "Présidentielle 2027 : deux députés macronistes annoncent soutenir David Lisnard plutôt que Gabriel Attal, le président de leur groupe",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T09:16:03Z",
+      "title": "\"Avec plaisir\": Édouard Philippe répond favorablement à un appel à débattre avec Gabriel Attal, Bruno Retailleau et David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/avec-plaisir-edouard-philippe-repond-favorablement-a-un-appel-a-debattre-avec-gabriel-attal-bruno-retailleau-et-david-lisnard_AD-202612060156.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T09:06:30Z",
+      "title": "Présidentielle: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
+      "url": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_VN-202612060150.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-06T08:35:28Z",
+      "title": "Présidentielle 2027 : Dernière campagne pour Marine Le Pen… Si elle perd",
+      "url": "https://www.20minutes.fr/politique/4268118-20261206-presidentielle-2027-derniere-campagne-marine-pen-si-perd"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-06T08:15:35Z",
+      "title": "EN DIRECT Présidentielle 2027 : Marine Le Pen s’en prend à LFI, Jean-Luc Mélenchon à la droite…",
+      "url": "https://www.20minutes.fr/politique/4268091-20261206-direct-presidentielle-2027-marine-pen-prend-lfi-jean-luc-melenchon-droite"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-06T04:33:32Z",
+      "title": "Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier meeting à Paris",
+      "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris"
+    }
+  ],
+  "schema_version": "1.0"
+}
