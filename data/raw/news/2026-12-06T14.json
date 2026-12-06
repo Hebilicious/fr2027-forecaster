@@ -1,0 +1,155 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T14:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-06T14:03:08Z",
+      "title": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+      "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T14:12:13Z",
+      "title": "Présidentielle: David Lisnard fait jeu égal avec Marine Le Pen au second tour selon un sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-david-lisnard-fait-jeu-egal-avec-marine-le-pen-au-second-tour-selon-un-sondage_VN-202612060264.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T13:57:16Z",
+      "title": "Présidentielle: un nouveau sondage place David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour et à égalité avec Marine Le Pen au second",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-un-nouveau-sondage-place-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-a-egalite-avec-marine-le-pen-au-second_AN-202612060255.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T13:48:20Z",
+      "title": "Présidentielle 2027 : \"Pour la première fois, l’extrême droite nous menace de gagner dans les urnes\", déclare Emmanuel Grégoire en amont du meeting de campagne de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-emmanuel-gregoire-en-amont-du-meeting-de-campagne-de-raphael-glucksmann_VN-202612060250.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T13:44:54Z",
+      "title": "Présidentielle 2027: Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour débattre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-debattre_AV-202612060247.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : Teddy Riner donné à 1 % des intentions de vote dans toutes les configurations",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-donne-a-1-des-intentions-de-vote-dans-toutes-les-configurations-selon-un-nouveau-sondage-06-12-2026-FA4GBF2ERJD5TORQVGMXR2NB2I.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : David Lisnard donné à égalité au second tour face à Marine Le Pen, vers un front républicain contre le RN ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-donne-a-egalite-au-second-tour-face-a-marine-le-pen-vers-un-front-republicain-contre-le-rn-06-12-2026-TZNBBCOHUJARHA44MXU4DYSWJQ.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
