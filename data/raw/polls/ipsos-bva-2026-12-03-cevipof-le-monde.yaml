@@ -1,0 +1,112 @@
+schema_version: "1.0"
+poll_id: ipsos-bva-2026-12-03-cevipof-le-monde
+firm: ipsos-bva
+sponsor: Le Monde / CEVIPOF / Fondation Jean-Jaures / Institut Montaigne
+field_start: "2026-11-26"
+field_end: "2026-12-03"
+published_at: "2026-12-06"
+sample_size: 12490
+method: online
+population: likely
+source_url: >-
+  https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf
+notice_url: null
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-06T20:26:54Z"
+entry: primary
+notes: >-
+  Ipsos bva-CESI Enquête électorale française wave 4 for CEVIPOF, the Fondation
+  Jean Jaurès, the Institut Montaigne and Le Monde, entered from the pollster's
+  report (no Commission notice found; list through 10414). 12,490 registered voters
+  online, 26 November–3 December; shares are of voters certain to vote who expressed a
+  choice (9,102 to 9,376 depending on the scenario). Five first-round scenarios,
+  no runoffs.
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-06T20:24Z
+  skill_version: polls-2
+scenarios:
+- label: Attal+Philippe+Lisnard+Retailleau
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 0.5
+    attal: 3
+    dupont_aignan: 2
+    glucksmann: 11
+    le_pen: 29.5
+    lisnard: 13.5
+    melenchon: 17.5
+    philippe: 7.5
+    polony: 1
+    retailleau: 3
+    riner: 1.5
+    roussel: 2
+    tondelier: 2.5
+    villepin: 2.5
+    zemmour: 3
+- label: Philippe+Lisnard
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 2
+    glucksmann: 12
+    le_pen: 30
+    lisnard: 15.5
+    melenchon: 17.5
+    philippe: 9.5
+    riner: 2
+    roussel: 2
+    tondelier: 3
+    villepin: 3
+    zemmour: 3
+- label: Attal+Lisnard
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 0.5
+    attal: 6
+    dupont_aignan: 2
+    glucksmann: 13
+    le_pen: 30.5
+    lisnard: 17
+    melenchon: 17.5
+    riner: 2
+    roussel: 2
+    tondelier: 3
+    villepin: 3.5
+    zemmour: 3
+- label: Philippe+Retailleau
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 2
+    glucksmann: 13
+    le_pen: 33.5
+    melenchon: 17.5
+    philippe: 12
+    retailleau: 7
+    riner: 2.5
+    roussel: 2
+    tondelier: 3
+    villepin: 3.5
+    zemmour: 3.5
+- label: Attal+Retailleau
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 0.5
+    attal: 7.5
+    dupont_aignan: 2
+    glucksmann: 14
+    le_pen: 34
+    melenchon: 17.5
+    retailleau: 9
+    riner: 3
+    roussel: 2
+    tondelier: 3
+    villepin: 4
+    zemmour: 3.5

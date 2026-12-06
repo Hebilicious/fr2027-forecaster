@@ -1,0 +1,149 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T22:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:12:20Z",
+      "title": "Affaire Quentin Deranque: \"Il appartient à Monsieur Arnault de tirer lui-même les conséquences de la position dans laquelle il est placé\", estime Mathieu Lefèvre, porte-parole du gouvernement",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-affaire-quentin-deranque-il-appartient-a-monsieur-arnault-de-tirer-lui-meme-les-consequences-de-la-position-dans-laquelle-il-est-place-estime-mathieu-lefevre-porte-parole-du-gouvernement_VN-202612060451.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:11:34Z",
+      "title": "Marine Le Pen: \"Je ferais tout pour gagner cette élection présidentielle\", déclare la candidate RN qui était à Rome pour rencontrer Giorgia Meloni",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-je-ferais-tout-pour-gagner-cette-election-presidentielle-declare-la-candidate-rn-qui-etait-a-rome-pour-rencontrer-giorgia-meloni_VN-202612060449.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:10:47Z",
+      "title": "Présidentielle: David Lisnard a \"un programme de destruction\", observe Henri Guaino, ancien conseiller de Nicolas Sarkozy",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-david-lisnard-a-un-programme-de-destruction-observe-henri-guaino-ancien-conseiller-de-nicolas-sarkozy_VN-202612060450.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:10:14Z",
+      "title": "\"La droite, le centre et le bloc central d'Emmanuel Macron sont en train de s'effondrer\", observe Henri Guaino, ancien conseiller de Nicolas Sarkozy",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-droite-le-centre-et-le-bloc-central-d-emmanuel-macron-sont-en-train-de-s-effondrer-observe-henri-guaino-ancien-conseiller-de-nicolas-sarkozy_VN-202612060448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T22:01:26Z",
+      "title": "Marine Le Pen estime que la France, l'Italie et l'Espagne pourraient réformer ensemble l'UE \"technocratique\"",
+      "url": "https://www.bfmtv.com/politique/front-national/marine-le-pen-estime-que-la-france-l-italie-et-l-espagne-pourraient-reformer-ensemble-l-ue-technocratique_AD-202612060446.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-06T21:37:51Z",
+      "title": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris"
+    }
+  ],
+  "schema_version": "1.0"
+}
