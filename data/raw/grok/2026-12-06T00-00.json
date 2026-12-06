@@ -1,0 +1,838 @@
+{
+  "agent": {
+    "name": "Grok Bot fr2027",
+    "run_id": "x-activity-2026-12-06T00:30Z",
+    "skill_version": "x-activity-3"
+  },
+  "candidates": [
+    {
+      "bot_share_estimate": 0.0769,
+      "candidate_id": "arthaud",
+      "engagement": null,
+      "mentions": 120,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Nathalie Arthaud\" OR \"Arthaud\") lang:fr",
+      "sample_size": 41,
+      "sentiment": null,
+      "stance": {
+        "neutral": 28,
+        "off_topic": 0,
+        "oppose": 6,
+        "posts_drawn": 41,
+        "read_all": false,
+        "support": 7
+      },
+      "top_topics": [
+        "Presidential poll scores (~1%)",
+        "Far-left positioning versus Mélenchon",
+        "Debate invitations and media access",
+        "Useful-vote pressure on LO",
+        "Calls not to ignore her in 2027"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1304,
+      "candidate_id": "kazib",
+      "engagement": null,
+      "mentions": 43,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Anasse Kazib\" OR \"Kazib\") lang:fr",
+      "sample_size": 12,
+      "sentiment": null,
+      "stance": {
+        "neutral": 6,
+        "off_topic": 2,
+        "oppose": 2,
+        "posts_drawn": 12,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "swastika poster incident",
+        "LCI media-bias debate",
+        "campaign committee in Vitry",
+        "political violence",
+        "far-left classification"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "labib",
+      "engagement": null,
+      "mentions": 2,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Selma Labib\") lang:fr",
+      "sample_size": 2,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 2,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "NPA campaign meeting",
+        "revolutionary left organizing"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0692,
+      "candidate_id": "melenchon",
+      "engagement": null,
+      "mentions": 32361,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jean-Luc Mélenchon\" OR \"Mélenchon\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 56,
+        "off_topic": 2,
+        "oppose": 102,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 40
+      },
+      "top_topics": [
+        "Le Havre meeting crowds",
+        "Israel interference and antisemitism accusations",
+        "Panot Christmas family pressure",
+        "BFMTV interrupting the speech",
+        "polls versus Lisnard"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0417,
+      "candidate_id": "glucksmann",
+      "engagement": null,
+      "mentions": 3495,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Raphaël Glucksmann\" OR \"Glucksmann\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 85,
+        "off_topic": 3,
+        "oppose": 90,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 22
+      },
+      "top_topics": [
+        "Trappes homage controversy",
+        "Harris polls and vote transfers",
+        "campaign meeting",
+        "AI debate",
+        "not-left / centre-bloc debate"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1,
+      "candidate_id": "faure",
+      "engagement": null,
+      "mentions": 14,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Olivier Faure\") lang:fr",
+      "sample_size": 9,
+      "sentiment": null,
+      "stance": {
+        "neutral": 5,
+        "off_topic": 0,
+        "oppose": 3,
+        "posts_drawn": 9,
+        "read_all": true,
+        "support": 1
+      },
+      "top_topics": [
+        "Saint-Denis youth and social work",
+        "Mobilizing Réunion socialists for Glucksmann",
+        "Criticism as LFI/Mélenchon lackey",
+        "Assault on a pregnant PS councillor",
+        "Centre-left typology and post-Mélenchon moderation"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0714,
+      "candidate_id": "royal",
+      "engagement": null,
+      "mentions": 89,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Ségolène Royal\") lang:fr",
+      "sample_size": 13,
+      "sentiment": null,
+      "stance": {
+        "neutral": 7,
+        "off_topic": 0,
+        "oppose": 6,
+        "posts_drawn": 13,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "Algeria and Gleizes case",
+        "antisemitism prize mockery",
+        "Goldorak and childrens TV",
+        "comparison to Villepin",
+        "political shipwreck metaphor"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0455,
+      "candidate_id": "guedj",
+      "engagement": null,
+      "mentions": 217,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jérôme Guedj\" OR \"Guedj\") lang:fr",
+      "sample_size": 42,
+      "sentiment": null,
+      "stance": {
+        "neutral": 12,
+        "off_topic": 2,
+        "oppose": 27,
+        "posts_drawn": 42,
+        "read_all": false,
+        "support": 1
+      },
+      "top_topics": [
+        "Knafo-Guedj BFMTV debate",
+        "Food separatism and Canon français",
+        "Laughing at the Trappes homage",
+        "Saucisson and French gastronomy row",
+        "Criticism of his PS positions"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "maurel",
+      "engagement": null,
+      "mentions": 11,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Emmanuel Maurel\") lang:fr",
+      "sample_size": 4,
+      "sentiment": null,
+      "stance": {
+        "neutral": 2,
+        "off_topic": 0,
+        "oppose": 1,
+        "posts_drawn": 4,
+        "read_all": true,
+        "support": 1
+      },
+      "top_topics": [
+        "PCF membership of deputies",
+        "Rouen public meeting",
+        "comparison to Aurore Berger"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.083,
+      "candidate_id": "hollande",
+      "engagement": null,
+      "mentions": 1329,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"François Hollande\" OR \"Hollande\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 86,
+        "off_topic": 14,
+        "oppose": 81,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 19
+      },
+      "top_topics": [
+        "Possible 2027 run and the PS/Glucksmann rivalry",
+        "Presidential record, El Khomri and the finance promise",
+        "Minsk accords and Russia",
+        "Humor, including controversy at memorial ceremonies",
+        "Comments on Macron's hidden 2017 candidacy"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0764,
+      "candidate_id": "roussel",
+      "engagement": null,
+      "mentions": 709,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Fabien Roussel\" OR \"Roussel\") lang:fr",
+      "sample_size": 137,
+      "sentiment": null,
+      "stance": {
+        "neutral": 53,
+        "off_topic": 5,
+        "oppose": 51,
+        "posts_drawn": 137,
+        "read_all": false,
+        "support": 28
+      },
+      "top_topics": [
+        "Trappes homage / RN presence",
+        "Harris presidential polls",
+        "Avion campaign meeting",
+        "Renaud endorsement",
+        "CNews appearance"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0478,
+      "candidate_id": "tondelier",
+      "engagement": null,
+      "mentions": 596,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Marine Tondelier\" OR \"Tondelier\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 74,
+        "off_topic": 0,
+        "oppose": 119,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 7
+      },
+      "top_topics": [
+        "Tondelier-Mélenchon alliance",
+        "Presidential poll scores",
+        "Seat-deal and sell-out accusations",
+        "Trappes attack comments",
+        "EELV members' vote on the deal"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "cazeneuve",
+      "engagement": null,
+      "mentions": 44,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Bernard Cazeneuve\" OR \"Cazeneuve\") lang:fr",
+      "sample_size": 19,
+      "sentiment": null,
+      "stance": {
+        "neutral": 7,
+        "off_topic": 3,
+        "oppose": 8,
+        "posts_drawn": 19,
+        "read_all": true,
+        "support": 1
+      },
+      "top_topics": [
+        "social-democracy inheritance",
+        "Rémi Fraisse / Notre-Dame-des-Landes",
+        "Fifth Republic debate",
+        "no current mandate"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.5,
+      "candidate_id": "batho",
+      "engagement": null,
+      "mentions": 2,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Delphine Batho\") lang:fr",
+      "sample_size": 1,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 1,
+        "posts_drawn": 1,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "legislative election performance"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.039,
+      "candidate_id": "philippe",
+      "engagement": null,
+      "mentions": 2082,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Édouard Philippe\") lang:fr",
+      "sample_size": 136,
+      "sentiment": null,
+      "stance": {
+        "neutral": 56,
+        "off_topic": 0,
+        "oppose": 65,
+        "posts_drawn": 136,
+        "read_all": false,
+        "support": 15
+      },
+      "top_topics": [
+        "Mélenchon's Le Havre meeting and the territorial challenge",
+        "Poll collapse and Lisnard as a useful-vote alternative",
+        "Labor ordinances, unemployment and the Gilets jaunes",
+        "AI debate and data-center proposals",
+        "Center-right primary and campaign style"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0865,
+      "candidate_id": "attal",
+      "engagement": null,
+      "mentions": 3706,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Gabriel Attal\" OR \"Attal\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 72,
+        "off_topic": 4,
+        "oppose": 92,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 32
+      },
+      "top_topics": [
+        "AI debate and ChatGPT throat anecdote",
+        "polls around 5 percent",
+        "runoff voting vs Le Pen",
+        "Lisnard and system-candidate framing",
+        "education and Betharram"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "becht",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Olivier Becht\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.078,
+      "candidate_id": "retailleau",
+      "engagement": null,
+      "mentions": 5151,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Bruno Retailleau\" OR \"Retailleau\") lang:fr",
+      "sample_size": 186,
+      "sentiment": null,
+      "stance": {
+        "neutral": 96,
+        "off_topic": 9,
+        "oppose": 55,
+        "posts_drawn": 186,
+        "read_all": false,
+        "support": 26
+      },
+      "top_topics": [
+        "Arnault resignation demand after Deranque case",
+        "Presidential poll scores and withdrawal for Lisnard",
+        "Constitutional challenge to 2027 election dates",
+        "AI debate at the Grand Palais",
+        "Interior-ministry record and Algeria"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1037,
+      "candidate_id": "lisnard",
+      "engagement": null,
+      "mentions": 33969,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"David Lisnard\" OR \"Lisnard\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 68,
+        "off_topic": 1,
+        "oppose": 93,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 38
+      },
+      "top_topics": [
+        "Harris poll surge and 50-50 runoff",
+        "Macron 2.0 / system-candidate debate",
+        "Villepin 'dismantle the state' clash",
+        "debate absences",
+        "Nouvelle Énergie membership"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "bertrand",
+      "engagement": null,
+      "mentions": 14,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Xavier Bertrand\") lang:fr",
+      "sample_size": 14,
+      "sentiment": null,
+      "stance": {
+        "neutral": 4,
+        "off_topic": 0,
+        "oppose": 8,
+        "posts_drawn": 14,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "Lisnard government alliances",
+        "2027 candidacy announcement",
+        "soft-right comparison",
+        "regional election record"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.057,
+      "candidate_id": "villepin",
+      "engagement": null,
+      "mentions": 4133,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Dominique de Villepin\" OR \"Villepin\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 58,
+        "off_topic": 0,
+        "oppose": 112,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 30
+      },
+      "top_topics": [
+        "Clash with Lisnard over dismantling the state",
+        "Prime-minister record: CPE, highway privatization, 1997 dissolution",
+        "Former PM privileges and cost to taxpayers",
+        "Qatar funding accusations",
+        "Denunciation of Le Canon français"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0996,
+      "candidate_id": "le_pen",
+      "engagement": null,
+      "mentions": 16320,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Marine Le Pen\" OR \"Le Pen\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 96,
+        "off_topic": 12,
+        "oppose": 57,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 35
+      },
+      "top_topics": [
+        "2027 polls and Lisnard runoff",
+        "Algeria and Tebboune contacts",
+        "Cassation appeal and last-campaign announcement",
+        "Meloni, EU and von der Leyen interview",
+        "Corruption case and campaign funds"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1059,
+      "candidate_id": "bardella",
+      "engagement": null,
+      "mentions": 6454,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jordan Bardella\" OR \"Bardella\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 55,
+        "off_topic": 9,
+        "oppose": 89,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 47
+      },
+      "top_topics": [
+        "Guadeloupe visit and alleged ambush",
+        "old antisemitism message allegations",
+        "Antilles called countries gaffe",
+        "media double standards",
+        "insult song about Bardella"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1074,
+      "candidate_id": "zemmour",
+      "engagement": null,
+      "mentions": 13565,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Éric Zemmour\" OR \"Zemmour\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 74,
+        "off_topic": 0,
+        "oppose": 32,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 94
+      },
+      "top_topics": [
+        "Amiens Christmas market disruption",
+        "Reconquête 5-year anniversary / Villepinte",
+        "first-round voting pledges",
+        "Harris polls",
+        "remigration and immigration"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0533,
+      "candidate_id": "dupont_aignan",
+      "engagement": null,
+      "mentions": 224,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Nicolas Dupont-Aignan\" OR \"Dupont-Aignan\") lang:fr",
+      "sample_size": 59,
+      "sentiment": null,
+      "stance": {
+        "neutral": 23,
+        "off_topic": 0,
+        "oppose": 14,
+        "posts_drawn": 59,
+        "read_all": false,
+        "support": 22
+      },
+      "top_topics": [
+        "Harris/Toluna presidential polls",
+        "Frexit and EU exit",
+        "sovereignist alliance",
+        "media invitations / X Space",
+        "2022 right-wing vote share"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0714,
+      "candidate_id": "philippot",
+      "engagement": null,
+      "mentions": 221,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Florian Philippot\" OR \"Philippot\") lang:fr",
+      "sample_size": 83,
+      "sentiment": null,
+      "stance": {
+        "neutral": 29,
+        "off_topic": 6,
+        "oppose": 16,
+        "posts_drawn": 83,
+        "read_all": false,
+        "support": 32
+      },
+      "top_topics": [
+        "Frexit and a sovereignist primary or alliance",
+        "Support for arrested farmer Kyria",
+        "EU Chat Control and surveillance",
+        "Macron, Ukraine and anti-war comments",
+        "Poll scores, sponsorships and media treatment"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1429,
+      "candidate_id": "asselineau",
+      "engagement": null,
+      "mentions": 1675,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"François Asselineau\" OR \"Asselineau\") lang:fr",
+      "sample_size": 164,
+      "sentiment": null,
+      "stance": {
+        "neutral": 34,
+        "off_topic": 7,
+        "oppose": 18,
+        "posts_drawn": 164,
+        "read_all": false,
+        "support": 105
+      },
+      "top_topics": [
+        "Frexit, EU, euro and NATO exit",
+        "Media blackout and poll exclusion",
+        "Mayoral sponsorships (500 signatures)",
+        "Thinkerview and other interviews",
+        "Calls to vote Asselineau 2027"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "bonnal",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Sébastien Bonnal\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0182,
+      "candidate_id": "polony",
+      "engagement": null,
+      "mentions": 109,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Natacha Polony\" OR \"Polony\") lang:fr",
+      "sample_size": 42,
+      "sentiment": null,
+      "stance": {
+        "neutral": 13,
+        "off_topic": 0,
+        "oppose": 9,
+        "posts_drawn": 42,
+        "read_all": false,
+        "support": 20
+      },
+      "top_topics": [
+        "poll exclusion and sponsorships",
+        "campaign meetings and donations",
+        "media visibility",
+        "husband Perico Legasse",
+        "local production programme"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0603,
+      "candidate_id": "riner",
+      "engagement": null,
+      "mentions": 555,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Teddy Riner\" OR \"Riner\") lang:fr",
+      "sample_size": 155,
+      "sentiment": null,
+      "stance": {
+        "neutral": 61,
+        "off_topic": 3,
+        "oppose": 79,
+        "posts_drawn": 155,
+        "read_all": false,
+        "support": 12
+      },
+      "top_topics": [
+        "poll collapse and media bubble",
+        "Ukraine not our war",
+        "tax and business affairs",
+        "speaking ability vs a 13-year-old",
+        "judo record versus Leon Marchand"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.2536,
+      "candidate_id": "lagarde",
+      "engagement": null,
+      "mentions": 3980,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Christine Lagarde\" OR \"Lagarde\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 20,
+        "off_topic": 92,
+        "oppose": 86,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 2
+      },
+      "top_topics": [
+        "Election as World Economic Forum president",
+        "Légion d'honneur awarded by Macron",
+        "Tapie affair and 2016 conviction",
+        "ECB, digital currency and globalism",
+        "Possible presidential candidacy"
+      ],
+      "unique_authors": null
+    }
+  ],
+  "collected_at": "2026-12-06T01:07:06Z",
+  "double_labels": {
+    "counts": {
+      "neutral": {
+        "neutral": 213,
+        "off_topic": 13,
+        "oppose": 17,
+        "support": 3
+      },
+      "off_topic": {
+        "neutral": 2,
+        "off_topic": 28,
+        "oppose": 1,
+        "support": 0
+      },
+      "oppose": {
+        "neutral": 16,
+        "off_topic": 1,
+        "oppose": 242,
+        "support": 0
+      },
+      "support": {
+        "neutral": 12,
+        "off_topic": 0,
+        "oppose": 1,
+        "support": 123
+      }
+    },
+    "posts": 672
+  },
+  "query_method": "Grok Bot native X search, one query per candidate, lang:fr, routine v3",
+  "rubric_version": "stance-1",
+  "sampling": {
+    "automated_excluded": true,
+    "max_posts_per_author": 2,
+    "method": "random_spread",
+    "posts_per_candidate": 200,
+    "read_all_below": 100,
+    "relabel_share": 0.2,
+    "reposts_excluded": true
+  },
+  "schema_version": "1.0",
+  "window": {
+    "end": "2026-12-06T00:00:00Z",
+    "start": "2026-12-05T12:00:00Z"
+  }
+}
