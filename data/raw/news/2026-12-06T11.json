@@ -1,0 +1,154 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-06T11:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-06T10:31:51Z",
+      "title": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-06T10:48:02Z",
+      "title": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-187-parlementaires-de-la-droite-et-du-centre-demandent-un-debat-entre-philippe-attal-lisnard-et-retailleau-20261206_H3A6KBVPM5HZ3MRCFBBJQNVNCM/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-06T10:41:05Z",
+      "title": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
+      "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-06T10:13:42Z",
+      "title": "«Tous ces gens-là vont nous rendre des comptes» : BFM TV interrompt le discours de Mélenchon après des critiques envers la chaîne",
+      "url": "https://www.liberation.fr/politique/elections/tous-ces-gens-la-vont-nous-rendre-des-comptes-bfm-tv-interrompt-le-discours-de-melenchon-apres-des-critiques-envers-la-chaine-20261206_H7KYKJDWA5F35OKC5CDWLIFC7Q/"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T10:53:07Z",
+      "title": "Éric Zemmour victime de jets de projectiles à Amiens: le candidat Reconquête dénonce des \"milices d'extrême gauche qui veulent pourrir le débat\"",
+      "url": "https://www.bfmtv.com/politique/video-eric-zemmour-victime-de-jets-de-projectiles-a-amiens-le-candidat-reconquete-denonce-des-milices-d-extreme-gauche-qui-veulent-pourrir-le-debat_VN-202612060189.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-06T10:19:15Z",
+      "title": "Présidentielle 2027: l'ancien ministre macroniste Guillaume Kasbarian annonce soutenir David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-l-ancien-ministre-macroniste-guillaume-kasbarian-annonce-soutenir-david-lisnard_AN-202612060180.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : Marine Le Pen à Rome, Raphaël Glucksmann en meeting à Paris... suivez ce dimanche de campagne",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-a-rome-raphael-glucksmann-en-meeting-a-paris-suivez-ce-dimanche-de-campagne-06-12-2026-PYXLIX6FLNGMVF3SYPM5FP4HAM.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
