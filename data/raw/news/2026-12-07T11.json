@@ -1,0 +1,204 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T11:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T10:30:00Z",
+      "title": "Présidentielle 2027 : prendre au sérieux les menaces de l’extrême droite contre l’Etat de droit",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/07/presidentielle-2027-prendre-au-serieux-les-menaces-de-l-extreme-droite-contre-l-etat-de-droit_6819099_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-07T10:38:22Z",
+      "title": "Des recours et des procès : le double jeu de Bruno Retailleau vis-à-vis du Conseil constitutionnel",
+      "url": "https://www.liberation.fr/politique/des-recours-et-des-proces-le-double-jeu-de-bruno-retailleau-vis-a-vis-du-conseil-constitutionnel-20261207_HRGGBW2O6VGBNHWOXVMNUDSPLI/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-07T10:32:25Z",
+      "title": "Le RN dévoile comment Le Pen désobéira au Conseil constitutionnel",
+      "url": "https://www.liberation.fr/politique/le-rn-devoile-comment-le-pen-desobeira-au-conseil-constitutionnel-20261207_2ETLYEWG3FFCPNAXUY6NPX3LOI/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T11:05:08Z",
+      "title": "Meeting de Raphaël Glucksmann : \"C'est une démonstration de réussite\", estime Olivier Rouquan, politologue",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/meeting-de-raphael-glucksmann-c-est-une-demonstration-de-reussite-estime-olivier-rouquan-politologue_8318163.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T10:48:25Z",
+      "title": "Marine Le Pen veut s'allier à Giorgia Meloni pour constituer une \"minorité de blocage\" en Europe",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/marine-le-pen-veut-s-allier-a-giorgia-meloni-pour-constituer-une-minorite-de-blocage-en-europe_8317803.html"
+    },
+    {
+      "candidate_ids": [
+        "faure"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T10:58:39Z",
+      "title": "Élue PS enceinte agressée en pleine rue à Clichy-la-Garenne: \"Elle va devoir rester hospitalisée à domicile\", indique Arthur Delaporte, député socialiste du Calvados",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-elue-ps-enceinte-agressee-en-pleine-rue-a-clichy-la-garenne-elle-va-devoir-rester-hospitalisee-a-domicile-indique-arthur-delaporte-depute-socialiste-du-calvados_VN-202612070416.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T10:57:05Z",
+      "title": "\"Ça paraît très compliqué\": Gabriel Attal, pessimiste sur l'hypothèse d'une primaire de la droite et du centre, se dit favorable à \"un débat à quatre\" le 12 janvier",
+      "url": "https://www.bfmtv.com/politique/video-ca-parait-tres-complique-gabriel-attal-pessimiste-sur-l-hypothese-d-une-primaire-de-la-droite-et-du-centre-se-dit-favorable-a-un-debat-a-quatre-le-12-janvier_VN-202612070412.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T10:50:17Z",
+      "title": "\"Ça paraît désormais un peu compliqué\": Gabriel Attal juge une primaire difficilement envisageable mais se dit favorable à \"des débats\"",
+      "url": "https://www.bfmtv.com/politique/la-republique-en-marche/ca-parait-desormais-un-peu-complique-gabriel-attal-juge-une-primaire-difficilement-envisageable-mais-se-dit-favorable-a-des-debats_AV-202612070405.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Glucksmann se défend de mettre Mélenchon et Le Pen « sur un pied d’égalité »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-07-12-2026-UGPLMKBBLNDSJJQ3JU7NXJ4HDM.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T08:06:18Z",
+      "title": "EN DIRECT- Grand oral des candidats : « Son projet n’est pas abouti », affirme Bruno Retailleau à propos de David Lisnard",
+      "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T07:40:36Z",
+      "title": "Bonjour chez vous ! — Glucksmann peut-il rattraper Mélenchon ?",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/glucksmann-peut-il-rattraper-melenchon-e0"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T07:40:36Z",
+      "title": "Bonjour chez vous ! — Sébastien Chenu : « Si Marine Le Pen dirigeait la France, Giorgia Meloni serait une alliée »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/sebastien-chenu-si-marine-le-pen-dirigeait-la-france-giorgia-meloni-serait-une-alliee-e0"
+    }
+  ],
+  "schema_version": "1.0"
+}
