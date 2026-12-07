@@ -1,0 +1,135 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T07:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T06:41:18Z",
+      "title": "Présidentielle 2027 : le clivage de genre se déplace du RN vers la gauche radicale",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-le-clivage-de-genre-se-deplace-du-rn-vers-la-gauche-radicale_6819079_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-07T06:15:00Z",
+      "title": "Guillaume Tabard : « Marine Le Pen, ne pas censurer le gouvernement sur le budget pour pouvoir agir vite après »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-marine-le-pen-ne-pas-censurer-le-gouvernement-sur-le-budget-pour-pouvoir-agir-vite-apres-20261207"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T06:16:52Z",
+      "title": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - David Lisnard, le troisième homme qui bouscule tout à droite",
+      "url": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-david-lisnard-le-troisieme-homme-qui-bouscule-tout-a-droite_VN-202612070136.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-07T06:56:05Z",
+      "title": "Toute l’info en 2 minutes : Glucksmann en reconquête, Bolloré jugé et le mystère du vol MH370",
+      "url": "https://www.20minutes.fr/societe/4268328-20261207-toute-info-2-minutes-glucksmann-reconquete-bollore-juge-mystere-vol-mh370"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-07T06:36:47Z",
+      "title": "EN DIRECT Présidentielle 2027 : Glucksmann appelle à rejeter autant Mélenchon que Le Pen, colère de LFI...",
+      "url": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi"
+    }
+  ],
+  "schema_version": "1.0"
+}
