@@ -1,0 +1,161 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T10:18:29Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe",
+        "retailleau",
+        "villepin",
+        "zemmour"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T09:03:42Z",
+      "title": "EN DIRECT, présidentielle 2027 | « Contrairement à l’entrée de David Lisnard, celle de Dominique de Villepin ne rebat, pour l’instant, pas les cartes de la campagne », analyse Blanche Leridon, de l’Institut Montaigne",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-07T10:04:26Z",
+      "title": "«Fureur contre fureur» : LFI dénonce «une faute morale et politique» de Glucksmann",
+      "url": "https://www.liberation.fr/politique/fureur-contre-fureur-lfi-denonce-une-faute-morale-et-politique-de-glucksmann-20261207_NLNU6ZJTIVFO7AGYR3QSBM5UYE/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T10:14:28Z",
+      "title": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T09:53:16Z",
+      "title": "Présidentielle 2027: Manuel Bompard dénonce \"une faute politique et une faute morale\" de Raphaël Glucksmann qui a \"mis sur le même plan\" le RN et LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-manuel-bompard-denonce-une-faute-politique-et-une-faute-morale-de-raphael-glucksmann-qui-a-mis-sur-le-meme-plan-le-rn-et-lfi_AP-202612070365.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T09:08:06Z",
+      "title": "Budget 2027: les communistes \"voteront une motion de censure\" si le gouvernement a recours au 49.3",
+      "url": "https://www.bfmtv.com/politique/parti-communiste-francais/budget-2027-les-communistes-voteront-une-motion-de-censure-si-le-gouvernement-a-recours-au-49-3_AV-202612070333.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T08:39:11Z",
+      "title": "Budget: Fabien Roussel (PCF) assure que son parti \"votera une motion de censure\" en cas de 49.3",
+      "url": "https://www.bfmtv.com/politique/video-budget-fabien-roussel-pcf-assure-que-son-parti-votera-une-motion-de-censure-en-cas-de-49-3_VN-202612070324.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T09:46:05Z",
+      "title": "Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
+      "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
+    }
+  ],
+  "schema_version": "1.0"
+}
