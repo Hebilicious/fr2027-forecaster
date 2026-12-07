@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T21:18:29Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T20:55:15Z",
+      "title": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T20:34:15Z",
+      "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+      "url": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T21:03:54Z",
+      "title": "Violence de la campagne présidentielle, projet de David Lisnard... L'interview de Manuel Valls",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-violence-de-la-campagne-presidentielle-projet-de-david-lisnard-l-interview-de-manuel-valls_VN-202612070902.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T21:01:00Z",
+      "title": "La candidature de David Lisnard \"remet de l'incertitude dans cette campagne\", explique Sarah Knafo, députée européenne Reconquête",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-candidature-de-david-lisnard-remet-de-l-incertitude-dans-cette-campagne-explique-sarah-knafo-deputee-europeenne-reconquete_VN-202612070889.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
