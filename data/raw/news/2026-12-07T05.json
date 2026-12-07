@@ -1,0 +1,151 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T05:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T05:00:24Z",
+      "title": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T04:45:09Z",
+      "title": "Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-avion-fabien-roussel-lance-sa-campagne-en-assurant-qu-il-ira-jusqu-au-bout_6819065_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T04:30:18Z",
+      "title": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T04:30:09Z",
+      "title": "Présidentielle 2027 : David Lisnard, réceptacle des électeurs épris de libéralisme économique et d’une profonde demande d’ordre et de sécurité",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/07/presidentielle-2027-david-lisnard-receptacle-des-electeurs-epris-de-liberalisme-economique-et-d-une-profonde-demande-d-ordre-et-de-securite_6819058_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "le_pen",
+        "melenchon",
+        "philippe",
+        "retailleau",
+        "villepin",
+        "zemmour"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-07T05:15:03Z",
+      "title": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « Grand Oral » des candidats sur la liberté d’informer… Suivez la campagne",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-07T05:00:01Z",
+      "title": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
+      "url": "https://www.liberation.fr/politique/presidentielle-raphael-glucksmann-un-candidat-pas-tres-jupiterien-20261207_OWYU4HNRTJF7RIDTCQFFYOCSBY/"
+    }
+  ],
+  "schema_version": "1.0"
+}
