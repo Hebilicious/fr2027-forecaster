@@ -1,0 +1,138 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T12:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T12:10:22Z",
+      "title": "\"Les drama queen, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
+      "url": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T12:05:56Z",
+      "title": "ÉDITO. Présidentielle 2027 : tous gaullistes, ou presque",
+      "url": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T11:27:35Z",
+      "title": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester Mélenchon est un programme\"",
+      "url": "https://www.franceinfo.fr/elections/mathilde-panot-raphael-glucksmann-doit-arreter-de-penser-que-detester-melenchon-est-un-programme_8318253.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T11:47:59Z",
+      "title": "\"Il vaut mieux un mauvais budget\": Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+      "url": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T11:39:38Z",
+      "title": "\"Avant le mois de février, il ne faut pas s'attacher à commenter tous les sondages\", affirme Marine Le Pen, candidate RN à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-avant-le-mois-de-fevrier-il-ne-faut-pas-s-attacher-a-commenter-tous-les-sondages-affirme-marine-le-pen-candidate-rn-a-l-election-presidentielle_VN-202612070445.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
