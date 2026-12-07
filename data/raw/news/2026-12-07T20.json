@@ -1,0 +1,263 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T20:18:28Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T18:27:25Z",
+      "title": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors du grand oral devant la presse",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T16:45:38Z",
+      "title": "EN DIRECT : Sébastien Lecornu fait des annonces pour la jeunesse ; le RN ne censurera probablement pas le budget",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-posez-vos-questions-a-anne-muxel-directrice-de-recherches-au-centre-de-recherches-politiques-de-sciences-po_6819113_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-07T18:30:00Z",
+      "title": "« Les diverses tentatives d’entente des partis d’extrême droite au niveau européen se sont toujours soldées par des échecs »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/07/les-diverses-tentatives-d-entente-des-partis-d-extreme-droite-au-niveau-europeen-se-sont-toujours-soldees-par-des-echecs_6819162_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-07T19:26:01Z",
+      "title": "Présidentielle 2027 : au sein du bloc central, qui veut la peau de David Lisnard ?",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-au-sein-du-bloc-central-qui-veut-la-peau-de-david-lisnard-20261207"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-07T19:00:00Z",
+      "title": "Guillaume Tabard : «David Lisnard, du vote utile aux choix difficiles»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-du-vote-utile-aux-choix-difficiles-20261207"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-07T19:29:56Z",
+      "title": "Présidentielle 2027 : Volodymyr Zelensky se dit «inquiet» d’une possible victoire de Marine Le Pen",
+      "url": "https://www.liberation.fr/international/europe/presidentielle-2027-volodymyr-zelensky-se-dit-inquiet-dune-possible-victoire-de-marine-le-pen-20261207_OE7BLNQZCVCA3NLYSL4YUKBQHM/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-07T18:48:39Z",
+      "title": "En réponse aux critiques de Jean-Luc Mélenchon, BFMTV ne va plus inviter d’insoumis ces prochains jours",
+      "url": "https://www.liberation.fr/economie/medias/en-reponse-aux-critiques-de-jean-luc-melenchon-bfmtv-ne-va-plus-inviter-dinsoumis-ces-prochains-jours-20261207_IYMLNVZFEZF2BBARFI7DJL6I5M/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T20:00:02Z",
+      "title": "\"Glucksmann n'est pas parfait sauf qu'à chaque fois qu'on parle de lui, il y a un «mais »\" : Michel Hazanavicius, réalisateur",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/glucksmann-n-est-pas-parfait-sauf-qu-a-chaque-fois-qu-on-parle-de-lui-il-y-a-un-mais-michel-hazanavicius-realisateur_8318814.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "villepin"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T19:54:30Z",
+      "title": "Mairie de Cannes : des frais municipaux très élevés ?",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/mairie-de-cannes-des-frais-municipaux-tres-eleves_8318901.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T18:37:27Z",
+      "title": "BFMTV n'invitera plus LFI sur ses plateaux \"jusqu'à nouvel ordre\" après des critiques de Jean-Luc Mélenchon contre la chaîne",
+      "url": "https://www.franceinfo.fr/politique/melenchon/bfmtv-n-invitera-plus-lfi-sur-ses-plateaux-jusqu-a-nouvel-ordre-apres-des-critiques-de-jean-luc-melenchon-contre-la-chaine_8318832.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T19:30:14Z",
+      "title": "\"Emmanuel Macron a voulu tout gâcher\": Marine Le Pen entend remettre les vitraux de Viollet-le-Duc à Notre-Dame de Paris si elle est élue",
+      "url": "https://www.bfmtv.com/politique/front-national/emmanuel-macron-a-voulu-tout-gacher-marine-le-pen-entend-remettre-les-vitraux-de-viollet-le-duc-a-notre-dame-de-paris-si-elle-est-elue_AN-202612070828.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T19:30:06Z",
+      "title": "Présidentielle 2027: Volodymyr Zelensky \"inquiet\" d'une possible victoire de Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-volodymyr-zelensky-inquiet-d-une-possible-victoire-de-marine-le-pen_VN-202612070829.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T18:37:03Z",
+      "title": "Julien Odoul, député RN, estime que Jean-Luc Mélenchon \"a fait de la violence un mode d'action politique\"",
+      "url": "https://www.bfmtv.com/politique/video-julien-odoul-depute-rn-estime-que-jean-luc-melenchon-a-fait-de-la-violence-un-mode-d-action-politique_VN-202612070790.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T18:35:23Z",
+      "title": "Propos de Bally Bagayoko sur la \"désobéissance civique\" en cas de victoire du RN: Prisca Thevenot, soutien de Gabriel Attal, l'accuse de vouloir \"faire sécession avec les règles de la République",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-de-bally-bagayoko-sur-la-desobeissance-civique-en-cas-de-victoire-du-rn-prisca-thevenot-soutien-de-gabriel-attal-l-accuse-de-vouloir-faire-secession-avec-les-regles-de-la-republique_VN-202612070789.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T18:16:37Z",
+      "title": "\"LE 20.27\" - Les candidats à la présidentielle convoquent l'esprit de Noël",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-20-27-les-candidats-a-la-presidentielle-convoquent-l-esprit-de-noel_VN-202612070769.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T18:13:39Z",
+      "title": "L'EFFET GRABLY - Jean-Luc Mélenchon a-t-il une stratégie de tension avec les médias?",
+      "url": "https://www.bfmtv.com/politique/video-l-effet-grably-jean-luc-melenchon-a-t-il-une-strategie-de-tension-avec-les-medias_VN-202612070766.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-07T19:52:49Z",
+      "title": "Présidentielle 2027 : Fabien Roussel « aurait pu » participer à un banquet du Canon français",
+      "url": "https://www.20minutes.fr/politique/4268528-20261207-presidentielle-2027-fabien-roussel-pu-participer-banquet-canon-francais"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T18:11:15Z",
+      "title": "« Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle » : David Lisnard réunit discrètement ses soutiens ce mardi",
+      "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-04T11:23:58Z",
+      "title": "Sens Public — Présidentielle : pourquoi les favoris perdent du terrain",
+      "url": "https://www.publicsenat.fr/emission/sens-public/presidentielle-pourquoi-les-favoris-perdent-du-terrain-e0"
+    }
+  ],
+  "schema_version": "1.0"
+}
