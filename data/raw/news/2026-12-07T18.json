@@ -1,0 +1,134 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T18:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T17:52:36Z",
+      "title": "François Hollande salue les \"avancées\" du plan gouvernemental pour la jeunesse et annonce qu'il ne votera pas la censure du Budget",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/francois-hollande-salue-les-avancees-du-plan-gouvernemental-pour-la-jeunesse-et-annonce-qu-il-ne-votera-pas-la-censure-du-budget_AD-202612070743.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T17:19:19Z",
+      "title": "\"C'est dangereux pour nous\": Volodymyr Zelensky déclare être \"inquiet\" d'une éventuelle victoire de Marine Le Pen à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-dangereux-pour-nous-volodymyr-zelensky-declare-etre-inquiet-d-une-eventuelle-victoire-de-marine-le-pen-a-la-presidentielle_AD-202612070713.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Volodymyr Zelensky se dit « inquiet », d’une possible victoire de Marine Le Pen, sans la nommer",
+      "url": "https://www.leparisien.fr/international/ukraine/presidentielle-2027-volodymyr-zelensky-se-dit-inquiet-dune-possible-victoire-de-marine-le-pen-sans-la-nommer-07-12-2026-PL2YZ4RVQFFFDFH3IJPGOCZRU4.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-07T17:37:14Z",
+      "title": "Présidentielle 2027 : Nouvelle Énergie, le parti de David Lisnard, accusé de s’inventer des militants par IA",
+      "url": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T17:29:30Z",
+      "title": "Débat entre les candidats de la droite et du centre : vers un ticket Lisnard/ Retailleau ?",
+      "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau"
+    }
+  ],
+  "schema_version": "1.0"
+}
