@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-07T22:18:07Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-07T22:00:06Z",
+      "title": "EN DIRECT : le RN ne censurera probablement pas le budget 2027 ; les discussions entre le PS et le gouvernement dans l’impasse",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-le-rn-ne-censurera-probablement-pas-le-budget-2027-les-discussions-entre-le-ps-et-le-gouvernement-dans-l-impasse_6819113_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-07T21:27:36Z",
+      "title": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
+      "url": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T21:49:26Z",
+      "title": "\"Je me suis fixé un devoir, tout faire pour empêcher Jean-Luc Mélenchon d'arriver à la tête de l'État\", affirme Sarah Knafo, députée européenne Reconquête",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-me-suis-fixe-un-devoir-tout-faire-pour-empecher-jean-luc-melenchon-d-arriver-a-la-tete-de-l-etat-affirme-sarah-knafo-deputee-europeenne-reconquete_VN-202612070941.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
