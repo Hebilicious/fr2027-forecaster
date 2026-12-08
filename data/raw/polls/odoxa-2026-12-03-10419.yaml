@@ -1,0 +1,97 @@
+schema_version: "1.0"
+poll_id: odoxa-2026-12-03-10419
+firm: odoxa
+sponsor: Public Sénat / regional press / Le Nouvel Obs
+field_start: "2026-12-02"
+field_end: "2026-12-03"
+published_at: "2026-12-08"
+sample_size: 1302
+method: online
+population: likely
+source_url: >-
+  https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-08T20:34:00Z"
+entry: primary
+notes: >-
+  Entered from Odoxa's report; Commission notice 10419 gives the method,
+  fieldwork and bases but no results. Sample of 1,302 adults, of whom 1,202 were registered
+  voters; shares are of expressed votes among registered voters intending to vote.
+  Three first-round scenarios (Philippe and Lisnard; Philippe only; Lisnard only)
+  and four runoffs against Marine Le Pen. Blank or undecided respondents are
+  excluded from the shares (18% first round in hypothesis 1, 22% in hypotheses 2 and 3).
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-08T20:24Z
+  skill_version: polls-2
+scenarios:
+- label: Philippe and Lisnard
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 2
+    glucksmann: 11.5
+    le_pen: 30.5
+    lisnard: 17.5
+    melenchon: 19.5
+    philippe: 9
+    riner: 3
+    roussel: 1
+    tondelier: 2
+    zemmour: 3.5
+- label: Philippe, sole candidate of the right and centre
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 1
+    dupont_aignan: 2
+    glucksmann: 13
+    le_pen: 37
+    melenchon: 21
+    philippe: 15.5
+    riner: 3
+    roussel: 1
+    tondelier: 1.5
+    zemmour: 5
+- label: Lisnard, sole candidate of the right and centre
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 1
+    dupont_aignan: 2
+    glucksmann: 14
+    le_pen: 31.5
+    lisnard: 20
+    melenchon: 21
+    riner: 3.5
+    roussel: 1
+    tondelier: 1.5
+    zemmour: 4.5
+- label: Jean-Luc Mélenchon v Marine Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 64
+    melenchon: 36
+- label: David Lisnard v Marine Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    le_pen: 47
+    lisnard: 53
+- label: Édouard Philippe v Marine Le Pen
+  round: 2
+  scenario_id: H3
+  shares:
+    le_pen: 53.5
+    philippe: 46.5
+- label: Raphaël Glucksmann v Marine Le Pen
+  round: 2
+  scenario_id: H4
+  shares:
+    glucksmann: 46
+    le_pen: 54

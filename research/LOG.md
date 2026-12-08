@@ -2,6 +2,19 @@
 
 Dated entries for every assumption, parameter change, source added or dropped, and the reason. Newest first within a day.
 
+## 2026-12-08
+
+### Field: 2026-12-01-biaut-declares (via Grok Bot field_change `2026-12-01-biaut-declares`)
+
+Patrick Biaut, an entrepreneur from the Lyon area, declared his candidacy for the 2027 presidential election on 1 December 2026 under the banner Un Nouvel Espoir. He is added as a declared candidate in his own slot.
+
+Patrick Biaut declared his candidacy for the 2027 presidential election on 1 December 2026 in a press release from Un Nouvel Espoir, presenting himself as neither right nor left. The declaration is the accepted event 2026-12-01-biaut-declares. He is not in candidates.yaml. He is added as a declared candidate (declared_on 2026-12-01), bloc other, in a new slot biaut at p 0.02, the same residual as Sébastien Bonnal: a self-declared candidate known from his own material, with no national-outlet report of the declaration found, and the 500 sponsorships not collected. No French Wikipedia article was found, so wikipedia is null.
+
+- `config/candidates.yaml`: new candidate `biaut` (Patrick Biaut, other, declared) in slot `biaut` at p 0.02; `as_of` 2026-12-08.
+- Sources: [Communiqué de presse | Déclaration de candidature de Patrick BIAUT | Présidentielle 2027](https://unnouvelespoir.fr/documents/communique-presse).
+- Events: `2026-12-01-biaut-declares`.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2026-12-08T21:28Z`); checked and applied by the Live workflow.
+
 ## 2026-12-03
 
 ### Field: 2026-12-03-bouamrane-withdraws (via Grok Bot field_change `2026-12-03-bouamrane-withdraws`)

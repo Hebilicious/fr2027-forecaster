@@ -4,7 +4,7 @@
 # Each candidate belongs to exactly one slot. A slot draws at most one option, and an option lists
 # the candidates who run together; 1 - sum(p) is the chance nobody from the slot runs.
 schema_version: "1.0"
-as_of: 2026-12-03
+as_of: 2026-12-08
 blocs: [far_left, left, centre, right, far_right, other]
 candidates:
   - id: arthaud
@@ -388,6 +388,16 @@ candidates:
         date: 2026-11-11
       - url: "https://www.franceinfo.fr/elections/presidentielle/ca-ne-serait-pas-du-tout-une-bonne-idee-christine-lagarde-ecarte-l-hypothese-d-une-candidature-a-l-election-presidentielle_8216920.html"
         date: 2026-09-30
+  - id: biaut
+    name: "Patrick Biaut"
+    party: "Un Nouvel Espoir"
+    bloc: other
+    status: declared
+    declared_on: 2026-12-01
+    notes: "Entrepreneur from the Lyon area; declared on 1 December 2026 in a press release from Un Nouvel Espoir. Presents himself as neither right nor left."
+    sources:
+      - url: "https://unnouvelespoir.fr/documents/communique-presse"
+        date: 2026-12-01
 slots:
   - id: rn
     label: "Rassemblement national nominee"
@@ -513,3 +523,8 @@ slots:
     rationale: "Cluster17 tested her in two first-round scenarios of its 9–10 November 2026 poll for Politico, published 11 November. She has not declared; in September 2026 she told La Croix a run 'would not be a good idea at all'. Own slot; residual probability only."
     options:
       - { run: [lagarde], p: 0.05 }
+  - id: biaut
+    label: "Patrick Biaut"
+    rationale: "Declared on 1 December 2026 in his own press release (Un Nouvel Espoir). First presidential run; no national-outlet report of the declaration found; 500 sponsorships not collected. Residual probability only, as for Sébastien Bonnal."
+    options:
+      - { run: [biaut], p: 0.02 }
