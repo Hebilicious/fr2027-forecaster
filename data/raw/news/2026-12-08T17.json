@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T17:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-08T17:00:00Z",
+      "title": "Olivier Galzi soutient David Lisnard : «Sa dynamique absolument incroyable peut faire boule de neige»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/olivier-galzi-soutient-david-lisnard-sa-dynamique-absolument-incroyable-peut-faire-boule-de-neige-20261208"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-08T16:35:42Z",
+      "title": "Budget 2027 : pourquoi le RN ne censurera pas le gouvernement",
+      "url": "https://www.liberation.fr/politique/budget-2027-pourquoi-le-rn-ne-censurera-pas-le-gouvernement-20261208_J7RV576I2ZBJZHKZD6F6WG3UZI/"
+    },
+    {
+      "candidate_ids": [
+        "faure"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-08T17:13:47Z",
+      "title": "DIRECT. Budget de la Sécurité sociale : \"Ce gouvernement a fait le choix d'une rigueur extrême\", dénonce Olivier Faure après le recours au 49.3",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
