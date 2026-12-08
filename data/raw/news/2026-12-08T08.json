@@ -1,0 +1,153 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T08:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-08T08:15:18Z",
+      "title": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-08T08:10:29Z",
+      "title": "Rencontre entre Giorgia Meloni et Marine Le Pen : \"J'ouvre le réseau européen qui est le mien (...) pour multiplier justement les alliances possibles\", confie Marion Maréchal",
+      "url": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-08T07:22:17Z",
+      "title": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T08:08:59Z",
+      "title": "Présidentielle: Édouard Philippe estime que c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-estime-que-c-est-a-la-fin-du-mois-de-fevrier-qu-il-faudra-decider-qui-doit-etre-sur-la-ligne-de-depart_AD-202612080273.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T07:56:16Z",
+      "title": "Présidentielle: “Marine Le Pen n’a pas vocation à aller immédiatement à Berlin\" si elle est élue, explique Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
+      "url": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-n-a-pas-vocation-a-aller-immediatement-a-berlin-si-elle-est-elue-explique-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080261.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T07:50:59Z",
+      "title": "“On ne peut pas être le candidat à la fois de la rupture et de la continuité”: Sébastien Chenu, président du groupe RN à l’Assemblée nationale, réagit à la candidature de David Lisnard à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ne-peut-pas-etre-le-candidat-a-la-fois-de-la-rupture-et-de-la-continuite-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale-reagit-a-la-candidature-de-david-lisnard-a-la-presidentielle_VN-202612080253.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T07:47:42Z",
+      "title": "Popularité de David Lisnard dans les sondages: \"Avant le second tour, il faut passer le premier tour\", rappelle Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
+      "url": "https://www.bfmtv.com/politique/front-national/video-popularite-de-david-lisnard-dans-les-sondages-avant-le-second-tour-il-faut-passer-le-premier-tour-rappelle-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080250.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
