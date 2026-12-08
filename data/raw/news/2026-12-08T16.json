@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T16:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-08T15:57:24Z",
+      "title": "2027 : le «livret santé» de Marine Le Pen vient contredire les votes des députés RN",
+      "url": "https://www.liberation.fr/politique/elections/2027-le-livret-sante-de-marine-le-pen-vient-contredire-les-votes-des-deputes-rn-20261208_ANZZLNZ7GNGPLHS7YIK4ZXYSHQ/"
+    },
+    {
+      "candidate_ids": [
+        "faure"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T15:57:52Z",
+      "title": "Budget 2027: \"Ce gouvernement n'a pas été en mesure, ou capable même, de rechercher un compromis\", dénonce Olivier Faure (PS)",
+      "url": "https://www.bfmtv.com/politique/video-budget-2027-ce-gouvernement-n-a-pas-ete-en-mesure-ou-capable-meme-de-rechercher-un-compromis-denonce-olivier-faure-ps_VN-202612080608.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-08T15:50:55Z",
+      "title": "Présidentielle 2027 : Plutôt des hommes, plutôt aisés… Qui sont les « électeurs » de Lisnard (et à qui les pique-t-il) ?",
+      "url": "https://www.20minutes.fr/politique/4268703-20261208-presidentielle-2027-plutot-hommes-plutot-aises-electeurs-lisnard-pique"
+    }
+  ],
+  "schema_version": "1.0"
+}
