@@ -1,0 +1,157 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T11:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-08T10:20:33Z",
+      "title": "Le porte-parole de Le Pen, Charles Alloncle, recrute un ancien journaliste de «Valeurs actuelles»",
+      "url": "https://www.liberation.fr/politique/le-porte-parole-de-le-pen-charles-alloncle-recrute-un-ancien-journaliste-de-valeurs-actuelles-20261208_UEDFNEWS25GKXFFQTRO253EVFU/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-08T10:16:45Z",
+      "title": "Edouard Philippe «écoute» Gérald Darmanin mais ne l’entend pas",
+      "url": "https://www.liberation.fr/politique/edouard-philippe-ecoute-gerald-darmanin-mais-ne-lentend-pas-20261208_YJZP7LDC6RG2BI6S7IOJKXIADU/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T10:50:14Z",
+      "title": "Progression de David Lisnard dans les sondages: \"On fait beaucoup le second tour avant de faire le premier\", note Sandra Regol, députée Les Écologistes du Bas-Rhin",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-progression-de-david-lisnard-dans-les-sondages-on-fait-beaucoup-le-second-tour-avant-de-faire-le-premier-note-sandra-regol-deputee-les-ecologistes-du-bas-rhin_VN-202612080390.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T10:46:29Z",
+      "title": "Progression de David Lisnard dans les sondages: \"On attend sereinement un programme\", assure Mathieu Valet, député européen RN",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-progression-de-david-lisnard-dans-les-sondages-on-attend-sereinement-un-programme-assure-mathieu-valet-depute-europeen-rn_VN-202612080385.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Mathieu Kassovitz va voter pour la première fois de sa vie, pour Dominique de Villepin",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mathieu-kassovitz-va-voter-pour-la-premiere-fois-de-sa-vie-pour-dominique-de-villepin-08-12-2026-SPVJG4GZCFHNXA7B3P5SDBJMTY.php"
+    },
+    {
+      "candidate_ids": [
+        "guedj"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Avant de juger mes fréquentations, assumez les vôtres » : face à Jérôme Guedj, Sarah Knafo fustige les alliés des socialistes",
+      "url": "https://www.leparisien.fr/elections/presidentielle/avant-de-juger-mes-frequentations-assumez-les-votres-face-a-jerome-guedj-sarah-knafo-fustige-les-allies-des-socialistes-08-12-2026-VQFF3VR2GBEZ7J244YDXYMJ3PQ.php"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-08T10:26:15Z",
+      "title": "« C’est un vrai gaulliste »… Mathieu Kassovitz déclare qu’il votera pour Dominique de Villepin au premier tour",
+      "url": "https://www.20minutes.fr/arts-stars/people/4268596-20261208-vrai-gaulliste-mathieu-kassovitz-declare-votera-dominique-villepin-premier-tour"
+    }
+  ],
+  "schema_version": "1.0"
+}
