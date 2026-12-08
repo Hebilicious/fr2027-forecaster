@@ -1,0 +1,135 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T13:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-08T13:00:14Z",
+      "title": "« Le RN, suspecté de rester imprégné d’antisémitisme et de racisme, menacé par les affaires, est en train de se faire une virginité sur le plan budgétaire »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/08/le-rn-suspecte-de-rester-impregne-d-antisemitisme-et-de-racisme-menace-par-les-affaires-est-en-train-de-se-faire-une-virginite-sur-le-plan-budgetaire_6819479_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T13:13:16Z",
+      "title": "David Lisnard donné gagnant au second tour de la présidentielle selon un sondage: \"Pour l'instant, personne n'est qualifié\" au premier tour, rappelle Céline Imart, porte-parole de Bruno Retailleau",
+      "url": "https://www.bfmtv.com/politique/les-republicains/video-david-lisnard-donne-gagnant-au-second-tour-de-la-presidentielle-selon-un-sondage-pour-l-instant-personne-n-est-qualifie-au-premier-tour-rappelle-celine-imart-porte-parole-de-bruno-retailleau_VN-202612080498.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T12:25:35Z",
+      "title": "\"Soyons un beau cadavre\": l'acteur Mathieu Kassovitz annonce qu'il votera Dominique de Villepin à la présidentielle même s'il \"ne pourra rien changer\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/soyons-un-beau-cadavre-l-acteur-mathieu-kassovitz-annonce-qu-il-votera-dominique-de-villepin-a-la-presidentielle-meme-s-il-ne-pourra-rien-changer_AN-202612080472.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "villepin"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Quand vous ouvrez TikTok, vous avez Lisnard, Lisnard, Lisnard » : Dominique de Villepin déplore l’ultra-présence de David Lisnard sur les réseaux sociaux",
+      "url": "https://www.leparisien.fr/elections/presidentielle/quand-vous-ouvrez-tiktok-vous-avez-lisnard-lisnard-lisnard-dominique-de-villepin-deplore-lultra-presence-de-david-lisnard-sur-les-reseaux-sociaux-08-12-2026-ICQFP55XCFAYREY23YFZDYQBWA.php"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Je ne vais pas forcer ma nature » : Édouard Philippe refuse la rhétorique du « clash »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-ne-vais-pas-forcer-ma-nature-edouard-philippe-pretend-refuser-la-rhetorique-du-clash-08-12-2026-E3IITOFSJZF2TMUA3BWHEP3SEY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
