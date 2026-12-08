@@ -1,0 +1,141 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T18:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-08T18:00:13Z",
+      "title": "Quand l’ambassadeur d’Ukraine en France tente de convaincre Marine Le Pen de revoir sa position sur l’aide à son pays",
+      "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-08T16:00:05Z",
+      "title": "Marine Le Pen modère son ton à l’endroit de l’Algérie et appelle à la « normalisation » des relations",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/08/face-a-l-algerie-marine-le-pen-modere-son-ton-et-appelle-a-la-normalisation_6819512_3212.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-08T17:45:00Z",
+      "title": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
+      "url": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T17:39:44Z",
+      "title": "\"Il y a une cohérence idéologique\": l'ancien ministre macroniste Guillaume Kasbarian explique pourquoi il rejoint la campagne de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-une-coherence-ideologique-l-ancien-ministre-macroniste-guillaume-kasbarian-explique-pourquoi-il-rejoint-la-campagne-de-david-lisnard_VN-202612080735.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T17:27:29Z",
+      "title": "VRAI/FAUX. Jean-Luc Mélenchon a-t-il été condamné pour \"sédition\", comme l'affirme Sarah Knafo?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/vrai-faux-jean-luc-melenchon-a-t-il-ete-condamne-pour-sedition-comme-l-affirme-sarah-knafo_AN-202612080699.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-08T18:08:50Z",
+      "title": "Cannes : « Honte à Lisnard ! »… La suppression d’une aide de la mairie à un festival LGBT+ fait polémique",
+      "url": "https://www.20minutes.fr/politique/4268749-20261208-cannes-honte-lisnard-suppression-aide-mairie-festival-lgbt-fait-polemique"
+    }
+  ],
+  "schema_version": "1.0"
+}
