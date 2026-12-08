@@ -1,0 +1,120 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T05:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-08T04:55:00Z",
+      "title": "Présidentielle : l’heure de la décantation, par Serge July",
+      "url": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-lheure-de-la-decantation-par-serge-july-20261208_KREEQ7TH7FEMPDDBZHZFFJ43CA/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-08T04:00:00Z",
+      "title": "Sondage exclusif : David Lisnard donné gagnant au second tour à 53 % des voix contre 47% pour Marine Le Pen",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-08T04:00:00Z",
+      "title": "Sondage : la « fusée Lisnard » bouscule le jeu à droite et fait chuter Édouard Philippe",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe"
+    }
+  ],
+  "schema_version": "1.0"
+}
