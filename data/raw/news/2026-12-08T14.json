@@ -1,0 +1,108 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T14:18:31Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T13:21:35Z",
+      "title": "LES ÉCLAIREURS - Quel est le profil type du sympathisant de David Lisnard?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-eclaireurs-quel-est-le-profil-type-du-sympathisant-de-david-lisnard_VN-202612080503.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T13:17:41Z",
+      "title": "\"On aurait un duo gagnant\": Stéphane Sautarel, soutien du maire de Cannes, demande à Bruno Retailleau de rejoindre David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-aurait-un-duo-gagnant-stephane-sautarel-soutien-du-maire-de-cannes-demande-a-bruno-retailleau-de-rejoindre-david-lisnard_VN-202612080500.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
