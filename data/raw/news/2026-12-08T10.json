@@ -1,0 +1,115 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T10:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T09:45:23Z",
+      "title": "\"La marche est peut-être un peu haute\": le Rassemblement national n'est \"pas inquiet\" de la montée de David Lisnard dans les sondages pour la présidentielle",
+      "url": "https://www.bfmtv.com/politique/front-national/la-marche-est-peut-etre-un-peu-haute-le-rassemblement-national-n-est-pas-inquiet-de-la-montee-de-david-lisnard-dans-les-sondages-pour-la-presidentielle_AV-202612080344.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : comme David Lisnard face à Marine Le Pen, Valérie Pécresse était donnée gagnante face à Emmanuel Macron en 2021",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-comme-david-lisnard-face-a-marine-le-pen-valerie-pecresse-etait-donnee-gagnante-face-a-emmanuel-macron-en-2021-08-12-2026-VXS7WAYHSBH6BEHB5GYJMCA75Y.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-08T09:47:35Z",
+      "title": "Présidentielle 2027 : Les insoumis vont-ils « pourrir » les repas de famille à Noël ?",
+      "url": "https://www.20minutes.fr/politique/4268427-20261208-presidentielle-2027-insoumis-vont-pourrir-repas-famille-noel"
+    }
+  ],
+  "schema_version": "1.0"
+}
