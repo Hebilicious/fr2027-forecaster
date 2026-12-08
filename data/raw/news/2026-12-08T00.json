@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T00:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T23:50:41Z",
+      "title": "Condamnation d'Éric Zemmour: \"Le maréchal Pétain est indéfendable\", assure Sarah Knafo, eurodéputée Reconquête",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-condamnation-d-eric-zemmour-le-marechal-petain-est-indefendable-assure-sarah-knafo-eurodeputee-reconquete_VN-202612070995.html"
+    },
+    {
+      "candidate_ids": [
+        "guedj"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-07T23:37:34Z",
+      "title": "Le débat entre Sarah Knafo et Jérôme Guedj en intégralité",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-debat-entre-sarah-knafo-et-jerome-guedj-en-integralite_VN-202612070998.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
