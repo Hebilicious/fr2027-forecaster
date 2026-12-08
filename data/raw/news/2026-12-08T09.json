@@ -1,0 +1,109 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T09:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-08T08:38:12Z",
+      "title": "Progression de David Lisnard dans les sondages: \"Une plaisanterie\", pour Henri Guaino, ancien conseiller spécial de Nicolas Sarkozy",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-progression-de-david-lisnard-dans-les-sondages-une-plaisanterie-pour-henri-guaino-ancien-conseiller-special-de-nicolas-sarkozy_VN-202612080298.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-08T08:24:29Z",
+      "title": "Budget 2027 : Craignant une crise financière, le RN ne censurera pas le gouvernement s’il utilise le 49.3",
+      "url": "https://www.20minutes.fr/politique/assemblee_nationale/4268579-20261208-budget-2027-craignant-crise-financiere-rn-censurera-gouvernement-utilise-49-3"
+    }
+  ],
+  "schema_version": "1.0"
+}
