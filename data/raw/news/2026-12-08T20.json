@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-08T20:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-08T19:15:34Z",
+      "title": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-08T19:10:48Z",
+      "title": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
+      "url": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-08T19:44:05Z",
+      "title": "Présidentielle 2027 : Le Pen veut « interdire les frais abusifs » et rémunérer les comptes, les banques lui répondent",
+      "url": "https://www.20minutes.fr/politique/4268754-20261208-presidentielle-2027-pen-veut-interdire-frais-abusifs-remunerer-comptes-banques-repondent"
+    }
+  ],
+  "schema_version": "1.0"
+}
