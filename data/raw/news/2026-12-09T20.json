@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T20:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-09T19:31:10Z",
+      "title": "Pas de « trash » ni de « clash » : Édouard Philippe, le pari de la stature présidentielle pour tenter de rebondir",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/pas-de-trash-ni-de-clash-edouard-philippe-le-pari-de-la-stature-presidentielle-pour-tenter-de-rebondir-20261209"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-09T20:07:48Z",
+      "title": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
+      "url": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T20:00:06Z",
+      "title": "Jean-Luc Mélenchon : quel rapport aux médias ?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
