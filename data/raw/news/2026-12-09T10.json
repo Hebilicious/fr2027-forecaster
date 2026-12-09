@@ -1,0 +1,131 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T10:18:16Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-09T09:19:12Z",
+      "title": "«Honte à Lisnard !» : la mairie de Cannes retire une aide de 2 000 euros à un festival LGBT +",
+      "url": "https://www.liberation.fr/politique/honte-a-lisnard-la-mairie-de-cannes-retire-une-aide-de-2-000-euros-a-un-festival-lgbt-20261209_HLFNJ47EGJFQ5N7V4E2J47CQEQ/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T09:14:25Z",
+      "title": "Avec son livre, Edouard Philippe veut relancer sa campagne et prône un \"discours de vérité\"",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/avec-son-livre-edouard-philippe-veut-relancer-sa-campagne-et-prone-un-discours-de-verite_8321310.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T09:46:51Z",
+      "title": "Budget 2027: Gabriel Attal appelle à \"ne pas faire confiance\" au Rassemblement national",
+      "url": "https://www.bfmtv.com/politique/la-republique-en-marche/budget-2027-gabriel-attal-appelle-a-ne-pas-faire-confiance-au-rassemblement-national_AD-202612090362.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T09:23:00Z",
+      "title": "\"On ne s'interdit rien\": Thomas Ménagé, député RN, assure que \"la censure est toujours sur la table\"",
+      "url": "https://www.bfmtv.com/politique/video-on-ne-s-interdit-rien-thomas-menage-depute-rn-assure-que-la-censure-est-toujours-sur-la-table_VN-202612090349.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Ça n’a pas non plus bouleversé ma vie » : l’étonnant cadeau de Sharon Stone à David Lisnard, lorsqu’il était à la tête du Palais des Festivals",
+      "url": "https://www.leparisien.fr/culture-loisirs/cinema/ca-na-pas-non-plus-bouleverse-ma-vie-letonnant-cadeau-de-sharon-stone-a-david-lisnard-lorsquil-etait-a-la-tete-du-palais-des-festivals-09-12-2026-62DPEPTYIVD2NFFSJPCMAB3TYE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
