@@ -1,0 +1,115 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T14:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T13:41:24Z",
+      "title": "\"Ce n'est absolument pas du marchandage\", assure le député RN Laurent Jacobelli à propos du vote du budget",
+      "url": "https://www.franceinfo.fr/economie/budget/ce-n-est-absolument-pas-du-marchandage-assure-le-depute-rn-laurent-jacobelli-a-propos-du-vote-du-budget_8321733.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : deepfakes et faux scandales, comment Moscou tente de saboter la campagne de Philippe, Attal et Glucksmann",
+      "url": "https://www.leparisien.fr/elections/presidentielle/attal-philippe-glucksmann-des-campagnes-de-desinformation-russe-tentent-de-denigrer-les-candidats-pro-ukraine-selon-une-etude-09-12-2026-EHRF6GD4SJHFZO4SVRB5J2IRJY.php"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-09T14:00:41Z",
+      "title": "Présidentielle 2027 : la Russie multiplie les infox pour discréditer les candidats pro-Ukraine",
+      "url": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation"
+    }
+  ],
+  "schema_version": "1.0"
+}
