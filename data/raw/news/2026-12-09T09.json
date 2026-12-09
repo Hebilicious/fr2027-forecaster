@@ -1,0 +1,142 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T09:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-09T09:00:18Z",
+      "title": "En Italie, le rapprochement entre Marine Le Pen et Georgia Meloni suscite un malaise au sein de la coalition gouvernementale",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/en-italie-le-rapprochement-entre-marine-le-pen-et-georgia-meloni-suscite-un-malaise-au-sein-de-la-coalition-gouvernementale_6819760_3210.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T09:06:08Z",
+      "title": "Il est impossible de gagner la présidentielle \"si on ne cherche pas à construire une coalition beaucoup plus large\", assure Gabriel Attal",
+      "url": "https://www.franceinfo.fr/elections/il-est-impossible-de-gagner-la-presidentielle-si-on-ne-cherche-pas-a-construire-une-coalition-beaucoup-plus-large-assure-gabriel-attal_8321307.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T08:35:35Z",
+      "title": "Budget, retraites, crise des lycéens, présidentielle... Le \"8h30 franceinfo\" de Gabriel Attal",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T09:10:40Z",
+      "title": "DIRECT. Présidentielle 2027 : l'écologiste Marine Tondelier se dit \"fière de l'alliance avec LFI\"",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T08:45:41Z",
+      "title": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : David Lisnard, Teddy Riner, Louise Montangon… qui sont les politiques les plus recherchés sur Google cette année ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-teddy-riner-louise-montangon-qui-sont-les-politiques-les-plus-recherches-sur-google-cette-annee-09-12-2026-DXUIBF3PSJBNTPJAOYUIXAOHPY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
