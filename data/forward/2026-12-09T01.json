@@ -1,0 +1,20 @@
+{
+  "detected_at": "2026-12-09T01:18:29Z",
+  "flags": [
+    {
+      "candidate_id": "polony",
+      "date": "2026-12-09",
+      "detail": "support 0.61 [0.50, 0.72] in the drop to 2026-12-08T00:00:00Z → 0.26 [0.19, 0.34] in the drop to 2026-12-09T00:00:00Z",
+      "kind": "x_shift",
+      "score": -0.3509
+    },
+    {
+      "candidate_id": "villepin",
+      "date": "2026-12-09",
+      "detail": "support 0.12 [0.08, 0.17] in the drop to 2026-12-08T00:00:00Z → 0.23 [0.17, 0.29] in the drop to 2026-12-09T00:00:00Z",
+      "kind": "x_shift",
+      "score": 0.1101
+    }
+  ],
+  "schema_version": "1.0"
+}
