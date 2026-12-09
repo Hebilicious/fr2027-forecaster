@@ -1,0 +1,149 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T19:18:34Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-09T18:21:22Z",
+      "title": "Présidentielle 2027 : dans son nouveau livre, Edouard Philippe, en difficulté dans les sondages, déroule sa vision du pouvoir",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/09/presidentielle-2027-dans-son-nouveau-livre-edouard-philippe-en-difficulte-dans-les-sondages-deroule-sa-vision-du-pouvoir_6819833_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-09T18:58:23Z",
+      "title": "David Lisnard, ses réseaux, sa stratégie : plongée dans la galaxie du candidat Nouvelle Énergie",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/david-lisnard-ses-reseaux-sa-strategie-plongee-dans-la-galaxie-du-candidat-nouvelle-energie-20261209"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-09T19:11:21Z",
+      "title": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-bruno-retailleau-droit-dans-ses-bottes-gaulliennes-20261209_TZ2HGLSRUZGNJMWMP4ESIKEWNA/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-09T18:57:13Z",
+      "title": "Motion de censure : Marine Le Pen remet la pression sur Matignon",
+      "url": "https://www.liberation.fr/politique/motion-de-censure-marine-le-pen-remet-la-pression-sur-matignon-20261209_HOHW3TMRJZEU3FL543DU4HGS7A/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T18:33:16Z",
+      "title": "L'EFFET GRABLY - Les algorithmes poussent-ils David Lisnard sur les réseaux sociaux?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-les-algorithmes-poussent-ils-david-lisnard-sur-les-reseaux-sociaux_VN-202612090796.html"
+    },
+    {
+      "candidate_ids": [
+        "polony"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027",
+      "url": "https://www.leparisien.fr/elections/presidentielle/hausse-du-salaire-net-suppression-du-bac-fonds-souverain-natacha-polony-devoile-ses-mesures-phares-pour-la-presidentielle-2027-09-12-2026-PZ5JNCFULFAJBCSNSQG6QDGUV4.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Un nouveau chantage » : entre Marine Le Pen et Sébastien Lecornu, la guerre des nerfs a commencé",
+      "url": "https://www.leparisien.fr/elections/presidentielle/un-nouveau-chantage-entre-marine-le-pen-et-sebastien-lecornu-la-guerre-des-nerfs-a-commence-09-12-2026-VVKUW7QCTJB3ZOSEI6MS6XCK7M.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
