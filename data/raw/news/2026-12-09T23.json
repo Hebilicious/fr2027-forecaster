@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T23:18:29Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-09T22:42:29Z",
+      "title": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T23:02:19Z",
+      "title": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html"
+    },
+    {
+      "candidate_ids": [
+        "cazeneuve"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T22:26:35Z",
+      "title": "Budget: \"Depuis 2017, la dépense publique a augmenté de 450 milliards\", assure Jean-René Cazeneuve, député \"Ensemble pour la République\" du Gers",
+      "url": "https://www.bfmtv.com/politique/video-budget-depuis-2017-la-depense-publique-a-augmente-de-450-milliards-assure-jean-rene-cazeneuve-depute-ensemble-pour-la-republique-du-gers_VN-202612090914.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
