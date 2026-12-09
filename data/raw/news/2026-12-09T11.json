@@ -1,0 +1,142 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T11:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-09T10:40:12Z",
+      "title": "Censure : Faure rappelle à Glucksmann qu’il doit respecter la position du parti qui finance sa campagne",
+      "url": "https://www.liberation.fr/politique/censure-faure-rappelle-a-glucksmann-quil-doit-respecter-la-position-du-parti-qui-finance-sa-campagne-20261209_OOYBWFWJ6NEUZDAAZKZLJZZIN4/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T10:29:25Z",
+      "title": "Recours au 49.3. pour le budget 2027 : le RN met la pression",
+      "url": "https://www.franceinfo.fr/economie/budget/recours-au-49-3-pour-le-budget-2027-le-rn-met-la-pression_8321430.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T10:53:49Z",
+      "title": "Présidentielle 2027: 43% des Français interrogés ont confiance en Marine Le Pen pour la défense du pays, viennent ensuite David Lisnard et Édouard Philippe au coude à coude (38%), selon une étude Ifop",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-43-des-francais-interroges-ont-confiance-en-marine-le-pen-pour-la-defense-du-pays-viennent-ensuite-david-lisnard-et-edouard-philippe-au-coude-a-coude-38-selon-une-etude-ifop_VN-202612090420.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T10:36:13Z",
+      "title": "Retraites: \"Il n'y a pas de suppression de l'abattement mais le plafond est abaissé à 1.000 euros. Je rappelle que les pensions sont indexées sur l'inflation\", explique Mathieu Lefèvre, porte-parole du gouvernement",
+      "url": "https://www.bfmtv.com/politique/video-retraites-il-n-y-a-pas-de-suppression-de-l-abattement-mais-le-plafond-est-abaisse-a-1-000-euros-je-rappelle-que-les-pensions-sont-indexees-sur-l-inflation-explique-mathieu-lefevre-porte-parole-du-gouvernement_VN-202612090407.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T10:19:43Z",
+      "title": "\"Unique ou non\", le retour du septennat “fait partie des réflexions” de Marine Le Pen en cas d’accession au pouvoir",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/unique-ou-non-le-retour-du-septennat-fait-partie-des-reflexions-de-marine-le-pen-en-cas-d-accession-au-pouvoir_AN-202612090389.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : les socialistes sont « à nouveau tenus par La France insoumise », estime Gabriel Attal",
+      "url": "https://www.leparisien.fr/politique/presidentielle-2027-les-socialistes-sont-a-nouveau-tenus-par-la-france-insoumise-estime-gabriel-attal-09-12-2026-UZCDU777IFBFVLUQK2OX5HOMSE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
