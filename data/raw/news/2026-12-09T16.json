@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T16:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-09T15:39:54Z",
+      "title": "Bras tendus en Italie et en Espagne ou cachés en France, l’extrême droite européenne reste la même",
+      "url": "https://www.liberation.fr/politique/bras-tendus-en-italie-et-en-espagne-ou-caches-en-france-lextreme-droite-europeenne-reste-la-meme-20261209_NHO3QU7J4BAKJFOSUKOBL2GOME/"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T15:54:23Z",
+      "title": "Bruno Retailleau critique la reconnaissance de l'État de Palestine par Emmanuel Macron mais \"ne reviendra pas\" dessus s'il est élu président",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T15:18:28Z",
+      "title": "LES ÉCLAIREURS - Abattement fiscal plafonné, qu'est-ce que ça va changer pour les retraités ?",
+      "url": "https://www.bfmtv.com/politique/gouvernement/video-les-eclaireurs-abattement-fiscal-plafonne-qu-est-ce-que-ca-va-changer-pour-les-retraites_VN-202612090609.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : David Lisnard promet de « continuer à déranger le petit microcosme politique »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-promet-de-continuer-a-deranger-le-petit-microcosme-politique-09-12-2026-PST4BZ7KVRCNNI54FCWGSSJB3Q.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
