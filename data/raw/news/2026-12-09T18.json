@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-09T18:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-09T18:07:50Z",
+      "title": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T18:11:58Z",
+      "title": "SIGNÉ CONSIGNY - Présidentielle 2027: Gabriel Attal et Édouard Philippe \"n'ont rien à dire\", estime l'avocat et essayiste",
+      "url": "https://www.bfmtv.com/politique/video-signe-consigny-presidentielle-2027-gabriel-attal-et-edouard-philippe-n-ont-rien-a-dire-estime-l-avocat-et-essayiste_VN-202612090777.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T18:05:53Z",
+      "title": "\"Le 20.27\" - Présidentielle 2027: Édouard Philippe, un candidat déjà KO?",
+      "url": "https://www.bfmtv.com/politique/sondages/video-le-20-27-presidentielle-2027-edouard-philippe-un-candidat-deja-ko_VN-202612090769.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-09T17:57:02Z",
+      "title": "Présidentielle: Marine Le Pen \"ne peut pas dire\" qu'elle ne \"craint pas\" des manifestations si elle est élue",
+      "url": "https://www.bfmtv.com/politique/front-national/presidentielle-marine-le-pen-ne-peut-pas-dire-qu-elle-ne-craint-pas-des-manifestations-si-elle-est-elue_AN-202612090755.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
