@@ -1,0 +1,169 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T18:18:11Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-10T17:36:48Z",
+      "title": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "guedj",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-10T17:35:22Z",
+      "title": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-10T18:11:22Z",
+      "title": "A Mayotte, en proie à une flambée de violences, les limites d’une politique tout-sécuritaire",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/10/a-mayotte-en-proie-a-une-flambee-de-violences-les-limites-d-une-politique-tout-securitaire_6820379_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T18:12:07Z",
+      "title": "Les Ecologistes sidérés devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+      "url": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T18:12:28Z",
+      "title": "Budget 2027: \"On ne peut pas faire confiance au Rassemblement national\", déclare Gabriel Attal, candidat Renaissance à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T18:10:42Z",
+      "title": "\"Rien ne me démotive\", assure Gabriel Attal face à la progression de David Lisnard dans les sondages",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-rien-ne-me-demotive-assure-gabriel-attal-face-a-la-progression-de-david-lisnard-dans-les-sondages_VN-202612100770.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T17:42:45Z",
+      "title": "Budget: Raphaël Glucksmann n'est pas favorable à la censure “en tant que candidat à la présidentielle”",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-raphael-glucksmann-n-est-pas-favorable-a-la-censure-en-tant-que-candidat-a-la-presidentielle_VN-202612100748.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T17:29:38Z",
+      "title": "Budget: \"En tant que candidat à la présidentielle\", Raphaël Glucksmann n'est pas favorable à la censure mais comprend qu'une majorité de députés PS l'aient déposée",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-en-tant-que-candidat-a-la-presidentielle-raphael-glucksmann-n-est-pas-favorable-a-la-censure-mais-comprend-qu-une-majorite-de-deputes-ps-l-aient-deposee_VN-202612100732.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-10T17:57:02Z",
+      "title": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
+      "url": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon"
+    }
+  ],
+  "schema_version": "1.0"
+}
