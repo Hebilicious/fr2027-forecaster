@@ -1,0 +1,146 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;d3ed2c17&#46;1796901503&#46;91607e70\n<P>https&#58;&#47;&#47;errors",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-10T11:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T11:01:08Z",
+      "title": "«Pas tabou» : quand Tanguy (RN) était «ouvert au débat» sur l’abattement des retraités auquel Le Pen ne veut plus toucher",
+      "url": "https://www.liberation.fr/politique/pas-tabou-quand-tanguy-rn-etait-ouvert-au-debat-sur-labattement-des-retraites-auquel-le-pen-ne-veut-plus-toucher-20261210_P6FEPJ5TJBHGFNDVL3ORXYZOFE/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T10:59:58Z",
+      "title": "Tous ces sujets sur lesquels Marine Le Pen s’est reniée, contrairement à ce qu’elle prétend",
+      "url": "https://www.liberation.fr/politique/tous-ces-sujets-sur-lesquels-marine-le-pen-sest-reniee-contrairement-a-ce-quelle-pretend-20261210_277JHWMUNNEQ5JQ4CZXHSADMVY/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T10:51:19Z",
+      "title": "L'ours en peluche qui roule pour David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/l-ours-en-peluche-qui-roule-pour-david-lisnard_8323398.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T10:42:22Z",
+      "title": "Procès du RN en cassation : le parquet général préconise de ne pas transmettre les questions prioritaires de constitutionnalité de Marine Le Pen au Conseil constitutionnel",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T10:27:00Z",
+      "title": "Stature présidentielle: Marine Le Pen en léger recul, Édouard Philippe devancé par David Lisnard, Jean-Luc Mélenchon en progression, selon un baromètre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/stature-presidentielle-marine-le-pen-en-leger-recul-edouard-philippe-devance-par-david-lisnard-jean-luc-melenchon-en-progression-selon-un-barometre_AN-202612100417.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « il pourrait être mon Premier ministre », Bruno Retailleau pas contre un « tandem » avec David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-pourrait-etre-mon-premier-ministre-bruno-retailleau-pas-contre-un-tandem-avec-david-lisnard-10-12-2026-APTZW5FVUFDXRDBF25IZJB5HAA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
