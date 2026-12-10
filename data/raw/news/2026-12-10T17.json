@@ -1,0 +1,160 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T17:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-10T17:11:25Z",
+      "title": "Budget : Sébastien Lecornu durcit encore la copie et refuse de céder à Marine Le Pen",
+      "url": "https://www.lefigaro.fr/politique/budget-sebastien-lecornu-durcit-encore-la-copie-et-refuse-de-ceder-a-marine-le-pen-20261210"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T17:05:03Z",
+      "title": "Raphaël Glucksmann est contre la censure du gouvernement Lecornu, au motif «de la stabilité» pour la présidentielle",
+      "url": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T17:00:02Z",
+      "title": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T16:45:13Z",
+      "title": "INFO FRANCEINFO. Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
+      "url": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T17:03:44Z",
+      "title": "L'EFFET GRABLY - Enquête de Mediapart sur des partages sur Facebook: Jean-Luc Mélenchon se défend et invoque des \"erreurs\" de modération et de transmission",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-l-effet-grably-enquete-de-mediapart-sur-des-partages-sur-facebook-jean-luc-melenchon-se-defend-et-invoque-des-erreurs-de-moderation-et-de-transmission_VN-202612100706.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : deux tiers des Français ne veulent pas d’un duel Le Pen-Mélenchon, selon un sondage",
+      "url": "https://www.leparisien.fr/politique/presidentielle-2027-deux-tiers-des-francais-ne-veulent-pas-dun-duel-le-pen-melenchon-selon-un-sondage-10-12-2026-KSBHGUOOSBB4DDSZ2RJPVC5UT4.php"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Aujourd’hui, je n’ai pas décidé d’être candidat mais… », François Hollande entretient toujours le doute sur ses intentions",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-aujourdhui-je-nai-pas-decide-detre-candidat-mais-francois-hollande-entretient-toujours-le-doute-sur-ses-intentions-10-12-2026-DCMSEXP5LRFV5KT2OVEUNGMTJQ.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-10T16:58:27Z",
+      "title": "Budget 2027 : le RN, nouveau « faiseur de roi » budgétaire de Sébastien Lecornu ?",
+      "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-rn-nouveau-faiseur-de-roi-budgetaire-de-sebastien-lecornu"
+    }
+  ],
+  "schema_version": "1.0"
+}
