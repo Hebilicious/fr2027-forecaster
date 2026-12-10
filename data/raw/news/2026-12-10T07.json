@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T07:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T06:57:18Z",
+      "title": "Jean-Luc Mélenchon et LFI plaident des \"erreurs\" après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur ses comptes Facebook",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/jean-luc-melenchon-et-lfi-plaident-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-son-compte-facebook_AN-202612100205.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T06:55:05Z",
+      "title": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon et Marine Le Pen en déplacement dans les Outre-mer, Édouard Philippe en Allemagne",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T06:21:05Z",
+      "title": "Jean-Luc Mélenchon se défend et LFI plaide des “erreurs” après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur Facebook",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-et-lfi-plaident-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-facebook_VN-202612100167.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : David Lisnard est-il toujours favori des sondages à droite ? Quel est son programme ? Posez-nous vos questions",
+      "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-10T06:00:00Z",
+      "title": "« À l’EHPAD ! » : « Comment peut-on être communiste aujourd’hui ? », Fabien Roussel face aux questions des résidents",
+      "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-comment-peut-on-etre-communiste-aujourdhui-fabien-roussel-face-aux-questions-des-residents"
+    }
+  ],
+  "schema_version": "1.0"
+}
