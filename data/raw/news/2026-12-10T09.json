@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T09:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T09:10:05Z",
+      "title": "Extrême droite : la France peut-elle faire basculer l’Europe ? Nos journalistes répondent dans «Chez Pol, l’émission»",
+      "url": "https://www.liberation.fr/politique/elections/extreme-droite-la-france-peut-elle-faire-basculer-leurope-nos-journalistes-repondent-dans-chez-pol-lemission-20261210_23VHYX6RK5EPTM5PXN2GPNN3U4/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T08:43:34Z",
+      "title": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
+      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T08:54:33Z",
+      "title": "Présidentielle 2027: \"On serait complètement à la rue de ne pas se réunir\", insiste Nicolas Metzdorf, soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-on-serait-completement-a-la-rue-de-ne-pas-se-reunir-insiste-nicolas-metzdorf-soutien-de-david-lisnard_VN-202612100334.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T08:38:52Z",
+      "title": "\"On est prêt à une primaire\", rappelle Jonas Haddad, soutien de Bruno Retailleau à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-est-pret-a-une-primaire-rappelle-jonas-haddad-soutien-de-bruno-retailleau-a-l-election-presidentielle_VN-202612100318.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Qui est vraiment David Lisnard ?",
+      "url": "https://www.leparisien.fr/video/actualites/politique/qui-est-vraiment-david-lisnard-09-12-2026-ZMKQOUA3EBFT5JBLLKC5K6NPK4.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
