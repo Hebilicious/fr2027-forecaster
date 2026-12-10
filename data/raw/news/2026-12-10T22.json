@@ -1,0 +1,153 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T22:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-10T21:37:55Z",
+      "title": "Jean-Luc Mélenchon, accusé d’avoir relayé des messages antisémites sur Facebook, évoque des « erreurs de transmission »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/10/jean-luc-melenchon-accuse-d-avoir-relaye-des-messages-antisemites-sur-facebook-evoque-des-erreurs-de-transmission_6820394_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-10T22:09:35Z",
+      "title": "David Lisnard veut s’installer dans la présidentielle en candidat du réel et du bon sens",
+      "url": "https://www.lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-10T21:51:27Z",
+      "title": "Pourvoi de Marine Le Pen envisagé le 4 mars : «Quel que soit le scénario, elle pourra très certainement se présenter», estime Benjamin Morel",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/pourvoi-de-marine-le-pen-envisage-le-4-mars-quel-que-soit-le-scenario-elle-pourra-tres-certainement-se-presenter-estime-benjamin-morel-20261210"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T21:37:58Z",
+      "title": "«Si je suis élu, je serai le président du bon sens» : ce qu’il faut retenir de l’interview de David Lisnard à «l’Heure de vérité»",
+      "url": "https://www.liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T22:06:40Z",
+      "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+      "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T21:15:24Z",
+      "title": "Percée de David Lisnard, polémique à gauche… Une nouvelle semaine de bataille pour l'Élysée",
+      "url": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T21:45:12Z",
+      "title": "Présidentielle 2027: David Lisnard se prononce pour la déchéance de nationalité pour les délinquants récidivistes récemment naturalisés",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-se-prononce-pour-la-decheance-de-nationalite-pour-les-delinquants-recidivistes-recemment-naturalises_AD-202612100916.html"
+    }
+  ],
+  "schema_version": "1.0"
+}

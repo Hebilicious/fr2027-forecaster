@@ -1,0 +1,121 @@
+schema_version: "1.0"
+poll_id: ifop-2026-12-09-10423
+firm: ifop
+sponsor: LCI et Sud Radio
+field_start: "2026-12-07"
+field_end: "2026-12-09"
+published_at: "2026-12-10"
+sample_size: 2020
+method: online
+population: registered
+source_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-10T20:32:01Z"
+entry: primary
+notes: "Entered from Commission notice 10423, checked against Ifop's results report (study 123014). Online 7-9 December 2026 for LCI and Sud Radio: 1,884 registered voters drawn from 2,020 adults. Shares are of expressed votes among registered voters; the notice gives the count of registered voters certain to vote who expressed an intention (about 1,140-1,200 depending on the scenario) for the margin of error. A dash for Arthaud in the expanded first-round scenario is entered as 0. Five first-round hypotheses and four runoffs against Marine Le Pen."
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-10T20:28Z
+  skill_version: polls-2
+scenarios:
+- label: Offre élargie
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 0
+    attal: 3
+    dupont_aignan: 1.5
+    glucksmann: 10
+    le_pen: 31
+    lisnard: 17
+    melenchon: 18
+    philippe: 7
+    polony: 1
+    retailleau: 2
+    riner: 1.5
+    roussel: 2
+    tondelier: 1.5
+    villepin: 1.5
+    zemmour: 3
+- label: Quatre candidats de la droite et du centre
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 0.5
+    attal: 3
+    dupont_aignan: 1
+    glucksmann: 11
+    le_pen: 32
+    lisnard: 18
+    melenchon: 18.5
+    philippe: 7
+    retailleau: 2
+    roussel: 2
+    villepin: 2
+    zemmour: 3
+- label: E. Philippe et D. Lisnard
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 1
+    glucksmann: 12
+    le_pen: 32
+    lisnard: 19
+    melenchon: 18.5
+    philippe: 9
+    roussel: 2
+    villepin: 3
+    zemmour: 3
+- label: E. Philippe candidat unique de la droite et du centre
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 1
+    dupont_aignan: 3
+    glucksmann: 15.5
+    le_pen: 35
+    melenchon: 20
+    philippe: 17
+    roussel: 3.5
+    zemmour: 5
+- label: D. Lisnard candidat unique de la droite et du centre
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 0.5
+    dupont_aignan: 2
+    glucksmann: 15
+    le_pen: 32
+    lisnard: 23
+    melenchon: 21
+    roussel: 3
+    zemmour: 3.5
+- label: J.L. Mélenchon vs M. Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 67
+    melenchon: 33
+- label: R. Glucksmann vs M. Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    glucksmann: 44
+    le_pen: 56
+- label: E. Philippe vs M. Le Pen
+  round: 2
+  scenario_id: H3
+  shares:
+    le_pen: 57
+    philippe: 43
+- label: D. Lisnard vs M. Le Pen
+  round: 2
+  scenario_id: H4
+  shares:
+    le_pen: 50
+    lisnard: 50
