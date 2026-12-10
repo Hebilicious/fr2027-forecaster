@@ -1,0 +1,124 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T06:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-10T05:30:00Z",
+      "title": "« Le plus dur commence » : David Lisnard, de la percée dans les sondages au défi de la consolidation",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/le-plus-dur-commence-david-lisnard-de-la-percee-dans-les-sondages-au-defi-de-la-consolidation-20261210"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T06:15:32Z",
+      "title": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T06:05:39Z",
+      "title": "Présidentielle 2027: début de trois jours de votes pour les Écologistes, appelés à se prononcer sur l'accord de coalition avec LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-debut-de-trois-jours-de-votes-pour-les-ecologistes-appeles-a-se-prononcer-sur-l-accord-de-coalition-avec-lfi_AD-202612100140.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
