@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T13:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T12:42:58Z",
+      "title": "Jean-Luc Mélenchon visé pour des posts antisémites",
+      "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/jean-luc-melenchon-vise-pour-des-posts-antisemites_8323572.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T13:11:56Z",
+      "title": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
+      "url": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T12:22:22Z",
+      "title": "\"On est contre le fait d'opposer les retraités par rapport aux actifs ou aux inactifs\", lance Julien Cornillet, maire DVD de Montélimar, porte-parole de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/video-on-est-contre-le-fait-d-opposer-les-retraites-par-rapport-aux-actifs-ou-aux-inactifs-lance-julien-cornillet-maire-dvd-de-montelimar-porte-parole-de-gabriel-attal_VN-202612100503.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : le potentiel électoral de David Lisnard continue de grimper, celui de Marine Le Pen en baisse",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-le-potentiel-electoral-de-david-lisnard-continue-de-grimper-celui-de-marine-le-pen-en-baisse-10-12-2026-6TDIWC5ENBB3BDAETSGELIRLPM.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
