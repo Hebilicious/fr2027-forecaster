@@ -1,0 +1,160 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T10:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-10T10:00:11Z",
+      "title": "Emmanuel Macron aux Antilles, la tournée d’adieu d’un président de la République confronté à la défiance",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/10/emmanuel-macron-aux-antilles-la-tournee-d-adieu-d-un-president-de-la-republique-confronte-a-la-defiance_6820301_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T09:43:46Z",
+      "title": "Suspicion de bots, vidéos IA et stratégie agressive : comment la «bulle David Lisnard» a gonflé en deux mois",
+      "url": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T10:06:50Z",
+      "title": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/bon-courage-les-sympathisants-d-edouard-philippe-profitent-d-une-seance-de-dedicaces-pour-soutenir-leur-candidat_8323209.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T10:00:47Z",
+      "title": "Présidentielle 2027: Robert Ménard n'a \"aucune nouvelle\" de Teddy Riner après avoir conditionné son parrainage à un déplacement en Ukraine",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-robert-menard-n-a-aucune-nouvelle-de-teddy-riner-apres-avoir-conditionne-son-parrainage-a-un-deplacement-en-ukraine_AV-202612100390.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T09:32:42Z",
+      "title": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: Marine Tondelier assure que Les Écologistes seront \"très exigeants\" sur l'antisémitisme",
+      "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-marine-tondelier-assure-que-les-ecologistes-seront-tres-exigeants-sur-l-antisemitisme_AD-202612100369.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-10T09:29:45Z",
+      "title": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu’il s’agit « d’erreurs »",
+      "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-10T09:57:21Z",
+      "title": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
+      "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon"
+    }
+  ],
+  "schema_version": "1.0"
+}
