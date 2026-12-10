@@ -1,0 +1,158 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T20:18:53Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-10T19:23:41Z",
+      "title": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T19:50:27Z",
+      "title": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
+      "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T19:52:19Z",
+      "title": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
+      "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T19:29:00Z",
+      "title": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T19:38:28Z",
+      "title": "Examen du pourvoi en cassation de Marine Le Pen: cela ne change \"rien du tout\" dans la campagne, affirme Laurent Jacobelli, porte-parole du RN",
+      "url": "https://www.bfmtv.com/politique/front-national/video-examen-du-pourvoi-en-cassation-de-marine-le-pen-cela-ne-change-rien-du-tout-dans-la-campagne-affirme-laurent-jacobelli-porte-parole-du-rn_VN-202612100844.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Procès du RN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, juste avant la présidentielle",
+      "url": "https://www.leparisien.fr/elections/presidentielle/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-la-presidentielle-10-12-2026-RL765KTRXRHDZC5RUDM23TXUNI.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-10T20:06:02Z",
+      "title": "Marine Le Pen : L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
+      "url": "https://www.20minutes.fr/justice/4269295-20261210-marine-pen-examen-pourvoi-cassation-devrait-tenir-4-mars-decision-avant-scrutin"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-10T19:38:54Z",
+      "title": "Présidentielle 2027 : « A l’écoute des propos du président russe »… Quand Teddy Riner reparle d’Ukraine",
+      "url": "https://www.20minutes.fr/politique/4269292-20261210-presidentielle-2027-ecoute-propos-president-russe-quand-teddy-riner-reparle-ukraine"
+    }
+  ],
+  "schema_version": "1.0"
+}
