@@ -1,0 +1,151 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T08:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-10T07:38:18Z",
+      "title": "Stature présidentielle : David Lisnard renforce sa position au détriment d’Édouard Philippe et de Marine Le Pen",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/stature-presidentielle-david-lisnard-renforce-sa-position-au-detriment-d-edouard-philippe-et-de-marine-le-pen-20261210"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T08:08:44Z",
+      "title": "VRAI OU FAUX. Est-il vrai qu'Édouard Philippe est le seul Premier ministre à avoir maintenu le déficit à 3% du PIB ou moins en 20 ans ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T08:03:59Z",
+      "title": "\"Nous ne censurons pas le gouvernement sur le PLFSS parce que nous avons eu gain de cause\", estime la députée RN Laure Lavalette",
+      "url": "https://www.franceinfo.fr/politique/nous-ne-censurons-pas-le-gouvernement-sur-le-plfss-parce-que-nous-avons-eu-gain-de-cause-estime-la-deputee-rn-laure-lavalette_8323089.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T07:45:31Z",
+      "title": "\"On partage un très grand nombre de choses sur le plan économique\", affirme l'économiste Nicolas Bouzou à propos de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-partage-un-tres-grand-nombre-de-choses-sur-le-plan-economique-affirme-l-economiste-nicolas-bouzou-a-propos-de-david-lisnard_VN-202612100276.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T07:37:38Z",
+      "title": "Jean-Luc Mélenchon se défend et LFI plaide des “erreurs” après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur Facebook",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-se-defend-et-lfi-plaide-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-facebook_VN-202612100269.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T07:29:03Z",
+      "title": "Présidentielle 2027: Édouard Philippe en déplacement en Allemagne et va rencontrer le chancelier Merz",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-en-deplacement-en-allemagne-et-va-rencontrer-le-chancelier-merz_AD-202612100247.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
