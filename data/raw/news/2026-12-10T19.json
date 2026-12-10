@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T19:18:31Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-10T18:10:00Z",
+      "title": "«Il n’y a pas de politique d’immigration en France» : dans le Pas-de-Calais, Bruno Retailleau défend son projet de «dissuasion»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/il-n-y-a-pas-de-politique-d-immigration-en-france-dans-le-pas-de-calais-bruno-retailleau-defend-son-projet-de-dissuasion-20261210"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T18:54:32Z",
+      "title": "Présidentielle : Teddy Riner refait surface sur les réseaux sociaux",
+      "url": "https://www.liberation.fr/politique/presidentielle-teddy-riner-refait-surface-sur-les-reseaux-sociaux-20261210_Q2ZC74EUURB7HN4USZZOPWGL3Y/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-10T18:51:14Z",
+      "title": "Programme économique de David Lisnard: \"Parfois le RN est plus à gauche que nous\", affirme Nicolas Metzdorf, député Ensemble pour la République et soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/front-national/video-programme-economique-de-david-lisnard-parfois-le-rn-est-plus-a-gauche-que-nous-affirme-nicolas-metzdorf-depute-ensemble-pour-la-republique-et-soutien-de-david-lisnard_VN-202612100812.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
