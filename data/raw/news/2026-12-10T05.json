@@ -1,0 +1,115 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T05:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-10T05:00:00Z",
+      "title": "Guillaume Tabard : «De Marine Le Pen à Édouard Philippe, que faire du référendum ?»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/guillaume-tabard-de-marine-le-pen-a-edouard-philippe-que-faire-du-referendum-20261210"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T04:56:12Z",
+      "title": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires",
+      "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "zemmour"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-10T05:07:36Z",
+      "title": "Présidentielle 2027 : David Lisnard joue-t-il un « double jeu » avec l’extrême droite ?",
+      "url": "https://www.20minutes.fr/politique/4268903-20261210-presidentielle-2027-david-lisnard-joue-double-jeu-extreme-droite"
+    }
+  ],
+  "schema_version": "1.0"
+}
