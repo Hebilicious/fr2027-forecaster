@@ -1,0 +1,199 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-10T12:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-10T11:39:49Z",
+      "title": "Présidentielle 2027 : ce que contient l’accord entre LFI et Les Ecologistes",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/10/presidentielle-2027-ce-que-contient-l-accord-entre-lfi-et-les-ecologistes_6820316_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-10T12:00:14Z",
+      "title": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-10T11:33:52Z",
+      "title": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T11:45:13Z",
+      "title": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
+      "url": "https://www.liberation.fr/politique/elections/invite-de-lheure-de-verite-david-lisnard-attendu-au-tournant-par-le-camp-philippe-20261210_SELIXSXBGVDI7PJWFMIKSKHAZ4/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-10T11:31:29Z",
+      "title": "Le projet politique de Marine Le Pen : sortir de la démocratie en sortant du droit, par Dominique Rousseau",
+      "url": "https://www.liberation.fr/idees-et-debats/opinions/le-projet-politique-de-marine-le-pen-sortir-de-la-democratie-en-sortant-du-droit-par-dominique-rousseau-20261210_ZBB7PUJONRC4BI427CIX2HCUDU/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T11:38:26Z",
+      "title": "Jean-Yves Le Drian tacle Jean-Luc Mélenchon sur l'Ukraine",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-yves-le-drian-tacle-jean-luc-melenchon-sur-l-ukraine_8323500.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-10T12:04:58Z",
+      "title": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : le RN ouvre la porte à plusieurs personnalités politiques dont David Lisnard et Thierry Breton",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-10T04:58:35Z",
+      "title": "EN DIRECT Présidentielle 2027 : Vives réactions sur les messages attribués à Mélenchon, les Écologistes votent sur l'accord avec LFI…",
+      "url": "https://www.20minutes.fr/politique/4269042-20261210-direct-presidentielle-2027-yeux-vers-lfi-ecologistes-votent-strategie-election"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "glucksmann",
+        "philippe"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-10T11:36:36Z",
+      "title": "Présidentielle : les candidats pro-Ukraine ciblés par plus de 200 fake news en cinq mois par la Russie",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-candidats-pro-ukraine-cibles-par-plus-de-200-fake-news-en-cinq-mois-par-la-russie"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T07:40:38Z",
+      "title": "Bonjour chez vous ! — Edouard Philippe, peut-il rebondir ?",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/edouard-philippe-peut-il-rebondir-e0"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-07T07:40:37Z",
+      "title": "Bonjour chez vous ! — Éric Coquerel : « Il faut arrêter ce cirque budgétaire ! »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/eric-coquerel-il-faut-arreter-ce-cirque-budgetaire-e0"
+    }
+  ],
+  "schema_version": "1.0"
+}
