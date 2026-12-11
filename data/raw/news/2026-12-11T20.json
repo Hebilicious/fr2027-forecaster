@@ -1,0 +1,225 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T20:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-11T19:20:00Z",
+      "title": "Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé",
+      "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T19:21:27Z",
+      "title": "De la Croisette à Bolloré, plongée dans le système Lisnard",
+      "url": "https://www.liberation.fr/politique/elections/de-la-croisette-a-bollore-plongee-dans-le-systeme-lisnard-20261211_2Y727WGJVJFP7O4DU6RRMA53CU/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T20:00:01Z",
+      "title": "Mélenchon, Le Pen : la bataille de l'Outre-Mer... Les informés du vendredi 11 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/melenchon-le-pen-la-bataille-de-l-outre-mer-les-informes-du-vendredi-11-decembre-2026_8302218.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T20:12:17Z",
+      "title": "Présidentielle: \"Le président Poutine aimerait qu'un candidat désireux d'abandonner l'Ukraine accède à l'Élysée\", estime Édouard Philippe, candidat Horizons à l’élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-le-president-poutine-aimerait-qu-un-candidat-desireux-d-abandonner-l-ukraine-accede-a-l-elysee-estime-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110819.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T20:09:46Z",
+      "title": "Édouard Philippe juge que les \"propositions\" de Marine Le Pen \"auront pour effet de casser l'Union européenne telle que nous la connaissons\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/edouard-philippe-juge-que-les-propositions-de-marine-le-pen-auront-pour-effet-de-casser-l-union-europeenne-telle-que-nous-la-connaissons_AV-202612110816.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T20:05:19Z",
+      "title": "\"Je continue à être désireux de poser une limite absolue et infranchissable entre l'extrême droite et le rassemblement de la droite et du centre\", affirme Édouard Philippe, candidat Horizons à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-continue-a-etre-desireux-de-poser-une-limite-absolue-et-infranchissable-entre-l-extreme-droite-et-le-rassemblement-de-la-droite-et-du-centre-affirme-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612110815.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T20:01:50Z",
+      "title": "Les propositions de Marine Le Pen \"auront mécaniquement pour effet de casser l'UE telle que nous la connaissons\", assure Édouard Philippe, candidat Horizons à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/video-les-propositions-de-marine-le-pen-auront-mecaniquement-pour-effet-de-casser-l-ue-telle-que-nous-la-connaissons-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110814.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T20:01:27Z",
+      "title": "DIRECT. Présidentielle: suivez l'entretien d'Édouard Philippe sur BFMTV",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:56:30Z",
+      "title": "\"Les Allemands sont inquiets de la situation financière dans laquelle nous nous trouvons\", alerte Édouard Philippe, candidat Horizons à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-allemands-sont-inquiets-de-la-situation-financiere-dans-laquelle-nous-nous-trouvons-alerte-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110812.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:53:08Z",
+      "title": "\"Ça me touche beaucoup\": Dominique de Villepin, candidat à la présidentielle, répond au message de soutien de Véronique Sanson",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ca-me-touche-beaucoup-dominique-de-villepin-candidat-a-la-presidentielle-repond-au-message-de-soutien-de-veronique-sanson_VN-202612110811.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:42:15Z",
+      "title": "\"L'Allemagne est un pays extrêmement important pour la France\", estime Édouard Philippe, candidat Horizons à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-allemagne-est-un-pays-extremement-important-pour-la-france-estime-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110810.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:37:36Z",
+      "title": "\"Je n'ai qu'une société qui est en France\", assure Dominique de Villepin, candidat à la présidentielle, à propos de l'enquête du journal Le Point",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-n-ai-qu-une-societe-qui-est-en-france-assure-dominique-de-villepin-candidat-a-la-presidentielle-a-propos-de-l-enquete-du-journal-le-point_VN-202612110806.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:34:23Z",
+      "title": "Dominique de Villepin, candidat à la présidentielle, estime que \"nous tournerons une page sur le plan de la politique étrangère avec le départ d'Emmanuel Macron\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-candidat-a-la-presidentielle-estime-que-nous-tournerons-une-page-sur-le-plan-de-la-politique-etrangere-avec-le-depart-d-emmanuel-macron_VN-202612110803.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:20:52Z",
+      "title": "Vladimir Poutine sur l'élection présidentielle en France: \"Il est très prudent et très en retrait dans sa déclaration\", observe Dominique de Villepin, candidat à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-vladimir-poutine-sur-l-election-presidentielle-en-france-il-est-tres-prudent-et-tres-en-retrait-dans-sa-declaration-observe-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110799.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T19:17:24Z",
+      "title": "\"Les Français vont découvrir que David Lisnard les emmène dans un monde d'inégalités et d'injustice sociale\", affirme Dominique de Villepin, candidat à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-vont-decouvrir-que-david-lisnard-les-emmene-dans-un-monde-d-inegalites-et-d-injustice-sociale-affirme-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110798.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
