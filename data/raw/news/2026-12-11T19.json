@@ -1,0 +1,165 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T19:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-11T19:01:08Z",
+      "title": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
+      "url": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-11T19:10:00Z",
+      "title": "Guillaume Tabard : « David Lisnard contre le RN, un gage risqué donné au centre »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-contre-le-rn-un-gage-risque-donne-au-centre-20261211"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T18:28:40Z",
+      "title": "David Lisnard, l’ami des patrons qui se la joue proche du peuple",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/david-lisnard-lami-des-patrons-qui-se-la-joue-proche-du-peuple-20261211_ZQWSYGE7W5GUHMD44VXZKU76WI/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T19:00:02Z",
+      "title": "La bataille de l'Élysée",
+      "url": "https://www.franceinfo.fr/elections/la-bataille-de-l-elysee_8325732.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T18:56:07Z",
+      "title": "Second mandat d'Emmanuel Macron: \"Un président fantôme\", selon Dominique de Villepin, candidat à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/video-second-mandat-d-emmanuel-macron-un-president-fantome-selon-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110788.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T18:46:13Z",
+      "title": "\"Quand les Français écoutent Marine Le Pen, ils se disent que ce programme n'est pas solide\", assure Hervé Morin, président de la région Normandie et soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-les-francais-ecoutent-marine-le-pen-ils-se-disent-que-ce-programme-n-est-pas-solide-assure-herve-morin-president-de-la-region-normandie-et-soutien-de-david-lisnard_VN-202612110782.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T18:43:44Z",
+      "title": "Présidentielle: \"Les Français ne veulent pas du cauchemar du second tour qu'on veut leur imposer entre Jean-Luc Mélenchon et Marine Le Pen\", estime Hervé Morin, président de la région Normandie et soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-francais-ne-veulent-pas-du-cauchemar-du-second-tour-qu-on-veut-leur-imposer-entre-jean-luc-melenchon-et-marine-le-pen-estime-herve-morin-president-de-la-region-normandie-et-soutien-de-david-lisnard_VN-202612110779.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T18:38:03Z",
+      "title": "Gabriel Attal pourrait rejoindre David Lisnard? \"On n'est pas du tout là-dedans\", assure Céline Géraud, porte-parole de la campagne de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-gabriel-attal-pourrait-rejoindre-david-lisnard-on-n-est-pas-du-tout-la-dedans-assure-celine-geraud-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110776.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
