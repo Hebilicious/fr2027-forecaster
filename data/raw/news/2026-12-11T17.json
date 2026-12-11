@@ -1,0 +1,161 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T17:18:28Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-11T16:47:49Z",
+      "title": "La France insoumise annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande",
+        "philippe"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-11T16:32:38Z",
+      "title": "« Le macronisme est un champ de ruines dont tous les héritiers essayent de s’échapper »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-macronisme-est-un-champ-de-ruines-dont-tous-les-heritiers-essayent-de-s-echapper_6820732_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T17:03:51Z",
+      "title": "L’instant où Sarah Knafo a buggé, par Daniel Schneidermann",
+      "url": "https://www.liberation.fr/idees-et-debats/opinions/linstant-ou-sarah-knafo-a-bugge-par-daniel-schneidermann-20261211_MTHQR7JYUBFM3NIPKXSEETF7JE/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T16:23:31Z",
+      "title": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T17:00:05Z",
+      "title": "Déchéance de nationalité pour les délinquants récemment naturalisés voulue par David Lisnard: \"Les Français attendent que nous la mettions en œuvre\", estime Étienne Blanc, porte-parole du candidat Nouvelle Énergie",
+      "url": "https://www.bfmtv.com/politique/video-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-voulue-par-david-lisnard-les-francais-attendent-que-nous-la-mettions-en-uvre-estime-etienne-blanc-porte-parole-du-candidat-nouvelle-energie_VN-202612110671.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T16:24:42Z",
+      "title": "Budget : Nour Durand-Raucher, conseiller \"Les Écologistes\" de Paris et soutien de Marine Tondelier, déplore \"un accord entre les macronistes et le Rassemblement national\"",
+      "url": "https://www.bfmtv.com/politique/video-budget-nour-durand-raucher-conseiller-les-ecologistes-de-paris-et-soutien-de-marine-tondelier-deplore-un-accord-entre-les-macronistes-et-le-rassemblement-national_VN-202612110652.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T16:16:52Z",
+      "title": "Budget 2027 : \"Le budget qui va sortir est imparfait mais ça aurait été encore plus catastrophique pour les Français que le gouvernement tombe\", estime Jad Zahab, porte-parole de la campagne de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-2027-le-budget-qui-va-sortir-est-imparfait-mais-ca-aurait-ete-encore-plus-catastrophique-pour-les-francais-que-le-gouvernement-tombe-estime-jad-zahab-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110647.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-11T16:08:54Z",
+      "title": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, premiers tests pour Lisnard, le récap hebdo",
+      "url": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo"
+    }
+  ],
+  "schema_version": "1.0"
+}
