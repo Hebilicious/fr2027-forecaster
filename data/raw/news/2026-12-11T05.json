@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T05:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-11T04:30:14Z",
+      "title": "Présidentielle 2027 : dans « L’Heure de vérité », David Lisnard, se projette en président du « bon sens » et défend la déchéance de nationalité pour les délinquants récemment naturalisés",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-dans-l-heure-de-verite-david-lisnard-se-projette-en-president-du-bon-sens-et-defend-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises_6820646_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-11T05:00:00Z",
+      "title": "«J'ai été un des premiers à faire monter Lisnard» : des Français parient des milliers de dollars sur Polymarket pour 2027, malgré l’interdiction",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/j-ai-ete-un-des-premiers-a-faire-monter-lisnard-des-francais-parient-des-milliers-de-dollars-sur-polymarket-pour-2027-malgre-l-interdiction-20261211"
+    }
+  ],
+  "schema_version": "1.0"
+}
