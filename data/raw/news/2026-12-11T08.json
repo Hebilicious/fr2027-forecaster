@@ -1,0 +1,146 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T08:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-11T08:00:06Z",
+      "title": "Présidentielle 2027 : la dérive illibérale de la droite en matière de justice",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/11/presidentielle-2027-la-derive-illiberale-de-la-droite-en-matiere-de-justice_6820673_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T07:46:41Z",
+      "title": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T07:47:35Z",
+      "title": "\"Il y a une continuité\" du \"macronisme\": Jean-Philippe Tanguy, député Rassemblement national, réagit à la campagne de David Lisnard, candidat Nouvelle Énergie",
+      "url": "https://www.bfmtv.com/politique/front-national/video-il-y-a-une-continuite-du-macronisme-jean-philippe-tanguy-depute-rassemblement-national-reagit-a-la-campagne-de-david-lisnard-candidat-nouvelle-energie_VN-202612110276.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T07:44:48Z",
+      "title": "\"Marine Le Pen n'est pas traitée comme une justiciable comme les autres\", estime Jean-Philippe Tanguy, député Rassemblement national, alors que son pourvoi en cassation doit être examiné le 4 mars prochain",
+      "url": "https://www.bfmtv.com/politique/front-national/video-marine-le-pen-n-est-pas-traitee-comme-une-justiciable-comme-les-autres-estime-jean-philippe-tanguy-depute-rassemblement-national-alors-que-son-pourvoi-en-cassation-doit-etre-examine-le-4-mars-prochain_VN-202612110270.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T07:35:35Z",
+      "title": "2027, le baromètre des réseaux: Marine Le Pen, Jean-Luc Mélenchon et David Lisnard en tête",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-2027-le-barometre-des-reseaux-marine-le-pen-jean-luc-melenchon-et-david-lisnard-en-tete_VN-202612110263.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T07:30:00Z",
+      "title": "Présidentielle 2027, le baromètre des réseaux: David Lisnard rejoint Jean-Luc Mélenchon et Marine Le Pen dans la course en tête",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-barometre-des-reseaux-david-lisnard-rejoint-jean-luc-melenchon-et-marine-le-pen-dans-la-course-en-tete_AN-202612110048.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
