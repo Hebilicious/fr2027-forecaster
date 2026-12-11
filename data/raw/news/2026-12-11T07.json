@@ -1,0 +1,152 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T07:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T06:57:19Z",
+      "title": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
+      "url": "https://www.liberation.fr/politique/le-bon-sens-de-david-lisnard-le-danger-dun-populisme-liberal-et-securitaire-20261211_CO6XCSGHFFFGDIUZHRUI4YS2HE/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T07:10:02Z",
+      "title": "EDITO. Marine Le Pen va-t-elle reconnaître sa culpabilité être sûre de pouvoir se présenter à la présidentielle ?",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-marine-le-pen-va-t-elle-reconnaitre-sa-culpabilite-etre-sure-de-pouvoir-se-presenter-a-la-presidentielle_8302227.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T07:08:57Z",
+      "title": "A suivre Alban Mikoczy : Lisnard : quelle droite veut-il incarner ?",
+      "url": "https://www.franceinfo.fr/politique/a-suivre-alban-mikoczy-lisnard-quelle-droite-veut-il-incarner_8324691.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T06:29:21Z",
+      "title": "L'examen du pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain_VN-202612110168.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T06:22:12Z",
+      "title": "Présidentielle 2027: deux sondages donnent David Lisnard et Jean-Luc Mélenchon au coude-à-coude pour la qualification au second tour",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-deux-sondages-donnent-david-lisnard-et-jean-luc-melenchon-au-coude-a-coude-pour-la-qualification-au-second-tour_AD-202612110156.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-11T07:01:29Z",
+      "title": "Toute l’info en 2 minutes : Le gouvernement face à la censure, Lisnard dit ses vérité, Israël change de dirigeant",
+      "url": "https://www.20minutes.fr/societe/4269322-20261211-toute-info-2-minutes-gouvernement-face-censure-lisnard-dit-verite-israel-change-dirigeant"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-11T06:09:59Z",
+      "title": "EN DIRECT Présidentielle 2027 : Le pourvoi en cassation de Le Pen examiné le 4 mars, Lisnard se veut l'«antidote aux êxtrêmes »...",
+      "url": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes"
+    }
+  ],
+  "schema_version": "1.0"
+}
