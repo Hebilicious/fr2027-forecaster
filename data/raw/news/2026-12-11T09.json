@@ -1,0 +1,106 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T09:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T09:12:40Z",
+      "title": "«C’est quand même un gros beauf» : au RN, malgré le mépris, l’inquiétude Lisnard",
+      "url": "https://www.liberation.fr/politique/elections/cest-quand-meme-un-gros-beauf-au-rn-malgre-le-mepris-linquietude-lisnard-20261211_7I3UWYLSU5D7PI7H6FSMWZH7OE/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
+      "url": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
