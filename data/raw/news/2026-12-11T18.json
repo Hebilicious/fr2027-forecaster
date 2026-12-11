@@ -1,0 +1,151 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T18:18:43Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-11T18:03:22Z",
+      "title": "Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-edouard-philippe-en-visite-a-berlin-joue-de-sa-germanophilie-et-entend-renforcer-sa-stature-d-homme-d-etat_6820760_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-11T17:52:45Z",
+      "title": "Présidentielle 2027 : à Lyon, David Lisnard veut faire la démonstration de sa force militante",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-lyon-david-lisnard-veut-faire-la-demonstration-de-sa-force-militante-20261211"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-11T17:52:19Z",
+      "title": "Présidentielle 2027 : Lisnard-Philippe, l’entrepreneur cannois et l’énarque normand, ou le duel de deux styles derrière la bataille des droites",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-lisnard-philippe-l-entrepreneur-cannois-et-l-enarque-normand-ou-le-duel-de-deux-styles-derriere-la-bataille-des-droites-20261211"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T17:17:14Z",
+      "title": "Deux 49.3 pour le budget, le moment Lisnard, l’après-Nétanyahou en Israël… L’actu de ce vendredi 11 décembre",
+      "url": "https://www.liberation.fr/politique/deux-493-pour-le-budget-le-moment-lisnard-lapres-netanyahou-en-israel-lactu-de-ce-vendredi-11-decembre-20261211_W7VJ3NVU4BDFJEQUOUM35WDVCA/"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-11T18:00:02Z",
+      "title": "Édouard Philippe voit-il filer sa campagne ?",
+      "url": "https://www.franceinfo.fr/elections/edouard-philippe-voit-il-filer-sa-campagne_8325681.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Déchéance de nationalité » pour des délinquants récemment naturalisés : la proposition de David Lisnard est-elle constitutionnelle ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/decheance-de-nationalite-pour-des-delinquants-recemment-naturalises-la-proposition-de-david-lisnard-est-elle-constitutionnelle-11-12-2026-T3KYN7LO5BHV5KESI6ORIBLYGI.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Procès du RN : si le pourvoi de cassation de Marine Le Pen est examiné le 4 mars, quels sont les scénarios pour la candidate à la présidentielle ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/proces-du-rn-si-le-pourvoi-de-cassation-de-marine-le-pen-est-examine-le-4-mars-quels-sont-les-scenarios-pour-la-candidate-a-la-presidentielle-11-12-2026-RNDP6ZWJ6VDC7GSRIYXHKYQEDE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
