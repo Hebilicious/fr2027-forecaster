@@ -1,0 +1,2748 @@
+{
+  "aggregation": {
+    "design_effect": 3.0,
+    "house_effects": [
+      {
+        "bloc": "far_left",
+        "firm": "toluna-harris",
+        "mean": 0.0987,
+        "sd": 0.0648
+      },
+      {
+        "bloc": "left",
+        "firm": "toluna-harris",
+        "mean": -0.0111,
+        "sd": 0.0472
+      },
+      {
+        "bloc": "centre",
+        "firm": "toluna-harris",
+        "mean": -0.026,
+        "sd": 0.0484
+      },
+      {
+        "bloc": "right",
+        "firm": "toluna-harris",
+        "mean": 0.0028,
+        "sd": 0.0495
+      },
+      {
+        "bloc": "far_right",
+        "firm": "toluna-harris",
+        "mean": 0.0348,
+        "sd": 0.0466
+      },
+      {
+        "bloc": "other",
+        "firm": "toluna-harris",
+        "mean": -0.0993,
+        "sd": 0.0582
+      },
+      {
+        "bloc": "far_left",
+        "firm": "odoxa",
+        "mean": -0.002,
+        "sd": 0.0729
+      },
+      {
+        "bloc": "left",
+        "firm": "odoxa",
+        "mean": 0.0258,
+        "sd": 0.0575
+      },
+      {
+        "bloc": "centre",
+        "firm": "odoxa",
+        "mean": -0.027,
+        "sd": 0.0591
+      },
+      {
+        "bloc": "right",
+        "firm": "odoxa",
+        "mean": -0.0199,
+        "sd": 0.0599
+      },
+      {
+        "bloc": "far_right",
+        "firm": "odoxa",
+        "mean": 0.0162,
+        "sd": 0.0559
+      },
+      {
+        "bloc": "other",
+        "firm": "odoxa",
+        "mean": 0.007,
+        "sd": 0.0663
+      },
+      {
+        "bloc": "far_left",
+        "firm": "ifop",
+        "mean": -0.0465,
+        "sd": 0.0677
+      },
+      {
+        "bloc": "left",
+        "firm": "ifop",
+        "mean": 0.0043,
+        "sd": 0.0473
+      },
+      {
+        "bloc": "centre",
+        "firm": "ifop",
+        "mean": 0.0749,
+        "sd": 0.0486
+      },
+      {
+        "bloc": "right",
+        "firm": "ifop",
+        "mean": -0.0099,
+        "sd": 0.0497
+      },
+      {
+        "bloc": "far_right",
+        "firm": "ifop",
+        "mean": 0.0075,
+        "sd": 0.0467
+      },
+      {
+        "bloc": "other",
+        "firm": "ifop",
+        "mean": -0.0304,
+        "sd": 0.0594
+      },
+      {
+        "bloc": "far_left",
+        "firm": "ipsos-bva",
+        "mean": -0.128,
+        "sd": 0.068
+      },
+      {
+        "bloc": "left",
+        "firm": "ipsos-bva",
+        "mean": 0.0805,
+        "sd": 0.0503
+      },
+      {
+        "bloc": "centre",
+        "firm": "ipsos-bva",
+        "mean": 0.0288,
+        "sd": 0.0511
+      },
+      {
+        "bloc": "right",
+        "firm": "ipsos-bva",
+        "mean": 0.0057,
+        "sd": 0.0527
+      },
+      {
+        "bloc": "far_right",
+        "firm": "ipsos-bva",
+        "mean": 0.0306,
+        "sd": 0.0492
+      },
+      {
+        "bloc": "other",
+        "firm": "ipsos-bva",
+        "mean": -0.0176,
+        "sd": 0.0591
+      },
+      {
+        "bloc": "far_left",
+        "firm": "opinionway",
+        "mean": 0.0505,
+        "sd": 0.0709
+      },
+      {
+        "bloc": "left",
+        "firm": "opinionway",
+        "mean": -0.0219,
+        "sd": 0.0506
+      },
+      {
+        "bloc": "centre",
+        "firm": "opinionway",
+        "mean": 0.0156,
+        "sd": 0.0516
+      },
+      {
+        "bloc": "right",
+        "firm": "opinionway",
+        "mean": 0.0011,
+        "sd": 0.053
+      },
+      {
+        "bloc": "far_right",
+        "firm": "opinionway",
+        "mean": 0.0306,
+        "sd": 0.049
+      },
+      {
+        "bloc": "other",
+        "firm": "opinionway",
+        "mean": -0.0758,
+        "sd": 0.0664
+      },
+      {
+        "bloc": "far_left",
+        "firm": "verian",
+        "mean": 0.0,
+        "sd": 0.08
+      },
+      {
+        "bloc": "left",
+        "firm": "verian",
+        "mean": -0.0312,
+        "sd": 0.0699
+      },
+      {
+        "bloc": "centre",
+        "firm": "verian",
+        "mean": 0.0326,
+        "sd": 0.0704
+      },
+      {
+        "bloc": "right",
+        "firm": "verian",
+        "mean": -0.032,
+        "sd": 0.0754
+      },
+      {
+        "bloc": "far_right",
+        "firm": "verian",
+        "mean": 0.0306,
+        "sd": 0.0686
+      },
+      {
+        "bloc": "other",
+        "firm": "verian",
+        "mean": 0.0,
+        "sd": 0.08
+      },
+      {
+        "bloc": "far_left",
+        "firm": "elabe",
+        "mean": 0.0644,
+        "sd": 0.0726
+      },
+      {
+        "bloc": "left",
+        "firm": "elabe",
+        "mean": -0.018,
+        "sd": 0.053
+      },
+      {
+        "bloc": "centre",
+        "firm": "elabe",
+        "mean": -0.0374,
+        "sd": 0.0551
+      },
+      {
+        "bloc": "right",
+        "firm": "elabe",
+        "mean": -0.0157,
+        "sd": 0.0569
+      },
+      {
+        "bloc": "far_right",
+        "firm": "elabe",
+        "mean": -0.0372,
+        "sd": 0.0518
+      },
+      {
+        "bloc": "other",
+        "firm": "elabe",
+        "mean": 0.044,
+        "sd": 0.0667
+      },
+      {
+        "bloc": "far_left",
+        "firm": "cluster17",
+        "mean": -0.0539,
+        "sd": 0.072
+      },
+      {
+        "bloc": "left",
+        "firm": "cluster17",
+        "mean": -0.028,
+        "sd": 0.0498
+      },
+      {
+        "bloc": "centre",
+        "firm": "cluster17",
+        "mean": -0.0053,
+        "sd": 0.052
+      },
+      {
+        "bloc": "right",
+        "firm": "cluster17",
+        "mean": 0.0563,
+        "sd": 0.0527
+      },
+      {
+        "bloc": "far_right",
+        "firm": "cluster17",
+        "mean": -0.131,
+        "sd": 0.0492
+      },
+      {
+        "bloc": "other",
+        "firm": "cluster17",
+        "mean": 0.1619,
+        "sd": 0.0613
+      },
+      {
+        "bloc": "far_left",
+        "firm": "yougov",
+        "mean": 0.0134,
+        "sd": 0.0762
+      },
+      {
+        "bloc": "left",
+        "firm": "yougov",
+        "mean": 0.0016,
+        "sd": 0.0567
+      },
+      {
+        "bloc": "centre",
+        "firm": "yougov",
+        "mean": -0.0553,
+        "sd": 0.0604
+      },
+      {
+        "bloc": "right",
+        "firm": "yougov",
+        "mean": 0.0122,
+        "sd": 0.0621
+      },
+      {
+        "bloc": "far_right",
+        "firm": "yougov",
+        "mean": 0.0203,
+        "sd": 0.0558
+      },
+      {
+        "bloc": "other",
+        "firm": "yougov",
+        "mean": 0.0079,
+        "sd": 0.0716
+      }
+    ],
+    "last_field_end": "2026-12-09",
+    "log_likelihood": 410.93,
+    "poll_ids": [
+      "cluster17-2026-07-24-10246",
+      "cluster17-2026-09-01-10251",
+      "cluster17-2026-09-16-10273",
+      "cluster17-2026-10-15-10325",
+      "cluster17-2026-10-22-10339",
+      "cluster17-2026-11-10-10368",
+      "cluster17-2026-11-26-10404",
+      "elabe-2026-07-10-10226",
+      "elabe-2026-08-28-10245",
+      "elabe-2026-10-16-10324",
+      "elabe-2026-11-13-10375",
+      "ifop-2026-05-28-10193",
+      "ifop-2026-06-24-10211",
+      "ifop-2026-07-08-10222",
+      "ifop-2026-08-25-10242",
+      "ifop-2026-09-11-10292",
+      "ifop-2026-09-29-10284",
+      "ifop-2026-10-14-10314",
+      "ifop-2026-10-19-10327",
+      "ifop-2026-10-29-10351",
+      "ifop-2026-11-04-10392",
+      "ifop-2026-11-16-10384",
+      "ifop-2026-11-30-10405",
+      "ifop-2026-12-09-10423",
+      "ipsos-bva-2026-05-28-10195",
+      "ipsos-bva-2026-09-02-10250",
+      "ipsos-bva-2026-09-09-10262",
+      "ipsos-bva-2026-10-22-10338",
+      "ipsos-bva-2026-12-03-10415",
+      "odoxa-2026-05-21-10189",
+      "odoxa-2026-10-07-10310",
+      "odoxa-2026-12-03-10419",
+      "opinionway-2026-07-09-10224",
+      "opinionway-2026-09-03-10252",
+      "opinionway-2026-09-04-10264",
+      "opinionway-2026-09-09-10259",
+      "opinionway-2026-09-10-10260",
+      "opinionway-2026-10-14-10318",
+      "opinionway-2026-10-14-10319",
+      "opinionway-2026-10-22-10333",
+      "opinionway-2026-11-10-10372",
+      "opinionway-2026-11-12-10371",
+      "opinionway-2026-11-26-10400",
+      "opinionway-2026-11-26-10406",
+      "opinionway-2026-12-09-les-echos",
+      "toluna-harris-2026-04-30-10180",
+      "toluna-harris-2026-05-27-10192",
+      "toluna-harris-2026-07-08-10223",
+      "toluna-harris-2026-08-19-10239",
+      "toluna-harris-2026-09-10-10263",
+      "toluna-harris-2026-09-24-10277",
+      "toluna-harris-2026-10-08-10305",
+      "toluna-harris-2026-10-21-10332",
+      "toluna-harris-2026-11-05-10362",
+      "toluna-harris-2026-11-19-10393",
+      "toluna-harris-2026-12-03-10414",
+      "verian-2026-07-10-10225",
+      "yougov-2026-09-21-10270",
+      "yougov-2026-10-15-10323",
+      "yougov-2026-11-17-10382"
+    ],
+    "polls_used": 60,
+    "random_walk_sd": 0.03,
+    "round2_pairs_polled": 11,
+    "scenario_noise_share": 0.6,
+    "scenarios_used": 259
+  },
+  "as_of": "2026-12-11",
+  "ballot": {
+    "candidates": [
+      {
+        "candidate_id": "arthaud",
+        "p_market": 0.9125,
+        "p_run_hand": 0.9
+      },
+      {
+        "candidate_id": "melenchon",
+        "p_market": 0.966,
+        "p_run_hand": 0.95
+      },
+      {
+        "candidate_id": "glucksmann",
+        "p_market": 0.7925,
+        "p_run_hand": 0.95
+      },
+      {
+        "candidate_id": "faure",
+        "p_market": 0.028,
+        "p_run_hand": 0.0
+      },
+      {
+        "candidate_id": "royal",
+        "p_market": 0.024,
+        "p_run_hand": 0.0
+      },
+      {
+        "candidate_id": "guedj",
+        "p_market": 0.041,
+        "p_run_hand": 0.0
+      },
+      {
+        "candidate_id": "hollande",
+        "p_market": 0.325,
+        "p_run_hand": 0.2
+      },
+      {
+        "candidate_id": "roussel",
+        "p_market": 0.8425,
+        "p_run_hand": 0.8
+      },
+      {
+        "candidate_id": "tondelier",
+        "p_market": 0.038,
+        "p_run_hand": 0.55
+      },
+      {
+        "candidate_id": "ruffin",
+        "p_market": 0.0275,
+        "p_run_hand": 0.0
+      },
+      {
+        "candidate_id": "bouamrane",
+        "p_market": 0.0168,
+        "p_run_hand": 0.0
+      },
+      {
+        "candidate_id": "cazeneuve",
+        "p_market": 0.066,
+        "p_run_hand": 0.15
+      },
+      {
+        "candidate_id": "batho",
+        "p_market": 0.024,
+        "p_run_hand": 0.1
+      },
+      {
+        "candidate_id": "philippe",
+        "p_market": 0.355,
+        "p_run_hand": 0.85
+      },
+      {
+        "candidate_id": "attal",
+        "p_market": 0.1275,
+        "p_run_hand": 0.2
+      },
+      {
+        "candidate_id": "retailleau",
+        "p_market": 0.1,
+        "p_run_hand": 0.6
+      },
+      {
+        "candidate_id": "lisnard",
+        "p_market": 0.905,
+        "p_run_hand": 0.4
+      },
+      {
+        "candidate_id": "bertrand",
+        "p_market": 0.0908,
+        "p_run_hand": 0.35
+      },
+      {
+        "candidate_id": "villepin",
+        "p_market": 0.3875,
+        "p_run_hand": 0.55
+      },
+      {
+        "candidate_id": "le_pen",
+        "p_market": 0.8775,
+        "p_run_hand": 0.93
+      },
+      {
+        "candidate_id": "bardella",
+        "p_market": 0.082,
+        "p_run_hand": 0.07
+      },
+      {
+        "candidate_id": "zemmour",
+        "p_market": 0.645,
+        "p_run_hand": 0.85
+      },
+      {
+        "candidate_id": "dupont_aignan",
+        "p_market": 0.655,
+        "p_run_hand": 0.6
+      },
+      {
+        "candidate_id": "asselineau",
+        "p_market": 0.075,
+        "p_run_hand": 0.25
+      },
+      {
+        "candidate_id": "polony",
+        "p_market": 0.2775,
+        "p_run_hand": 0.15
+      },
+      {
+        "candidate_id": "riner",
+        "p_market": 0.1345,
+        "p_run_hand": 0.15
+      },
+      {
+        "candidate_id": "lagarde",
+        "p_market": 0.0498,
+        "p_run_hand": 0.05
+      }
+    ],
+    "hand_weight": 0.5,
+    "market_fetched_at": "2026-12-11T06:18:25Z"
+  },
+  "candidates": [
+    {
+      "bloc": "far_right",
+      "candidate_id": "le_pen",
+      "name": "Marine Le Pen",
+      "p_qualify_r1": 0.8517,
+      "p_run": 0.9229,
+      "p_win": 0.7315,
+      "party": "Rassemblement national (RN)",
+      "r1_share": {
+        "hi80": 0.4882,
+        "lo80": 0.2083,
+        "mean": 0.343
+      },
+      "simulated": true,
+      "slot": "rn",
+      "status": "declared"
+    },
+    {
+      "bloc": "right",
+      "candidate_id": "lisnard",
+      "name": "David Lisnard",
+      "p_qualify_r1": 0.3142,
+      "p_run": 0.7159,
+      "p_win": 0.1354,
+      "party": "Nouvelle Énergie (left LR on 31 Mar 2026)",
+      "r1_share": {
+        "hi80": 0.2824,
+        "lo80": 0.0943,
+        "mean": 0.1809
+      },
+      "simulated": true,
+      "slot": "lisnard",
+      "status": "declared"
+    },
+    {
+      "bloc": "far_right",
+      "candidate_id": "bardella",
+      "name": "Jordan Bardella",
+      "p_qualify_r1": 0.0721,
+      "p_run": 0.0771,
+      "p_win": 0.062,
+      "party": "Rassemblement national (RN)",
+      "r1_share": {
+        "hi80": 0.5,
+        "lo80": 0.211,
+        "mean": 0.3473
+      },
+      "simulated": true,
+      "slot": "rn",
+      "status": "possible"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "p_qualify_r1": 0.4655,
+      "p_run": 0.9587,
+      "p_win": 0.0266,
+      "party": "La France insoumise (LFI)",
+      "r1_share": {
+        "hi80": 0.3094,
+        "lo80": 0.0864,
+        "mean": 0.1888
+      },
+      "simulated": true,
+      "slot": "melenchon",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "glucksmann",
+      "name": "Raphaël Glucksmann",
+      "p_qualify_r1": 0.1902,
+      "p_run": 0.8949,
+      "p_win": 0.0243,
+      "party": "Place publique (PP)",
+      "r1_share": {
+        "hi80": 0.2343,
+        "lo80": 0.0521,
+        "mean": 0.1335
+      },
+      "simulated": true,
+      "slot": "ps_primary",
+      "status": "declared"
+    },
+    {
+      "bloc": "centre",
+      "candidate_id": "philippe",
+      "name": "Édouard Philippe",
+      "p_qualify_r1": 0.0438,
+      "p_run": 0.6402,
+      "p_win": 0.0072,
+      "party": "Horizons",
+      "r1_share": {
+        "hi80": 0.1609,
+        "lo80": 0.0502,
+        "mean": 0.1005
+      },
+      "simulated": true,
+      "slot": "centre",
+      "status": "declared"
+    },
+    {
+      "bloc": "right",
+      "candidate_id": "villepin",
+      "name": "Dominique de Villepin",
+      "p_qualify_r1": 0.0218,
+      "p_run": 0.4679,
+      "p_win": 0.0059,
+      "party": "La France humaniste (LFH)",
+      "r1_share": {
+        "hi80": 0.1336,
+        "lo80": 0.0089,
+        "mean": 0.0515
+      },
+      "simulated": true,
+      "slot": "villepin",
+      "status": "declared"
+    },
+    {
+      "bloc": "far_right",
+      "candidate_id": "zemmour",
+      "name": "Éric Zemmour",
+      "p_qualify_r1": 0.0099,
+      "p_run": 0.7624,
+      "p_win": 0.0031,
+      "party": "Reconquête",
+      "r1_share": {
+        "hi80": 0.0826,
+        "lo80": 0.0122,
+        "mean": 0.0425
+      },
+      "simulated": true,
+      "slot": "zemmour",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "hollande",
+      "name": "François Hollande",
+      "p_qualify_r1": 0.009,
+      "p_run": 0.2576,
+      "p_win": 0.0016,
+      "party": "Parti socialiste (PS)",
+      "r1_share": {
+        "hi80": 0.1237,
+        "lo80": 0.0212,
+        "mean": 0.0658
+      },
+      "simulated": true,
+      "slot": "hollande",
+      "status": "possible"
+    },
+    {
+      "bloc": "right",
+      "candidate_id": "retailleau",
+      "name": "Bruno Retailleau",
+      "p_qualify_r1": 0.0108,
+      "p_run": 0.2899,
+      "p_win": 0.0008,
+      "party": "Les Républicains (LR)",
+      "r1_share": {
+        "hi80": 0.1253,
+        "lo80": 0.0139,
+        "mean": 0.0579
+      },
+      "simulated": true,
+      "slot": "retailleau",
+      "status": "declared"
+    },
+    {
+      "bloc": "right",
+      "candidate_id": "bertrand",
+      "name": "Xavier Bertrand",
+      "p_qualify_r1": 0.0034,
+      "p_run": 0.1882,
+      "p_win": 0.0006,
+      "party": "Nous France / Les Républicains",
+      "r1_share": {
+        "hi80": 0.0915,
+        "lo80": 0.0044,
+        "mean": 0.0348
+      },
+      "simulated": true,
+      "slot": "bertrand",
+      "status": "declared"
+    },
+    {
+      "bloc": "centre",
+      "candidate_id": "lagarde",
+      "name": "Christine Lagarde",
+      "p_qualify_r1": 0.0017,
+      "p_run": 0.0499,
+      "p_win": 0.0003,
+      "party": "none (outgoing President of the ECB)",
+      "r1_share": {
+        "hi80": 0.1322,
+        "lo80": 0.0335,
+        "mean": 0.0779
+      },
+      "simulated": true,
+      "slot": "lagarde",
+      "status": "possible"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "roussel",
+      "name": "Fabien Roussel",
+      "p_qualify_r1": 0.0035,
+      "p_run": 0.8222,
+      "p_win": 0.0002,
+      "party": "Parti communiste français (PCF)",
+      "r1_share": {
+        "hi80": 0.0498,
+        "lo80": 0.0076,
+        "mean": 0.0264
+      },
+      "simulated": true,
+      "slot": "roussel",
+      "status": "declared"
+    },
+    {
+      "bloc": "centre",
+      "candidate_id": "attal",
+      "name": "Gabriel Attal",
+      "p_qualify_r1": 0.0017,
+      "p_run": 0.1586,
+      "p_win": 0.0001,
+      "party": "Renaissance (RE)",
+      "r1_share": {
+        "hi80": 0.1031,
+        "lo80": 0.0197,
+        "mean": 0.0589
+      },
+      "simulated": true,
+      "slot": "centre",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "tondelier",
+      "name": "Marine Tondelier",
+      "p_qualify_r1": 0.0005,
+      "p_run": 0.1801,
+      "p_win": 0.0001,
+      "party": "Les Écologistes (LE)",
+      "r1_share": {
+        "hi80": 0.0484,
+        "lo80": 0.0075,
+        "mean": 0.0253
+      },
+      "simulated": true,
+      "slot": "tondelier",
+      "status": "declared"
+    },
+    {
+      "bloc": "far_left",
+      "candidate_id": "arthaud",
+      "name": "Nathalie Arthaud",
+      "p_qualify_r1": 0.0001,
+      "p_run": 0.9064,
+      "p_win": 0.0001,
+      "party": "Lutte ouvrière (LO)",
+      "r1_share": {
+        "hi80": 0.0132,
+        "lo80": 0.0039,
+        "mean": 0.0081
+      },
+      "simulated": true,
+      "slot": "arthaud",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "polony",
+      "name": "Natacha Polony",
+      "p_qualify_r1": 0.0001,
+      "p_run": 0.2066,
+      "p_win": 0.0,
+      "party": "Nous sommes la France",
+      "r1_share": {
+        "hi80": 0.0262,
+        "lo80": 0.0037,
+        "mean": 0.0134
+      },
+      "simulated": true,
+      "slot": "polony",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "dupont_aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.6279,
+      "p_win": 0.0,
+      "party": "Debout la France (DLF)",
+      "r1_share": {
+        "hi80": 0.029,
+        "lo80": 0.0068,
+        "mean": 0.0167
+      },
+      "simulated": true,
+      "slot": "dupont_aignan",
+      "status": "declared"
+    },
+    {
+      "bloc": "far_left",
+      "candidate_id": "kazib",
+      "name": "Anasse Kazib",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.2,
+      "p_win": 0.0,
+      "party": "Révolution permanente",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "kazib",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "philippot",
+      "name": "Florian Philippot",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.2,
+      "p_win": 0.0,
+      "party": "Les Patriotes",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "philippot",
+      "status": "declared"
+    },
+    {
+      "bloc": "far_left",
+      "candidate_id": "labib",
+      "name": "Selma Labib",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.15,
+      "p_win": 0.0,
+      "party": "NPA-Révolutionnaires",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "labib",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "riner",
+      "name": "Teddy Riner",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.1421,
+      "p_win": 0.0,
+      "party": "none (independent)",
+      "r1_share": {
+        "hi80": 0.0423,
+        "lo80": 0.0081,
+        "mean": 0.0232
+      },
+      "simulated": true,
+      "slot": "riner",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "asselineau",
+      "name": "François Asselineau",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.1412,
+      "p_win": 0.0,
+      "party": "Union populaire républicaine (UPR)",
+      "r1_share": {
+        "hi80": 0.0237,
+        "lo80": 0.0029,
+        "mean": 0.0116
+      },
+      "simulated": true,
+      "slot": "asselineau",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "cazeneuve",
+      "name": "Bernard Cazeneuve",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.1005,
+      "p_win": 0.0,
+      "party": "La Convention",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "cazeneuve",
+      "status": "declared"
+    },
+    {
+      "bloc": "centre",
+      "candidate_id": "becht",
+      "name": "Olivier Becht",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.1,
+      "p_win": 0.0,
+      "party": "Renaissance (RE)",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "becht",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "batho",
+      "name": "Delphine Batho",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0497,
+      "p_win": 0.0,
+      "party": "Génération écologie",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "batho",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "biaut",
+      "name": "Patrick Biaut",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.02,
+      "p_win": 0.0,
+      "party": "Un Nouvel Espoir",
+      "r1_share": null,
+      "simulated": false,
+      "slot": "biaut",
+      "status": "declared"
+    },
+    {
+      "bloc": "other",
+      "candidate_id": "bonnal",
+      "name": "Sébastien Bonnal",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.02,
+      "p_win": 0.0,
+      "party": "none (self-declared)",
+      "r1_share": {
+        "hi80": 0.0229,
+        "lo80": 0.0006,
+        "mean": 0.0102
+      },
+      "simulated": true,
+      "slot": "bonnal",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "bouamrane",
+      "name": "Karim Bouamrane",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Parti socialiste (PS)",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "bouamrane",
+      "status": "withdrawn"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "faure",
+      "name": "Olivier Faure",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Parti socialiste (PS)",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "ps_primary",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "guedj",
+      "name": "Jérôme Guedj",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Parti socialiste (PS)",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "ps_primary",
+      "status": "declared"
+    },
+    {
+      "bloc": "centre",
+      "candidate_id": "le_maire",
+      "name": "Bruno Le Maire",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Renaissance (RE)",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "le_maire",
+      "status": "withdrawn"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "maurel",
+      "name": "Emmanuel Maurel",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Gauche républicaine et socialiste (GRS)",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "ps_primary",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "royal",
+      "name": "Ségolène Royal",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Parti socialiste (PS)",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "ps_primary",
+      "status": "declared"
+    },
+    {
+      "bloc": "left",
+      "candidate_id": "ruffin",
+      "name": "François Ruffin",
+      "p_qualify_r1": 0.0,
+      "p_run": 0.0,
+      "p_win": 0.0,
+      "party": "Debout !",
+      "r1_share": null,
+      "simulated": true,
+      "slot": "ruffin",
+      "status": "withdrawn"
+    }
+  ],
+  "changes": {
+    "new_polls": [],
+    "new_spikes": [],
+    "p_win_delta": [
+      {
+        "candidate_id": "glucksmann",
+        "delta": -0.0011
+      },
+      {
+        "candidate_id": "le_pen",
+        "delta": 0.0008
+      },
+      {
+        "candidate_id": "melenchon",
+        "delta": -0.0007
+      },
+      {
+        "candidate_id": "lisnard",
+        "delta": 0.0005
+      },
+      {
+        "candidate_id": "bardella",
+        "delta": 0.0005
+      },
+      {
+        "candidate_id": "philippe",
+        "delta": -0.0001
+      },
+      {
+        "candidate_id": "zemmour",
+        "delta": 0.0001
+      },
+      {
+        "candidate_id": "hollande",
+        "delta": -0.0001
+      }
+    ],
+    "previous": "2026-12-11T04.json"
+  },
+  "election": {
+    "round1": "2027-04-18",
+    "round2": "2027-05-02"
+  },
+  "generated_at": "2026-12-11T06:19:08Z",
+  "inputs_hash": "sha256:924f4a626c5385b6c3600f6cbed77fedd790c5673b55ac7a78937f295af30d2d",
+  "model_version": "0.6.0",
+  "pairs": [
+    {
+      "a": "melenchon",
+      "b": "le_pen",
+      "p_matchup": 0.3747,
+      "p_win_given_matchup": {
+        "le_pen": 0.998,
+        "melenchon": 0.002
+      },
+      "polled": true
+    },
+    {
+      "a": "lisnard",
+      "b": "le_pen",
+      "p_matchup": 0.2498,
+      "p_win_given_matchup": {
+        "le_pen": 0.5955,
+        "lisnard": 0.4045
+      },
+      "polled": true
+    },
+    {
+      "a": "glucksmann",
+      "b": "le_pen",
+      "p_matchup": 0.1427,
+      "p_win_given_matchup": {
+        "glucksmann": 0.0611,
+        "le_pen": 0.9389
+      },
+      "polled": true
+    },
+    {
+      "a": "philippe",
+      "b": "le_pen",
+      "p_matchup": 0.0355,
+      "p_win_given_matchup": {
+        "le_pen": 0.9267,
+        "philippe": 0.0733
+      },
+      "polled": true
+    },
+    {
+      "a": "melenchon",
+      "b": "bardella",
+      "p_matchup": 0.0318,
+      "p_win_given_matchup": {
+        "bardella": 0.978,
+        "melenchon": 0.022
+      },
+      "polled": true
+    },
+    {
+      "a": "melenchon",
+      "b": "lisnard",
+      "p_matchup": 0.0295,
+      "p_win_given_matchup": {
+        "lisnard": 0.64,
+        "melenchon": 0.36
+      },
+      "polled": false
+    },
+    {
+      "a": "melenchon",
+      "b": "glucksmann",
+      "p_matchup": 0.0226,
+      "p_win_given_matchup": {
+        "glucksmann": 0.4276,
+        "melenchon": 0.5724
+      },
+      "polled": false
+    },
+    {
+      "a": "lisnard",
+      "anchor": {
+        "a": "lisnard",
+        "b": "le_pen"
+      },
+      "b": "bardella",
+      "p_matchup": 0.021,
+      "p_win_given_matchup": {
+        "bardella": 0.6762,
+        "lisnard": 0.3238
+      },
+      "polled": false
+    },
+    {
+      "a": "villepin",
+      "anchor": {
+        "a": "lisnard",
+        "b": "le_pen"
+      },
+      "b": "le_pen",
+      "p_matchup": 0.018,
+      "p_win_given_matchup": {
+        "le_pen": 0.7716,
+        "villepin": 0.2284
+      },
+      "polled": false
+    },
+    {
+      "a": "glucksmann",
+      "anchor": {
+        "a": "glucksmann",
+        "b": "le_pen"
+      },
+      "b": "bardella",
+      "p_matchup": 0.012,
+      "p_win_given_matchup": {
+        "bardella": 0.9301,
+        "glucksmann": 0.0699
+      },
+      "polled": false
+    },
+    {
+      "a": "glucksmann",
+      "b": "lisnard",
+      "p_matchup": 0.0102,
+      "p_win_given_matchup": {
+        "glucksmann": 0.3836,
+        "lisnard": 0.6164
+      },
+      "polled": false
+    },
+    {
+      "a": "retailleau",
+      "b": "le_pen",
+      "p_matchup": 0.0091,
+      "p_win_given_matchup": {
+        "le_pen": 0.9759,
+        "retailleau": 0.0241
+      },
+      "polled": true
+    },
+    {
+      "a": "hollande",
+      "b": "le_pen",
+      "p_matchup": 0.0067,
+      "p_win_given_matchup": {
+        "hollande": 0.1217,
+        "le_pen": 0.8783
+      },
+      "polled": true
+    },
+    {
+      "a": "le_pen",
+      "b": "zemmour",
+      "p_matchup": 0.0062,
+      "p_win_given_matchup": {
+        "le_pen": 0.8526,
+        "zemmour": 0.1474
+      },
+      "polled": false
+    },
+    {
+      "a": "bertrand",
+      "anchor": {
+        "a": "lisnard",
+        "b": "le_pen"
+      },
+      "b": "le_pen",
+      "p_matchup": 0.0028,
+      "p_win_given_matchup": {
+        "bertrand": 0.1871,
+        "le_pen": 0.8129
+      },
+      "polled": false
+    },
+    {
+      "a": "roussel",
+      "anchor": {
+        "a": "melenchon",
+        "b": "le_pen"
+      },
+      "b": "le_pen",
+      "p_matchup": 0.0027,
+      "p_win_given_matchup": {
+        "le_pen": 0.9774,
+        "roussel": 0.0226
+      },
+      "polled": false
+    },
+    {
+      "a": "philippe",
+      "b": "bardella",
+      "p_matchup": 0.0026,
+      "p_win_given_matchup": {
+        "bardella": 0.6794,
+        "philippe": 0.3206
+      },
+      "polled": true
+    },
+    {
+      "a": "melenchon",
+      "b": "philippe",
+      "p_matchup": 0.0024,
+      "p_win_given_matchup": {
+        "melenchon": 0.0164,
+        "philippe": 0.9836
+      },
+      "polled": true
+    },
+    {
+      "a": "philippe",
+      "b": "lisnard",
+      "p_matchup": 0.002,
+      "p_win_given_matchup": {
+        "lisnard": 0.6566,
+        "philippe": 0.3434
+      },
+      "polled": false
+    },
+    {
+      "a": "melenchon",
+      "b": "villepin",
+      "p_matchup": 0.0016,
+      "p_win_given_matchup": {
+        "melenchon": 0.3875,
+        "villepin": 0.6125
+      },
+      "polled": false
+    },
+    {
+      "a": "le_pen",
+      "anchor": {
+        "a": "le_pen",
+        "b": "philippe"
+      },
+      "b": "lagarde",
+      "p_matchup": 0.0015,
+      "p_win_given_matchup": {
+        "lagarde": 0.1447,
+        "le_pen": 0.8553
+      },
+      "polled": false
+    },
+    {
+      "a": "villepin",
+      "b": "bardella",
+      "p_matchup": 0.0015,
+      "p_win_given_matchup": {
+        "bardella": 0.726,
+        "villepin": 0.274
+      },
+      "polled": false
+    },
+    {
+      "a": "attal",
+      "b": "le_pen",
+      "p_matchup": 0.0013,
+      "p_win_given_matchup": {
+        "attal": 0.0606,
+        "le_pen": 0.9394
+      },
+      "polled": true
+    },
+    {
+      "a": "melenchon",
+      "anchor": {
+        "a": "melenchon",
+        "b": "le_pen"
+      },
+      "b": "zemmour",
+      "p_matchup": 0.0013,
+      "p_win_given_matchup": {
+        "melenchon": 0.0635,
+        "zemmour": 0.9365
+      },
+      "polled": false
+    },
+    {
+      "a": "bardella",
+      "b": "zemmour",
+      "p_matchup": 0.001,
+      "p_win_given_matchup": {
+        "bardella": 0.72,
+        "zemmour": 0.28
+      },
+      "polled": false
+    }
+  ],
+  "parameters": {
+    "round1_error": {
+      "bloc_sd": 0.18,
+      "candidate_sd": 0.2,
+      "horizon_bloc_sd": 0.0,
+      "horizon_candidate_sd": 0.2,
+      "student_t_df": 3.0
+    },
+    "round2": {
+      "anchor_gap_mean": 0.11,
+      "anchor_gap_sd": 0.23,
+      "design_effect": 1.5,
+      "error_sd": 0.12,
+      "horizon_error_sd": 0.0,
+      "loyalty": 0.95,
+      "prior_sd": 1.5,
+      "random_walk_sd": 0.01,
+      "student_t_df": 5.0,
+      "transfer_sd": 0.35,
+      "transfers": {
+        "centre": {
+          "abstain": 0.35,
+          "centre": 0.97,
+          "far_left": 0.15,
+          "far_right": 0.1,
+          "left": 0.45,
+          "other": 0.2,
+          "right": 0.7
+        },
+        "far_left": {
+          "abstain": 0.58,
+          "centre": 0.3,
+          "far_left": 0.9,
+          "far_right": 0.12,
+          "left": 0.7,
+          "other": 0.2,
+          "right": 0.08
+        },
+        "far_right": {
+          "abstain": 0.13,
+          "centre": 0.1,
+          "far_left": 0.08,
+          "far_right": 0.77,
+          "left": 0.05,
+          "other": 0.4,
+          "right": 0.35
+        },
+        "left": {
+          "abstain": 0.4,
+          "centre": 0.45,
+          "far_left": 0.6,
+          "far_right": 0.15,
+          "left": 0.9,
+          "other": 0.2,
+          "right": 0.15
+        },
+        "other": {
+          "abstain": 0.35,
+          "centre": 0.25,
+          "far_left": 0.2,
+          "far_right": 0.4,
+          "left": 0.2,
+          "other": 0.9,
+          "right": 0.35
+        },
+        "right": {
+          "abstain": 0.29,
+          "centre": 0.52,
+          "far_left": 0.05,
+          "far_right": 0.19,
+          "left": 0.2,
+          "other": 0.2,
+          "right": 0.95
+        }
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "seed": 20270418,
+  "signal_levels": [
+    {
+      "candidates": [
+        {
+          "candidate_id": "arthaud",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "kazib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "labib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "melenchon",
+          "p_qualify_r1": 0.4832,
+          "p_win": 0.0244
+        },
+        {
+          "candidate_id": "glucksmann",
+          "p_qualify_r1": 0.1802,
+          "p_win": 0.0215
+        },
+        {
+          "candidate_id": "faure",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "royal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "guedj",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "maurel",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "hollande",
+          "p_qualify_r1": 0.0088,
+          "p_win": 0.0016
+        },
+        {
+          "candidate_id": "roussel",
+          "p_qualify_r1": 0.0033,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "tondelier",
+          "p_qualify_r1": 0.0006,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "ruffin",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bouamrane",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "cazeneuve",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "batho",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippe",
+          "p_qualify_r1": 0.0432,
+          "p_win": 0.0077
+        },
+        {
+          "candidate_id": "attal",
+          "p_qualify_r1": 0.0018,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "le_maire",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "becht",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "retailleau",
+          "p_qualify_r1": 0.0105,
+          "p_win": 0.0008
+        },
+        {
+          "candidate_id": "lisnard",
+          "p_qualify_r1": 0.3032,
+          "p_win": 0.1324
+        },
+        {
+          "candidate_id": "bertrand",
+          "p_qualify_r1": 0.0028,
+          "p_win": 0.0006
+        },
+        {
+          "candidate_id": "villepin",
+          "p_qualify_r1": 0.0232,
+          "p_win": 0.0065
+        },
+        {
+          "candidate_id": "le_pen",
+          "p_qualify_r1": 0.8532,
+          "p_win": 0.7359
+        },
+        {
+          "candidate_id": "bardella",
+          "p_qualify_r1": 0.0735,
+          "p_win": 0.064
+        },
+        {
+          "candidate_id": "zemmour",
+          "p_qualify_r1": 0.0106,
+          "p_win": 0.0036
+        },
+        {
+          "candidate_id": "dupont_aignan",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippot",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "asselineau",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bonnal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "polony",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "riner",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "lagarde",
+          "p_qualify_r1": 0.0018,
+          "p_win": 0.0003
+        },
+        {
+          "candidate_id": "biaut",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        }
+      ],
+      "scale": 0.0
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "arthaud",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "kazib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "labib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "melenchon",
+          "p_qualify_r1": 0.4745,
+          "p_win": 0.0244
+        },
+        {
+          "candidate_id": "glucksmann",
+          "p_qualify_r1": 0.1843,
+          "p_win": 0.0222
+        },
+        {
+          "candidate_id": "faure",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "royal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "guedj",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "maurel",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "hollande",
+          "p_qualify_r1": 0.0087,
+          "p_win": 0.0016
+        },
+        {
+          "candidate_id": "roussel",
+          "p_qualify_r1": 0.0034,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "tondelier",
+          "p_qualify_r1": 0.0006,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "ruffin",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bouamrane",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "cazeneuve",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "batho",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippe",
+          "p_qualify_r1": 0.0435,
+          "p_win": 0.0073
+        },
+        {
+          "candidate_id": "attal",
+          "p_qualify_r1": 0.0017,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "le_maire",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "becht",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "retailleau",
+          "p_qualify_r1": 0.0106,
+          "p_win": 0.0008
+        },
+        {
+          "candidate_id": "lisnard",
+          "p_qualify_r1": 0.3079,
+          "p_win": 0.1337
+        },
+        {
+          "candidate_id": "bertrand",
+          "p_qualify_r1": 0.0031,
+          "p_win": 0.0006
+        },
+        {
+          "candidate_id": "villepin",
+          "p_qualify_r1": 0.0223,
+          "p_win": 0.0061
+        },
+        {
+          "candidate_id": "le_pen",
+          "p_qualify_r1": 0.8544,
+          "p_win": 0.7358
+        },
+        {
+          "candidate_id": "bardella",
+          "p_qualify_r1": 0.0731,
+          "p_win": 0.0634
+        },
+        {
+          "candidate_id": "zemmour",
+          "p_qualify_r1": 0.0101,
+          "p_win": 0.0032
+        },
+        {
+          "candidate_id": "dupont_aignan",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippot",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "asselineau",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bonnal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "polony",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "riner",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "lagarde",
+          "p_qualify_r1": 0.0018,
+          "p_win": 0.0003
+        },
+        {
+          "candidate_id": "biaut",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        }
+      ],
+      "scale": 0.5
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "arthaud",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "kazib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "labib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "melenchon",
+          "p_qualify_r1": 0.4655,
+          "p_win": 0.0266
+        },
+        {
+          "candidate_id": "glucksmann",
+          "p_qualify_r1": 0.1902,
+          "p_win": 0.0243
+        },
+        {
+          "candidate_id": "faure",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "royal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "guedj",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "maurel",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "hollande",
+          "p_qualify_r1": 0.009,
+          "p_win": 0.0016
+        },
+        {
+          "candidate_id": "roussel",
+          "p_qualify_r1": 0.0035,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "tondelier",
+          "p_qualify_r1": 0.0005,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "ruffin",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bouamrane",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "cazeneuve",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "batho",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippe",
+          "p_qualify_r1": 0.0438,
+          "p_win": 0.0072
+        },
+        {
+          "candidate_id": "attal",
+          "p_qualify_r1": 0.0017,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "le_maire",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "becht",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "retailleau",
+          "p_qualify_r1": 0.0108,
+          "p_win": 0.0008
+        },
+        {
+          "candidate_id": "lisnard",
+          "p_qualify_r1": 0.3142,
+          "p_win": 0.1354
+        },
+        {
+          "candidate_id": "bertrand",
+          "p_qualify_r1": 0.0034,
+          "p_win": 0.0006
+        },
+        {
+          "candidate_id": "villepin",
+          "p_qualify_r1": 0.0218,
+          "p_win": 0.0059
+        },
+        {
+          "candidate_id": "le_pen",
+          "p_qualify_r1": 0.8517,
+          "p_win": 0.7315
+        },
+        {
+          "candidate_id": "bardella",
+          "p_qualify_r1": 0.0721,
+          "p_win": 0.062
+        },
+        {
+          "candidate_id": "zemmour",
+          "p_qualify_r1": 0.0099,
+          "p_win": 0.0031
+        },
+        {
+          "candidate_id": "dupont_aignan",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippot",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "asselineau",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bonnal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "polony",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "riner",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "lagarde",
+          "p_qualify_r1": 0.0017,
+          "p_win": 0.0003
+        },
+        {
+          "candidate_id": "biaut",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        }
+      ],
+      "scale": 1.0
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "arthaud",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "kazib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "labib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "melenchon",
+          "p_qualify_r1": 0.4741,
+          "p_win": 0.0176
+        },
+        {
+          "candidate_id": "glucksmann",
+          "p_qualify_r1": 0.1769,
+          "p_win": 0.0189
+        },
+        {
+          "candidate_id": "faure",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "royal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "guedj",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "maurel",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "hollande",
+          "p_qualify_r1": 0.0066,
+          "p_win": 0.001
+        },
+        {
+          "candidate_id": "roussel",
+          "p_qualify_r1": 0.0033,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "tondelier",
+          "p_qualify_r1": 0.0004,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "ruffin",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bouamrane",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "cazeneuve",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "batho",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippe",
+          "p_qualify_r1": 0.028,
+          "p_win": 0.0036
+        },
+        {
+          "candidate_id": "attal",
+          "p_qualify_r1": 0.0008,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "le_maire",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "becht",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "retailleau",
+          "p_qualify_r1": 0.0088,
+          "p_win": 0.0003
+        },
+        {
+          "candidate_id": "lisnard",
+          "p_qualify_r1": 0.3171,
+          "p_win": 0.1285
+        },
+        {
+          "candidate_id": "bertrand",
+          "p_qualify_r1": 0.0029,
+          "p_win": 0.0004
+        },
+        {
+          "candidate_id": "villepin",
+          "p_qualify_r1": 0.0188,
+          "p_win": 0.0037
+        },
+        {
+          "candidate_id": "le_pen",
+          "p_qualify_r1": 0.881,
+          "p_win": 0.7589
+        },
+        {
+          "candidate_id": "bardella",
+          "p_qualify_r1": 0.0739,
+          "p_win": 0.0641
+        },
+        {
+          "candidate_id": "zemmour",
+          "p_qualify_r1": 0.0061,
+          "p_win": 0.0024
+        },
+        {
+          "candidate_id": "dupont_aignan",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippot",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "asselineau",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bonnal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "polony",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "riner",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "lagarde",
+          "p_qualify_r1": 0.0011,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "biaut",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        }
+      ],
+      "scale": 1.5
+    },
+    {
+      "candidates": [
+        {
+          "candidate_id": "arthaud",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "kazib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "labib",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "melenchon",
+          "p_qualify_r1": 0.4581,
+          "p_win": 0.0242
+        },
+        {
+          "candidate_id": "glucksmann",
+          "p_qualify_r1": 0.1875,
+          "p_win": 0.0236
+        },
+        {
+          "candidate_id": "faure",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "royal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "guedj",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "maurel",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "hollande",
+          "p_qualify_r1": 0.0071,
+          "p_win": 0.0012
+        },
+        {
+          "candidate_id": "roussel",
+          "p_qualify_r1": 0.0033,
+          "p_win": 0.0002
+        },
+        {
+          "candidate_id": "tondelier",
+          "p_qualify_r1": 0.0004,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "ruffin",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bouamrane",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "cazeneuve",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "batho",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippe",
+          "p_qualify_r1": 0.0339,
+          "p_win": 0.004
+        },
+        {
+          "candidate_id": "attal",
+          "p_qualify_r1": 0.0011,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "le_maire",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "becht",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "retailleau",
+          "p_qualify_r1": 0.0098,
+          "p_win": 0.0003
+        },
+        {
+          "candidate_id": "lisnard",
+          "p_qualify_r1": 0.3262,
+          "p_win": 0.1317
+        },
+        {
+          "candidate_id": "bertrand",
+          "p_qualify_r1": 0.0035,
+          "p_win": 0.0006
+        },
+        {
+          "candidate_id": "villepin",
+          "p_qualify_r1": 0.0195,
+          "p_win": 0.0039
+        },
+        {
+          "candidate_id": "le_pen",
+          "p_qualify_r1": 0.8694,
+          "p_win": 0.7457
+        },
+        {
+          "candidate_id": "bardella",
+          "p_qualify_r1": 0.0724,
+          "p_win": 0.0618
+        },
+        {
+          "candidate_id": "zemmour",
+          "p_qualify_r1": 0.0064,
+          "p_win": 0.0024
+        },
+        {
+          "candidate_id": "dupont_aignan",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "philippot",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "asselineau",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "bonnal",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "polony",
+          "p_qualify_r1": 0.0001,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "riner",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        },
+        {
+          "candidate_id": "lagarde",
+          "p_qualify_r1": 0.0012,
+          "p_win": 0.0001
+        },
+        {
+          "candidate_id": "biaut",
+          "p_qualify_r1": 0.0,
+          "p_win": 0.0
+        }
+      ],
+      "scale": 2.0
+    }
+  ],
+  "signals": {
+    "half_life_days": 10.0,
+    "momentum": [
+      {
+        "candidate_id": "arthaud",
+        "tilt": -0.0006
+      },
+      {
+        "candidate_id": "kazib",
+        "tilt": -0.0289
+      },
+      {
+        "candidate_id": "labib",
+        "tilt": -0.0041
+      },
+      {
+        "candidate_id": "melenchon",
+        "tilt": -0.0165
+      },
+      {
+        "candidate_id": "glucksmann",
+        "tilt": 0.0124
+      },
+      {
+        "candidate_id": "faure",
+        "tilt": 0.0297
+      },
+      {
+        "candidate_id": "royal",
+        "tilt": -0.0242
+      },
+      {
+        "candidate_id": "guedj",
+        "tilt": 0.0248
+      },
+      {
+        "candidate_id": "maurel",
+        "tilt": 0.0251
+      },
+      {
+        "candidate_id": "hollande",
+        "tilt": -0.0174
+      },
+      {
+        "candidate_id": "roussel",
+        "tilt": 0.0311
+      },
+      {
+        "candidate_id": "tondelier",
+        "tilt": -0.0669
+      },
+      {
+        "candidate_id": "ruffin",
+        "tilt": -0.0935
+      },
+      {
+        "candidate_id": "bouamrane",
+        "tilt": -0.0096
+      },
+      {
+        "candidate_id": "cazeneuve",
+        "tilt": -0.0061
+      },
+      {
+        "candidate_id": "batho",
+        "tilt": -0.0491
+      },
+      {
+        "candidate_id": "philippe",
+        "tilt": 0.0022
+      },
+      {
+        "candidate_id": "attal",
+        "tilt": -0.0285
+      },
+      {
+        "candidate_id": "le_maire",
+        "tilt": -0.0191
+      },
+      {
+        "candidate_id": "becht",
+        "tilt": 0.0024
+      },
+      {
+        "candidate_id": "retailleau",
+        "tilt": -0.0166
+      },
+      {
+        "candidate_id": "lisnard",
+        "tilt": 0.0076
+      },
+      {
+        "candidate_id": "bertrand",
+        "tilt": 0.0142
+      },
+      {
+        "candidate_id": "villepin",
+        "tilt": -0.0545
+      },
+      {
+        "candidate_id": "le_pen",
+        "tilt": 0.0317
+      },
+      {
+        "candidate_id": "bardella",
+        "tilt": -0.0234
+      },
+      {
+        "candidate_id": "zemmour",
+        "tilt": -0.0375
+      },
+      {
+        "candidate_id": "dupont_aignan",
+        "tilt": -0.0157
+      },
+      {
+        "candidate_id": "philippot",
+        "tilt": -0.0192
+      },
+      {
+        "candidate_id": "asselineau",
+        "tilt": 0.0168
+      },
+      {
+        "candidate_id": "polony",
+        "tilt": 0.0345
+      },
+      {
+        "candidate_id": "riner",
+        "tilt": -0.1379
+      },
+      {
+        "candidate_id": "lagarde",
+        "tilt": 0.0044
+      }
+    ],
+    "momentum_weight": 0.15,
+    "shock_sd": 0.1,
+    "sources": [
+      "attention",
+      "news"
+    ],
+    "spikes": [
+      {
+        "candidate_id": "polony",
+        "date": "2026-10-14",
+        "ratios": {
+          "attention": 77.6468,
+          "news": 11.4
+        },
+        "score": 3.3929
+      },
+      {
+        "candidate_id": "lisnard",
+        "date": "2026-10-20",
+        "ratios": {
+          "attention": 4.0945,
+          "news": 4.5
+        },
+        "score": 1.4569
+      },
+      {
+        "candidate_id": "cazeneuve",
+        "date": "2026-10-22",
+        "ratios": {
+          "attention": 12.6453,
+          "news": 1.2
+        },
+        "score": 1.3598
+      },
+      {
+        "candidate_id": "villepin",
+        "date": "2026-10-22",
+        "ratios": {
+          "attention": 13.0121,
+          "news": 1.8
+        },
+        "score": 1.5768
+      },
+      {
+        "candidate_id": "le_pen",
+        "date": "2026-10-25",
+        "ratios": {
+          "attention": 4.0867,
+          "news": 3.2157
+        },
+        "score": 1.2879
+      },
+      {
+        "candidate_id": "roussel",
+        "date": "2026-11-01",
+        "ratios": {
+          "attention": 15.6935,
+          "news": 0.8333
+        },
+        "score": 1.2855
+      },
+      {
+        "candidate_id": "philippe",
+        "date": "2026-11-01",
+        "ratios": {
+          "attention": 2.6884,
+          "news": 3.9048
+        },
+        "score": 1.1756
+      },
+      {
+        "candidate_id": "polony",
+        "date": "2026-11-01",
+        "ratios": {
+          "attention": 3.1868,
+          "news": 3.4
+        },
+        "score": 1.1914
+      },
+      {
+        "candidate_id": "zemmour",
+        "date": "2026-11-10",
+        "ratios": {
+          "attention": 3.2999,
+          "news": 6.7143
+        },
+        "score": 1.5491
+      },
+      {
+        "candidate_id": "tondelier",
+        "date": "2026-11-12",
+        "ratios": {
+          "attention": 5.0725,
+          "news": 3.6923
+        },
+        "score": 1.465
+      },
+      {
+        "candidate_id": "le_pen",
+        "date": "2026-11-17",
+        "ratios": {
+          "attention": 2.3837,
+          "news": 4.1277
+        },
+        "score": 1.1432
+      },
+      {
+        "candidate_id": "philippe",
+        "date": "2026-11-18",
+        "ratios": {
+          "attention": 2.0846,
+          "news": 4.4848
+        },
+        "score": 1.1176
+      },
+      {
+        "candidate_id": "retailleau",
+        "date": "2026-11-18",
+        "ratios": {
+          "attention": 2.8916,
+          "news": 3.5
+        },
+        "score": 1.1573
+      },
+      {
+        "candidate_id": "attal",
+        "date": "2026-11-19",
+        "ratios": {
+          "attention": 6.1421,
+          "news": 1.5833
+        },
+        "score": 1.1373
+      },
+      {
+        "candidate_id": "villepin",
+        "date": "2026-11-20",
+        "ratios": {
+          "attention": 24.0273,
+          "news": 18.7692
+        },
+        "score": 3.0557
+      },
+      {
+        "candidate_id": "ruffin",
+        "date": "2026-11-21",
+        "ratios": {
+          "attention": 4.372,
+          "news": 8.0
+        },
+        "score": 1.7773
+      },
+      {
+        "candidate_id": "royal",
+        "date": "2026-11-23",
+        "ratios": {
+          "attention": 5.4523,
+          "news": 2.0
+        },
+        "score": 1.1946
+      },
+      {
+        "candidate_id": "lisnard",
+        "date": "2026-11-23",
+        "ratios": {
+          "attention": 3.9895,
+          "news": 3.4
+        },
+        "score": 1.3037
+      },
+      {
+        "candidate_id": "bardella",
+        "date": "2026-11-26",
+        "ratios": {
+          "attention": 2.7257,
+          "news": 10.5263
+        },
+        "score": 1.6783
+      },
+      {
+        "candidate_id": "bouamrane",
+        "date": "2026-12-03",
+        "ratios": {
+          "attention": 7.1879,
+          "news": 6.2
+        },
+        "score": 1.8985
+      },
+      {
+        "candidate_id": "glucksmann",
+        "date": "2026-12-06",
+        "ratios": {
+          "attention": 3.6517,
+          "news": 4.6429
+        },
+        "score": 1.4153
+      },
+      {
+        "candidate_id": "polony",
+        "date": "2026-12-06",
+        "ratios": {
+          "attention": 4.5006,
+          "news": 2.6667
+        },
+        "score": 1.2425
+      },
+      {
+        "candidate_id": "guedj",
+        "date": "2026-12-07",
+        "ratios": {
+          "attention": 10.3464,
+          "news": 1.0
+        },
+        "score": 1.1683
+      }
+    ],
+    "tone_momentum_weight": 0.05,
+    "x_momentum_weight": 0.5
+  },
+  "simulations": 50000,
+  "warnings": [
+    "Not yet tested by any round 1 poll, so left out of every simulated election: Anasse Kazib (runs 20%), Selma Labib (runs 15%), Bernard Cazeneuve (runs 10%), Delphine Batho (runs 5%), Olivier Becht (runs 10%), Florian Philippot (runs 20%), Patrick Biaut (runs 2%)."
+  ]
+}
