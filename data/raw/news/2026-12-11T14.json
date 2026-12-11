@@ -1,0 +1,135 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-11T14:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-11T14:07:18Z",
+      "title": "Extension aux crimes et délits les plus graves, «période d’essai» : le projet de déchéance de nationalité de David Lisnard est-il constitutionnel ?",
+      "url": "https://www.lefigaro.fr/politique/extension-aux-crimes-et-delits-les-plus-graves-periode-d-essai-le-projet-de-decheance-de-nationalite-de-david-lisnard-est-il-constitutionnel-20261211"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-11T13:36:29Z",
+      "title": "À Berlin, Édouard Philippe clame son «amour» pour l’Allemagne… et esquive le sujet Lisnard",
+      "url": "https://www.lefigaro.fr/politique/a-berlin-edouard-philippe-clame-son-amour-pour-l-allemagne-et-esquive-le-sujet-lisnard-20261211"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-11T14:03:03Z",
+      "title": "Oise: Marine Tondelier auprès d'habitants de Rantigny mobilisés contre un projet de datacenter",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-oise-marine-tondelier-aupres-d-habitants-de-rantigny-mobilises-contre-un-projet-de-datacenter_VN-202612110563.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-11T14:12:00Z",
+      "title": "450.000 agents de la fonction publique en moins, « comme sous François Hollande »… Le calcul exagéré de David Lisnard",
+      "url": "https://www.20minutes.fr/politique/4269412-20261211-450-000-agents-fonction-publique-moins-comme-sous-francois-hollande-calcul-exagere-david-lisnard"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-11T09:01:40Z",
+      "title": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
+      "url": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat"
+    }
+  ],
+  "schema_version": "1.0"
+}
