@@ -1,0 +1,135 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T23:18:16Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T22:54:42Z",
+      "title": "Sondage Elabe pour BFMTV: \"Raphaël Glucksmann a réussi son meeting la semaine dernière, il a une progression assez importante dans tous les sondages\", analyse Arthur Delaporte, député PS",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-pour-bfmtv-raphael-glucksmann-a-reussi-son-meeting-la-semaine-derniere-il-a-une-progression-assez-importante-dans-tous-les-sondages-analyse-arthur-delaporte-depute-ps_VN-202612120419.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T22:38:16Z",
+      "title": "Accord entre Les Écologistes et LFI: Sandrine Rousseau députée, \"salue le choix\" de Marine Tondelier",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-sandrine-rousseau-deputee-salue-le-choix-de-marine-tondelier_VN-202612120421.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T22:37:10Z",
+      "title": "\"Raphaël Glucksmann a fait toute sa campagne de primaire sur un anti-mélenchonisme qui est une impasse\", déclare Sandrine Rousseau, députée Écologiste et Social de Paris",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-a-fait-toute-sa-campagne-de-primaire-sur-un-anti-melenchonisme-qui-est-une-impasse-declare-sandrine-rousseau-deputee-ecologiste-et-social-de-paris_VN-202612120413.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T22:36:18Z",
+      "title": "Protocole d'accord entre Les Écologistes et LFI: \"On va proposer une sortie graduelle de l'Otan avec à chaque fois, une décision de l'Assemblée nationale\", détaille Sandrine Rousseau, députée de Paris",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-protocole-d-accord-entre-les-ecologistes-et-lfi-on-va-proposer-une-sortie-graduelle-de-l-otan-avec-a-chaque-fois-une-decision-de-l-assemblee-nationale-detaille-sandrine-rousseau-deputee-de-paris_VN-202612120412.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T22:25:39Z",
+      "title": "\"Il est caricaturalement libéral\": Jean-Luc Mélenchon n'est \"pas sûr que David Lisnard maîtrise bien ce qu'il raconte\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/il-est-caricaturalement-liberal-jean-luc-melenchon-n-est-pas-sur-que-david-lisnard-maitrise-bien-ce-qu-il-raconte_AV-202612120409.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
