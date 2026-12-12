@@ -1,0 +1,155 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T14:18:44Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-12T13:33:41Z",
+      "title": "Présidentielle 2027 : la bataille des Outre-mer",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T14:14:19Z",
+      "title": "\"Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T13:32:01Z",
+      "title": "Jean-Luc Mélenchon en Martinique : le candidat insoumis est auprès de producteurs locaux pour parler souveraineté alimentaire et gestion de l'eau",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-en-martinique-le-candidat-insoumis-est-aupres-de-producteurs-locaux-pour-parler-souverainete-alimentaire-et-gestion-de-l-eau_VN-202612120248.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T13:25:59Z",
+      "title": "En déplacement à Mayotte, Marine Le Pen juge que \"les choses ne cessent de s'aggraver\" sur l'île",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-juge-que-les-choses-ne-cessent-de-s-aggraver-sur-l-ile_VN-202612120245.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T13:16:35Z",
+      "title": "Immigration à Mayotte : pour Marine Le Pen, candidate RN à la présidentielle, il faut \"élever la voix à l'égard des Comores\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-immigration-a-mayotte-pour-marine-le-pen-candidate-rn-a-la-presidentielle-il-faut-elever-la-voix-a-l-egard-des-comores_VN-202612120240.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Le système croit avoir trouvé son nouveau Macron », Jordan Bardella tacle l’emballement autour de David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-tacle-lemballement-autour-de-david-lisnard-12-12-2026-DEAFJOIAS5FQZFKFB4YTXEJQA4.php"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-12T07:55:14Z",
+      "title": "EN DIRECT Présidentielle 2027 : Arrivée mouvementée pour Marine Le Pen à Mayotte, Jordan Bardella tacle David Lisnard…",
+      "url": "https://www.20minutes.fr/politique/4269547-20261212-direct-presidentielle-2027-lecornu-salue-eloignement-crise-financiere-denonce-fuite-avant-candidats"
+    }
+  ],
+  "schema_version": "1.0"
+}
