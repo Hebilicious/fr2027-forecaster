@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T06:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-12T05:30:06Z",
+      "title": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme décomplexé sous le costume de l’homme neuf",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T06:07:00Z",
+      "title": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T05:58:18Z",
+      "title": "L'ÉDITO POLITIQUE - Budget: les coulisses d'un gouvernement en sursis",
+      "url": "https://www.bfmtv.com/politique/video-l-edito-politique-budget-les-coulisses-d-un-gouvernement-en-sursis_VN-202612120100.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T05:40:12Z",
+      "title": "DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon en Martinique",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-12T05:17:36Z",
+      "title": "Présidentielle 2027 : Sur Polymarket, David Lisnard flambe plus vite que dans les sondages… Est-ce crédible ?",
+      "url": "https://www.20minutes.fr/politique/4269477-20261212-presidentielle-2027-polymarket-david-lisnard-flambe-plus-vite-sondages-credible"
+    }
+  ],
+  "schema_version": "1.0"
+}
