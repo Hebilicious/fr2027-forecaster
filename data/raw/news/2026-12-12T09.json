@@ -1,0 +1,132 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T09:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-12T09:00:21Z",
+      "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-12T09:09:00Z",
+      "title": "Sur le plateau de Millevaches, à la recherche des «camps d’entraînement terroristes» fantasmés par David Lisnard",
+      "url": "https://www.liberation.fr/societe/sur-le-plateau-de-millevaches-a-la-recherche-des-camps-dentrainement-terroristes-fantasmes-par-david-lisnard-20261212_3LUNI6IFZZCIVG3OCSXC3AOEJM/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-11T16:05:00Z",
+      "title": "Comment le RN est devenu incontournable à Mayotte, le département le plus pauvre de France où Le Pen bat des records",
+      "url": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-le-departement-le-plus-pauvre-de-france-ou-le-pen-bat-des-records-20261212_C4W3AITMCBAA7ASOMO2V5IBTAE/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-12T08:49:17Z",
+      "title": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T08:51:43Z",
+      "title": "Présidentielle : Marine Le Pen est arrivée à Mayotte",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-marine-le-pen-est-arrivee-a-mayotte_VN-202612120155.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
