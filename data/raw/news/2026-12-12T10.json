@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T10:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-12T10:11:13Z",
+      "title": "Marine Le Pen à Mayotte pour relancer le thème de l’immigration",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/marine-le-pen-a-mayotte-pour-relancer-le-theme-de-l-immigration_6821153_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T10:10:39Z",
+      "title": "Présidentielle : Teddy Riner en campagne au marché couvert de la halle Saint-Thibault à Épernay",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-en-campagne-au-marche-couvert-de-la-halle-saint-thibault-a-epernay_VN-202612120185.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T10:07:53Z",
+      "title": "Dans les coulisses du meeting de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-dans-les-coulisses-du-meeting-de-raphael-glucksmann_VN-202612120189.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T09:32:53Z",
+      "title": "Tous deux en déplacement en Martinique, Emmanuel Macron et Jean-Luc Mélenchon vont-ils se saluer ?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-tous-deux-en-deplacement-en-martinique-emmanuel-macron-et-jean-luc-melenchon-vont-ils-se-saluer_VN-202612120168.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T09:25:32Z",
+      "title": "Marine Le Pen à Mayotte : un déplacement en terrain conquis ?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-mayotte-un-deplacement-en-terrain-conquis_VN-202612120166.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Rends l’argent », « il est où ton bracelet »… La candidate à la présidentielle Marine Le Pen chahutée à son arrivée à Mayotte",
+      "url": "https://www.leparisien.fr/elections/presidentielle/rends-largent-il-est-ou-ton-bracelet-la-candidate-a-la-presidentielle-marine-le-pen-chahutee-a-son-arrivee-a-mayotte-12-12-2026-ET2ZRAKYTFCB3GIX4Y4CLZASAA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
