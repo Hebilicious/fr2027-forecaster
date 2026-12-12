@@ -1,0 +1,131 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T08:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-12T08:00:00Z",
+      "title": "Derrière Lisnard, un carré de fidèles cannois, des élus locaux et des parlementaires prêts à sauter le pas",
+      "url": "https://www.liberation.fr/politique/elections/derriere-lisnard-un-carre-de-fideles-cannois-des-elus-locaux-et-des-parlementaires-prets-a-sauter-le-pas-20261212_LMMWRISP3FFXHLM6VXG35PI3KE/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-12T07:19:08Z",
+      "title": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-12T07:38:09Z",
+      "title": "DIRECT. Présidentielle 2027 : Emmanuel Macron attendu samedi en Guadeloupe, pour inaugurer un centre hospitalier universitaire",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/direct-presidentielle-2027-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326353.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
+      "url": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
