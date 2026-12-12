@@ -1,0 +1,157 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T12:21:52Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T11:49:02Z",
+      "title": "Inflation: Karim Bouamrane, maire PS de Saint-Ouen et soutien de Raphaël Glucksmann, propose la création d'une \"carte vitale alimentaire\" pour favoriser le bien-manger",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-inflation-karim-bouamrane-maire-ps-de-saint-ouen-et-soutien-de-raphael-glucksmann-propose-la-creation-d-une-carte-vitale-alimentaire-pour-favoriser-le-bien-manger_VN-202612120228.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T11:40:45Z",
+      "title": "Jordan Bardella, président du RN, s'exprime depuis Beaucaire (Gard), où il dédicace son livre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-president-du-rn-s-exprime-depuis-beaucaire-gard-ou-il-dedicace-son-livre_VN-202612120226.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T11:34:36Z",
+      "title": "Candidature de David Lisnard : \"Le système croit avoir trouvé son nouveau Macron\", estime Jordan Bardella, président du Rassemblement national",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidature-de-david-lisnard-le-systeme-croit-avoir-trouve-son-nouveau-macron-estime-jordan-bardella-president-du-rassemblement-national_VN-202612120223.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T11:32:59Z",
+      "title": "Budget : “Je ne participerai pas à la \"bordelisation\" permanente voulue par La France insoumise”, affirme Jordan Bardella, président du Rassemblement national",
+      "url": "https://www.bfmtv.com/politique/video-budget-je-ne-participerai-pas-a-la-bordelisation-permanente-voulue-par-la-france-insoumise-affirme-jordan-bardella-president-du-rassemblement-national_VN-202612120221.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T11:31:22Z",
+      "title": "Budget : \"La véritable censure du gouvernement aura lieu dans les urnes\", déclare Jordan Bardella, président du Rassemblement national",
+      "url": "https://www.bfmtv.com/politique/video-budget-la-veritable-censure-du-gouvernement-aura-lieu-dans-les-urnes-declare-jordan-bardella-president-du-rassemblement-national_VN-202612120220.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T11:16:44Z",
+      "title": "Présidentielle : Teddy Riner annonce un déplacement \"sur l'Outre-mer en janvier\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-12T10:55:40Z",
+      "title": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+      "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration"
+    }
+  ],
+  "schema_version": "1.0"
+}
