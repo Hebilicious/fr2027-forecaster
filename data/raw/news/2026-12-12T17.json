@@ -1,0 +1,172 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T17:18:10Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-12T16:59:14Z",
+      "title": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html"
+    },
+    {
+      "candidate_ids": [
+        "polony"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-12T17:13:38Z",
+      "title": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+      "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T16:58:00Z",
+      "title": "Emmanuel Macron poursuit sa visite aux Antilles. Le chef de l'État est en Guadeloupe où il inaugure un CHU",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-poursuit-sa-visite-aux-antilles-le-chef-de-l-etat-est-en-guadeloupe-ou-il-inaugure-un-chu_VN-202612120310.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T16:54:17Z",
+      "title": "Emmanuel Macron, Marine Le Pen, Jean-Luc Mélenchon aux Antilles: \"Il n'y a pas de match de l'Outre-Mer\", estime la candidate RN à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-marine-le-pen-jean-luc-melenchon-aux-antilles-il-n-y-a-pas-de-match-de-l-outre-mer-estime-la-candidate-rn-a-la-presidentielle_VN-202612120307.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T16:52:38Z",
+      "title": "Crise de l'eau, vie chère, narcotrafic : Emmanuel Macron a entamé sa visite en Guadeloupe",
+      "url": "https://www.bfmtv.com/politique/video-crise-de-l-eau-vie-chere-narcotrafic-emmanuel-macron-a-entame-sa-visite-en-guadeloupe_VN-202612120314.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T16:49:55Z",
+      "title": "Visite d'Emmanuel Macron en Guadeloupe: \"Renforcer leur souveraineté alimentaire, la clef si on veut réduire la vie chère\", explique le chef de l'État",
+      "url": "https://www.bfmtv.com/politique/video-visite-d-emmanuel-macron-en-guadeloupe-renforcer-leur-souverainete-alimentaire-la-clef-si-on-veut-reduire-la-vie-chere-explique-le-chef-de-l-etat_VN-202612120306.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T16:47:55Z",
+      "title": "\"Le compte n'y est pas\": Emmanuel Macron revient sur la crise de l'eau qui frappe le territoire",
+      "url": "https://www.bfmtv.com/politique/video-le-compte-n-y-est-pas-emmanuel-macron-revient-sur-la-crise-de-l-eau-qui-frappe-le-territoire_VN-202612120303.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T16:40:14Z",
+      "title": "\"La réalité des sondages, ce n'est pas simplement le score, c'est aussi la certitude du choix\", analyse Pierre-Henri, Dumont, soutien de Bruno Retailleau",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-realite-des-sondages-ce-n-est-pas-simplement-le-score-c-est-aussi-la-certitude-du-choix-analyse-pierre-henri-dumont-soutien-de-bruno-retailleau_VN-202612120300.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-12T17:14:09Z",
+      "title": "Présidentielle 2027 : Une étude révèle comment David Lisnard a explosé sur les réseaux sociaux",
+      "url": "https://www.20minutes.fr/high-tech/by-the-web/4269600-20261212-presidentielle-2027-etude-revele-comment-david-lisnard-explose-reseaux-sociaux"
+    }
+  ],
+  "schema_version": "1.0"
+}
