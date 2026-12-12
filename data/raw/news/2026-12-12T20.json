@@ -1,0 +1,127 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T20:18:11Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-12T20:07:02Z",
+      "title": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
+      "url": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T20:09:12Z",
+      "title": "\"David Lisnard, c'est un cadeau pour nous. Il est caricaturalement libéral, une caricature de bout de course du capitalisme occidental\", déclare Jean-Luc Mélenchon, candidat LFI à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-c-est-un-cadeau-pour-nous-il-est-caricaturalement-liberal-une-caricature-de-bout-de-course-du-capitalisme-occidental-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612120373.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T19:40:39Z",
+      "title": "Présidentielle 2027: le nouveau sondage Elabe pour BFMTV et La Tribune Dimanche",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-nouveau-sondage-elabe-pour-bfmtv-et-la-tribune-dimanche_VN-202612120368.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T19:40:24Z",
+      "title": "Sondage Elabe/BFMTV/La Tribune Dimanche: David Lisnard continue sa progression et rivalise avec Jean-Luc Mélenchon pour la deuxième place",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-la-tribune-dimanche-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon-pour-la-deuxieme-place_VN-202612120367.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
