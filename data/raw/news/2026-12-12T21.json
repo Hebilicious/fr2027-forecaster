@@ -1,0 +1,166 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T21:18:54Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-12T21:04:45Z",
+      "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html"
+    },
+    {
+      "candidate_ids": [
+        "polony"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-12T20:22:16Z",
+      "title": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
+      "url": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-12T20:18:26Z",
+      "title": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
+      "url": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T21:07:38Z",
+      "title": "Sondage Elabe/BFMTV: David Lisnard en mesure de rivaliser avec Marine Le Pen au second tour de la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-david-lisnard-en-mesure-de-rivaliser-avec-marine-le-pen-au-second-tour-de-la-presidentielle_VN-202612120385.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T20:58:09Z",
+      "title": "Sondage Elabe/BFMTV: David Lisnard qualifié au second tour s’il est le candidat unique de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-david-lisnard-qualifie-au-second-tour-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_VN-202612120384.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Elle a peur »… En Martinique, Jean-Luc Mélenchon moque Marine Le Pen et fait le plein « d’énergie »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-elle-a-peur-en-martinique-jean-luc-melenchon-moque-marine-le-pen-et-fait-le-plein-denergie-12-12-2026-OSGLT4B36REKJANG5NWGQCUNKM.php"
+    },
+    {
+      "candidate_ids": [
+        "polony"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Je veux rebâtir ce qui a été démoli », Natacha Polony, un meeting à Paris pour tenter de faire mentir les sondages",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-veux-rebatir-ce-qui-a-ete-demoli-natacha-polony-un-meeting-a-paris-pour-tenter-de-faire-mentir-les-sondages-12-12-2026-FYIT56ACFJE77IZSTMTZMBWYFE.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : Marine Le Pen toujours en tête, David Lisnard concurrence Jean-Luc Mélenchon",
+      "url": "https://www.leparisien.fr/politique/sondage-presidentielle-2027-marine-le-pen-toujours-en-tete-david-lisnard-concurrence-jean-luc-melenchon-12-12-2026-C3OBWIRIIFD6ZC2GKHNXEUB7RU.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
