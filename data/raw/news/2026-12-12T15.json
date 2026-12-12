@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-12T15:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-12T14:56:44Z",
+      "title": "En déplacement à Mayotte, Marine Le Pen juge nécessaire « d’élever la voix à l’égard des Comores » pour lutter contre l’immigration clandestine",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/en-deplacement-a-mayotte-marine-le-pen-juge-necessaire-d-elever-la-voix-a-l-egard-des-comores-pour-lutter-contre-l-immigration-clandestine_6821153_823449.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T15:15:00Z",
+      "title": "À Mayotte, Marine Le Pen appelle à \"élever la voix à l'égard des Comores\" sur la question de l'immigration",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/a-mayotte-marine-le-pen-appelle-a-elever-la-voix-a-l-egard-des-comores-sur-la-question-de-l-immigration_AD-202612120271.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-12T15:13:21Z",
+      "title": "Mayotte : \"Nous appelons l'ensemble des candidats à la présidence à venir sur notre territoire pour se rendre compte de la situation\", lance Ambdilwahedou Soumaila Maire (LR) de Mayotte",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mayotte-nous-appelons-l-ensemble-des-candidats-a-la-presidence-a-venir-sur-notre-territoire-pour-se-rendre-compte-de-la-situation-lance-ambdilwahedou-soumaila-maire-lr-de-mayotte_VN-202612120272.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : retraite à 65 ans, fonctionnaires, Sécurité sociale… Que propose vraiment David Lisnard ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraite-a-65-ans-fonctionnaires-securite-sociale-que-propose-vraiment-david-lisnard-12-12-2026-ZHA722253NGCJC6TMKYBMWYVFI.php"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-12T14:36:00Z",
+      "title": "Présidentielle 2027 : « Un nouveau Macron… » Jordan Bardella s’en prend David Lisnard",
+      "url": "https://www.20minutes.fr/politique/4269584-20261212-presidentielle-2027-nouveau-macron-jordan-bardella-prend-david-lisnard"
+    }
+  ],
+  "schema_version": "1.0"
+}
