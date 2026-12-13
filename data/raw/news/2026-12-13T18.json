@@ -1,0 +1,203 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T18:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-13T18:06:57Z",
+      "title": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les Ecologistes espèrent ne pas être dilués dans la campagne de LFI",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-13T17:33:55Z",
+      "title": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre écologistes et LFI... retrouvez les dernières informations de la campagne",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T18:00:00Z",
+      "title": "Grâce au RN, Sébastien Lecornu va échapper à la censure malgré un budget qui ne satisfait personne",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/grace-au-rn-sebastien-lecornu-va-echapper-a-la-censure-malgre-un-budget-qui-ne-satisfait-personne-20261213"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T17:49:31Z",
+      "title": "«On ne joue pas dans la même cour» : à la Martinique, Jean-Luc Mélenchon trace sa route entre Marine Le Pen et David Lisnard",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/on-ne-joue-pas-dans-la-meme-cour-a-la-martinique-jean-luc-melenchon-trace-sa-route-entre-marine-le-pen-et-david-lisnard-20261213"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-13T18:07:55Z",
+      "title": "Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-13T17:55:29Z",
+      "title": "REPORTAGE. \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+      "url": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T17:43:21Z",
+      "title": "Travail, immigration, référendums... Pour son premier grand meeting, David Lisnard veut replacer le \"bon sens\" au coeur du pays",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T17:28:48Z",
+      "title": "Présidentielle: \"Peut-être que la bonne nouvelle de ce scrutin, ce serait un second tour Raphaël Glucksmann et David Lisnard\", assure Yannick Jadot, soutien de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-peut-etre-que-la-bonne-nouvelle-de-ce-scrutin-ce-serait-un-second-tour-raphael-glucksmann-et-david-lisnard-assure-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130372.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T17:27:43Z",
+      "title": "Meeting de David Lisnard: \"C'est un mélange de Javier Milei et sa tronçonneuse et de Donald Trump\", réagit Yannick Jadot, soutien de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-de-david-lisnard-c-est-un-melange-de-javier-milei-et-sa-tronconneuse-et-de-donald-trump-reagit-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130371.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T17:19:31Z",
+      "title": "Meeting de David Lisnard : \"C'est les vieux réacs qui sont de retour\", réagit Sophie Taillé-Polian, député Générations-Debout",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-de-david-lisnard-c-est-les-vieux-reacs-qui-sont-de-retour-reagit-sophie-taille-polian-depute-generations-debout_VN-202612130369.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T17:10:42Z",
+      "title": "Le premier meeting de David Lisnard, candidat Nouvelle Énergie à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-premier-meeting-de-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130376.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : à Mayotte, Marine Le Pen déroule sa campagne, comme si de rien n’était",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-mayotte-marine-le-pen-deroule-sa-campagne-comme-si-de-rien-netait-13-12-2026-6NOLUNHAHNHVTNWLEJH3JBY6G4.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
