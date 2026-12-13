@@ -1,0 +1,174 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T06:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-13T06:00:00Z",
+      "title": "«Vous êtes des apprentis résistants» : nous avons suivi la formation en ligne de Thomas Guénolé pour lutter contre le RN «en cas de victoire» en 2027",
+      "url": "https://www.lefigaro.fr/politique/vous-etes-des-apprentis-resistants-nous-avons-suivi-la-formation-en-ligne-de-thomas-guenole-pour-lutter-contre-le-rn-en-cas-de-victoire-en-2027-20261213"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-13T06:02:42Z",
+      "title": "VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T06:03:24Z",
+      "title": "Présidentielle 2027: 10.000 personnes attendues à Lyon pour le lancement de la campagne de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-10-000-personnes-attendues-a-lyon-pour-le-lancement-de-la-campagne-de-david-lisnard_VN-202612130096.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T05:55:30Z",
+      "title": "L'ÉDITO POLITIQUE - Présidentielle 2027: David Lisnard attendu à Lyon pour son premier grand meeting de campagne",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-grand-meeting-de-campagne_VN-202612130089.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T05:40:50Z",
+      "title": "DIRECT. Présidentielle 2027: David Lisnard attendu à Lyon pour son premier meeting, le résultat du vote des Écologistes sur l'accord avec LFI attendu dans la matinée",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T05:29:54Z",
+      "title": "Présidentielle: Marine Tondelier estime que Jean-Luc Mélenchon \"ne pourra pas s'exonérer\" de \"mots très forts\" sur l'antisémitisme",
+      "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-marine-tondelier-estime-que-jean-luc-melenchon-ne-pourra-pas-s-exonerer-de-mots-tres-forts-sur-l-antisemitisme_AD-202612130075.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
+      "url": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "David Lisnard, le trouble-fête",
+      "url": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
