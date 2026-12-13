@@ -1,0 +1,154 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T07:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-13T06:45:00Z",
+      "title": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
+      "url": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T06:30:00Z",
+      "title": "Suppression de la carte scolaire et instauration du chèque éducation : les propositions éducatives de David Lisnard bousculent les équilibres",
+      "url": "https://www.lefigaro.fr/actualite-france/suppression-de-la-carte-scolaire-et-instauration-du-cheque-education-les-propositions-educatives-de-david-lisnard-bousculent-les-equilibres-20261213"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-13T06:58:01Z",
+      "title": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T07:08:58Z",
+      "title": "Sondage Elabe/BFMTV. Présidentielle 2027: Marine Le Pen toujours donnée largement en tête des intentions de vote au premier tour",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-presidentielle-2027-marine-le-pen-toujours-donnee-largement-en-tete-des-intentions-de-vote-au-premier-tour_VN-202612130125.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T06:53:00Z",
+      "title": "\"Nos propositions sont excellentes, mais on doit savoir rassurer\": David Lisnard joue très gros pour son tout premier grand meeting de campagne",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/nos-propositions-sont-excellentes-mais-on-doit-savoir-rassurer-david-lisnard-joue-tres-gros-pour-son-tout-premier-grand-meeting-de-campagne_AV-202612130041.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : premier meeting de David Lisnard, Jean-Luc Mélenchon en Martinique",
+      "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-13T06:47:35Z",
+      "title": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
+      "url": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique"
+    }
+  ],
+  "schema_version": "1.0"
+}
