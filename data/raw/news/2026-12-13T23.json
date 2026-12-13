@@ -1,0 +1,131 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T23:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T22:46:44Z",
+      "title": "Premier meeting de David Lisnard: \"C'est étonnant qu'il pose une vision d'extrême droite sur la question de la migration\", détaille Flora Ghebali, essayiste et militante écologiste",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-c-est-etonnant-qu-il-pose-une-vision-d-extreme-droite-sur-la-question-de-la-migration-detaille-flora-ghebali-essayiste-et-militante-ecologiste_VN-202612130476.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T22:31:15Z",
+      "title": "Premier meeting de David Lisnard: \"Sur le contrat unique, il n'a rien inventé\", explique Cyrielle Chatelain, présidente du groupe Écologiste et Social à l'Assemblée nationale",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-sur-le-contrat-unique-il-n-a-rien-invente-explique-cyrielle-chatelain-presidente-du-groupe-ecologiste-et-social-a-l-assemblee-nationale_VN-202612130468.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T22:30:20Z",
+      "title": "Premier meeting de David Lisnard dans les sondages: \"Sur la sécurité, les vaches sont maigres, on a aucune information\", observe Matthieu Valet, porte-parole du RN",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-dans-les-sondages-sur-la-securite-les-vaches-sont-maigres-on-a-aucune-information-observe-matthieu-valet-porte-parole-du-rn_VN-202612130466.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T22:29:02Z",
+      "title": "Premier meeting de David Lisnard: \"Tout ça est quand même très flou\", observe Prisca Thévenot, soutien de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-tout-ca-est-quand-meme-tres-flou-observe-prisca-thevenot-soutien-de-gabriel-attal_VN-202612130467.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
