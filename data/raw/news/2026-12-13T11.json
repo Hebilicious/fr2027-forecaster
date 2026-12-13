@@ -1,0 +1,144 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T11:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-13T11:00:02Z",
+      "title": "\"Nous ne serons pas la droite la plus bête du monde\" dit Othman Nasrou, secrétaire général des Républicains",
+      "url": "https://www.franceinfo.fr/politique/bruno-retailleau/nous-ne-serons-pas-la-droite-la-plus-bete-du-monde-dit-othman-nasrou-secretaire-general-des-republicains_8327565.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T10:49:39Z",
+      "title": "Coalition avec LFI: \"À chaque fois qu'il y aura un écart de LFI, nous le dénoncerons\", assure la porte-parole des Écologistes",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-avec-lfi-a-chaque-fois-qu-il-y-aura-un-ecart-de-lfi-nous-le-denoncerons-assure-la-porte-parole-des-ecologistes_VN-202612130204.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T10:23:51Z",
+      "title": "\"Ce n'est pas du tout une privatisation de l'école\" que souhaite David Lisnard: un de ses porte-paroles s'exprime avant le meeting du candidat Nouvelle Énergie",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ce-n-est-pas-du-tout-une-privatisation-de-l-ecole-que-souhaite-david-lisnard-un-de-ses-porte-paroles-s-exprime-avant-le-meeting-du-candidat-nouvelle-energie_VN-202612130198.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : les militants Écologistes approuvent l’accord avec LFI à 67 %, Marine Tondelier se retire de la course à l’Élysée",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-militants-ecologistes-approuvent-laccord-avec-lfi-a-67-marine-tondelier-se-retire-de-la-course-a-lelysee-13-12-2026-M6GVFKSR4JBVDE2PICZEM5MGRE.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Budget : Marine Le Pen affirme avoir obtenu des « avancées » avec la non-censure du RN",
+      "url": "https://www.leparisien.fr/politique/budget-marine-le-pen-affirme-avoir-obtenu-des-avancees-avec-la-non-censure-du-rn-13-12-2026-M5WISGUWS5DH7NLHTGKLHRTFTM.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-13T10:21:14Z",
+      "title": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+      "url": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon"
+    }
+  ],
+  "schema_version": "1.0"
+}
