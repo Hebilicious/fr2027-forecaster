@@ -1,0 +1,170 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T19:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T19:05:48Z",
+      "title": "Présidentielle 2027 : Jadot dénonce le « naufrage politique et moral » de Tondelier, qu’il accuse de faire de l’antisémitisme un « point de détail »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jadot-denonce-le-naufrage-politique-et-moral-de-tondelier-qu-il-accuse-de-faire-de-l-antisemitisme-un-point-de-detail-20261213"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T18:45:00Z",
+      "title": "Guillaume Tabard : «David Lisnard, le retour de “l’espoir” à droite»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-le-retour-de-l-espoir-a-droite-20261213"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T18:15:49Z",
+      "title": "L’éditorial d’Yves Thréard : «L’ambition de David Lisnard, remettre la France à l’endroit»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/l-editorial-d-yves-threard-l-ambition-de-david-lisnard-remettre-la-france-a-l-endroit-20261213"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-13T18:54:32Z",
+      "title": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
+      "url": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T19:04:27Z",
+      "title": "Coalition Les Écologistes/LFI: Yannick Jadot dénonce un \"naufrage politique, moral\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-yannick-jadot-denonce-un-naufrage-politique-moral_VN-202612130408.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : depuis les Antilles, Jean-Luc Mélenchon veut chasser les mauvais nuages de sa campagne",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-depuis-les-antilles-jean-luc-melenchon-veut-chasser-les-mauvais-nuages-de-sa-campagne-13-12-2026-P3EJCRMFYVGITKOJHK3CZCF5Z4.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-13T18:54:13Z",
+      "title": "Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte",
+      "url": "https://www.20minutes.fr/politique/4269707-20261213-presidentielle-2027-promesse-marine-pen-marine-tondelier-range-veste-verte"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-13T18:44:25Z",
+      "title": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
+      "url": "https://www.20minutes.fr/politique/4269664-20261213-presidentielle-2027-rallume-flamme-lyon-david-lisnard-reussi-demonstration-force"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-13T18:34:27Z",
+      "title": "Présidentielle 2027 : devant 15 000 personnes réunies à Lyon, David Lisnard dénonce « la violence et le néoracisme » de l’extrême gauche et se pose en « candidat du bon sens »",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens"
+    }
+  ],
+  "schema_version": "1.0"
+}
