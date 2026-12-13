@@ -1,0 +1,120 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T21:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T21:04:24Z",
+      "title": "Premier meeting de David Lisnard: \"Tout le discours n'est pas un discours d'apaisement\", analyse Laurence Rossignol, sénatrice et porte-parole de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-tout-le-discours-n-est-pas-un-discours-d-apaisement-analyse-laurence-rossignol-senatrice-et-porte-parole-de-raphael-glucksmann_VN-202612130451.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T21:04:06Z",
+      "title": "Premier meeting de David Lisnard: \"Il y a un succès du moment\", analyse Richard Ramos, député Modem",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-y-a-un-succes-du-moment-analyse-richard-ramos-depute-modem_VN-202612130452.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T21:03:00Z",
+      "title": "Premier meeting de David Lisnard: \"Il reste concentré sur un objectif\", déclare Alexandra Ardisson, soutien du candidat Nouvelle Énergie à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-reste-concentre-sur-un-objectif-declare-alexandra-ardisson-soutien-du-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130450.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
