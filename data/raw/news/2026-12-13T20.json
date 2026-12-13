@@ -1,0 +1,159 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-13T20:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T19:19:05Z",
+      "title": "Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-13T19:15:09Z",
+      "title": "«Jean-Luc Mélenchon est persuadé que nous sommes des traîtres» : la délicate équation des députés purgés de La France insoumise",
+      "url": "https://www.lefigaro.fr/politique/jean-luc-melenchon-est-persuade-que-nous-sommes-des-traitres-la-delicate-equation-des-deputes-purges-de-la-france-insoumise-20261213"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-13T19:18:53Z",
+      "title": "A Lyon, Lisnard réussit sa démonstration de force et chasse à droite toute",
+      "url": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-13T19:47:27Z",
+      "title": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
+      "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "villepin"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T19:39:57Z",
+      "title": "\"Ça ne correspond pas à ce que les Français souhaitent\": pour Dominique de Villepin, \"le phénomène David Lisnard\" est \"un malentendu\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/ca-ne-correspond-pas-a-ce-que-les-francais-souhaitent-pour-dominique-de-villepin-le-phenomene-david-lisnard-est-un-malentendu_AD-202612130425.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-13T19:22:24Z",
+      "title": "Présidentielle: Yannick Jadot dénonce \"une forme de naufrage politique, moral, de Marine Tondelier\" après le ralliement des Écologistes à LFI",
+      "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-yannick-jadot-denonce-une-forme-de-naufrage-politique-moral-de-marine-tondelier-apres-le-ralliement-des-ecologistes-a-lfi_AV-202612130417.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Après ce meeting, une décrue brutale de David Lisnard semble impossible », l’analyse de Roland Cayrol",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-ce-meeting-une-decrue-brutale-de-david-lisnard-semble-impossible-lanalyse-de-roland-cayrol-13-12-2026-QVSJ2P3C2RBIBBNSOK5DG6SN7U.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : à Lyon, la démonstration de force brouillonne de David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-lyon-la-demonstration-de-force-brouillonne-de-david-lisnard-13-12-2026-2KDI2C5GWFE6HH6DH7GFFKP5WY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
