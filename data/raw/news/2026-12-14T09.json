@@ -1,0 +1,141 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T09:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-14T09:09:31Z",
+      "title": "Des applaudissements pour Quentin Deranque, pas un mot sur l’attentat de Trappes : Lisnard choisit ses victimes",
+      "url": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/"
+    },
+    {
+      "candidate_ids": [
+        "batho"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T09:02:20Z",
+      "title": "Climat: \"On peut faire comme si tout ce qu'on a vécu cet été ça n'existait pas, si, malheureusement ça existe, et ça va se reproduire\", alerte Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-climat-on-peut-faire-comme-si-tout-ce-qu-on-a-vecu-cet-ete-ca-n-existait-pas-si-malheureusement-ca-existe-et-ca-va-se-reproduire-alerte-delphine-batho-candidate-generation-ecologie-a-l-election-presidentielle_VN-202612140329.html"
+    },
+    {
+      "candidate_ids": [
+        "batho"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T08:59:34Z",
+      "title": "Parrainages: \"Ça avance bien sur la collecte des signatures\", détaille Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-parrainages-ca-avance-bien-sur-la-collecte-des-signatures-detaille-delphine-batho-candidate-generation-ecologie-a-l-election-presidentielle_VN-202612140327.html"
+    },
+    {
+      "candidate_ids": [
+        "batho"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T08:58:07Z",
+      "title": "LFI/Écologistes: \"C'est un accord révoltant\", estime Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-lfi-ecologistes-c-est-un-accord-revoltant-estime-delphine-batho-candidate-generation-ecologie-a-l-election-presidentielle_VN-202612140323.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T08:34:17Z",
+      "title": "Présidentielle: Jean-Luc Mélenchon répond aux propositions de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-repond-aux-propositions-de-david-lisnard_VN-202612140307.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-14T06:59:18Z",
+      "title": "Toute l’info en 2 minutes : Un G20 chez Trump, gros meeting de Lisnard et bataille du budget",
+      "url": "https://www.20minutes.fr/societe/4269891-20261214-toute-info-2-minutes-g20-chez-trump-gros-meeting-lisnard-bataille-budget"
+    }
+  ],
+  "schema_version": "1.0"
+}
