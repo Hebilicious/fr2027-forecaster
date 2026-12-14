@@ -1,0 +1,135 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T14:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-14T13:34:56Z",
+      "title": "EN DIRECT, présidentielle 2027 | Antisémitisme : « Il n’y a plus le droit à l’erreur », lance Marine Tondelier à Jean-Luc Mélenchon",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-sebastien-lecornu-declenche-un-nouveau-49-3-sur-la-partie-depenses-du-budget-de-l-etat_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-14T13:58:53Z",
+      "title": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
+      "url": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T14:12:51Z",
+      "title": "\"Il n'y a plus le droit à l'erreur\": Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts, justes et sincères\" contre l'antisémitisme",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes-et-sinceres-contre-l-antisemitisme_AD-202612140552.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T13:43:53Z",
+      "title": "2027: Marine Tondelier fait campagne pour Jean-Luc Mélenchon, \"pour l'écologie et pour l'union\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-2027-marine-tondelier-fait-campagne-pour-jean-luc-melenchon-pour-l-ecologie-et-pour-l-union_VN-202612140531.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T13:32:40Z",
+      "title": "Présidentielle 2027: après son grand meeting à Eurexpo, David Lisnard en dédicace près de Lyon",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-apres-son-grand-meeting-a-eurexpo-david-lisnard-en-dedicace-pres-de-lyon_VN-202612140518.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
