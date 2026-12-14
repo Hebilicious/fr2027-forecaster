@@ -1,0 +1,96 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T05:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "faure",
+        "melenchon"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-14T05:00:10Z",
+      "title": "Trotskiste fervent, défenseur ardent des droits des travailleurs, toujours engagé en politique, Gérard Filoche s’est éteint à l’âge de 80 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/trotskiste-fervent-defenseur-ardent-des-droits-des-travailleurs-toujours-engage-en-politique-gerard-filoche-s-est-eteint-a-l-age-de-80-ans_6821510_3382.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
