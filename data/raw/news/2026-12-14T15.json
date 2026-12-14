@@ -1,0 +1,142 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T15:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-14T14:46:25Z",
+      "title": "Édouard Philippe : « En lisant la mort de Cyrano, je pleure à chaque fois »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/edouard-philippe-en-lisant-la-mort-de-cyrano-je-pleure-a-chaque-fois-20261214"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T14:28:50Z",
+      "title": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+      "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/david-lisnard-gagne-en-popularite-grace-aux-reseaux-sociaux_8328903.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T14:52:24Z",
+      "title": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T14:23:30Z",
+      "title": "Présidentielle 2027: après Mayotte, Marine Le Pen arrive à La Réunion",
+      "url": "https://www.bfmtv.com/politique/front-national/video-presidentielle-2027-apres-mayotte-marine-le-pen-arrive-a-la-reunion_VN-202612140558.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T14:21:48Z",
+      "title": "Présidentielle 2027: bain de foule de David Lisnard avec quelques dizaines de sympathisants à la sortie de sa séance de dédicaces près de Lyon",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-bain-de-foule-de-david-lisnard-avec-quelques-dizaines-de-sympathisants-a-la-sortie-de-sa-seance-de-dedicaces-pres-de-lyon_VN-202612140556.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-14T14:22:39Z",
+      "title": "Présidentielle 2027 en France : la bataille des candidats en Outre-Mer",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-en-france-la-bataille-des-candidats-en-outre-mer"
+    }
+  ],
+  "schema_version": "1.0"
+}
