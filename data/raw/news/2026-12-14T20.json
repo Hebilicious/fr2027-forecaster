@@ -1,0 +1,126 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T20:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T19:37:19Z",
+      "title": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
+      "url": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:00:56Z",
+      "title": "Alliance avec LFI: \"Marine Tondelier a enterré l'âme des écologistes\", estime Karim Bouamrane, maire PS de Saint-Ouen, soutien de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-alliance-avec-lfi-marine-tondelier-a-enterre-l-ame-des-ecologistes-estime-karim-bouamrane-maire-ps-de-saint-ouen-soutien-de-raphael-glucksmann_VN-202612140824.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Cet homme a décidé de tout détruire autour de lui », Jean-Luc Mélenchon intensifie l’offensive sur David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cet-homme-a-decide-de-tout-detruire-autour-de-lui-jean-luc-melenchon-intensifie-loffensive-sur-david-lisnard-14-12-2026-ECFOTHH6QBGHHO4HP77HULL4X4.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-14T19:58:11Z",
+      "title": "David Lisnard, le trouble-fête ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte"
+    }
+  ],
+  "schema_version": "1.0"
+}
