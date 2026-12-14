@@ -1,0 +1,146 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T22:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T20:41:48Z",
+      "title": "\"David Lisnard n'est pas d'extrême droite\" : Rémi Godeau, directeur de la rédaction de L'Opinion",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-n-est-pas-d-extreme-droite-remi-godeau-directeur-de-la-redaction-de-l-opinion_8329365.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-14T21:24:06Z",
+      "title": "Au coude-à-coude dans les sondages, David Lisnard et Jean-Luc Mélenchon se livrent un duel à distance",
+      "url": "https://www.franceinfo.fr/elections/au-coude-a-coude-dans-les-sondages-david-lisnard-et-jean-luc-melenchon-se-livrent-un-duel-a-distance_8329392.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:58:49Z",
+      "title": "Hausse de la CSG, durcissement des ALD, accidents du travail: le détail du budget du gouvernement",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-hausse-de-la-csg-durcissement-des-ald-accidents-du-travail-le-detail-du-budget-du-gouvernement_VN-202612140914.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:55:34Z",
+      "title": "Budget: \"Ça va nous coûter cher la stabilité du gouvernement\", explique Olga Givernet, députée Renaissance",
+      "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-ca-va-nous-couter-cher-la-stabilite-du-gouvernement-explique-olga-givernet-deputee-renaissance_VN-202612140912.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:20:22Z",
+      "title": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-fabien-roussel-candidat-pcf-a-la-presidentielle-de-2027_VN-202612140897.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Je l’ai découvert sur les images » : Fabien Roussel réagit à la présence de son fils au comité anti-RN à Mayotte",
+      "url": "https://www.leparisien.fr/politique/je-lai-decouvert-sur-les-images-fabien-roussel-reagit-a-la-presence-de-son-fils-au-comite-anti-rn-a-mayotte-14-12-2026-G5AQCOCJKRDTZAZSVNVVQ565EI.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
