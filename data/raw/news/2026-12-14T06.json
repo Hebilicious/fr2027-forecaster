@@ -1,0 +1,153 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T06:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-14T05:20:05Z",
+      "title": "Présidentielle 2027 : à Mayotte, Marine Le Pen répète ses fondamentaux sur l’immigration et la sécurité en terrain conquis",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-14T06:18:20Z",
+      "title": "DIRECT. Présidentielle : en meeting en Martinique, Jean-Luc Mélenchon accuse David Lisnard de \"vouloir saccager la sécurité sociale\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T05:59:13Z",
+      "title": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - Présidentielle: la malédiction des sondages d'automne",
+      "url": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-presidentielle-la-malediction-des-sondages-d-automne_VN-202612140107.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T05:58:27Z",
+      "title": "Lors de son meeting, Jean-Luc Mélenchon, candidat LFI à la présidentielle, a répondu aux propositions de David Lisnard, candidat Nouvelle Énergie",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-lors-de-son-meeting-jean-luc-melenchon-candidat-de-lfi-a-la-presidentielle-a-repondu-aux-critiques-de-david-lisnard-candidat-de-nouvelle-energie_VN-202612140104.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T05:22:29Z",
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon adresse un \"0/20\" à David Lisnard, accusé de vouloir \"tout détruire autour de lui\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-adresse-un-0-20-a-david-lisnard-accuse-de-vouloir-tout-detruire-autour-de-lui_AD-202612140060.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T05:17:41Z",
+      "title": "David Lisnard a tenu ce dimanche son premier grand meeting de campagne à Lyon",
+      "url": "https://www.bfmtv.com/politique/video-david-lisnard-a-tenu-ce-dimanche-son-premier-grand-meeting-de-campagne-a-lyon_VN-202612140058.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : Lecornu affronte quatre motions de censure, Mélenchon et Le Pen toujours en déplacement",
+      "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
