@@ -1,0 +1,180 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T18:18:28Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-14T17:36:52Z",
+      "title": "EN DIRECT, présidentielle 2027 : Gabriel Attal prend acte que la primaire n’aura « pas lieu » et maintient sa candidature",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-14T17:26:17Z",
+      "title": "«Intrus», «joker», «ouragan politique» : la presse internationale s’étonne de «l’ascension fulgurante» de David Lisnard",
+      "url": "https://www.lefigaro.fr/politique/intrus-joker-ouragan-politique-la-presse-internationale-s-etonne-de-l-ascension-fulgurante-de-david-lisnard-20261214"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-14T17:32:02Z",
+      "title": "Gabriel Attal à l’heure du choix : « J’ai toutes les raisons de me battre jusqu’au bout pour notre projet »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T17:57:47Z",
+      "title": "Présidentielle 2027: Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et entend \"maintenir\" sa candidature",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-de-la-droite-et-du-centre-n-aura-pas-lieu-et-entend-maintenir-sa-candidature_AD-202612140730.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T17:57:41Z",
+      "title": "\"Le 20.27\" - Marine Le Pen à La Réunion pour en découdre avec ses opposants à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/front-national/video-le-20-27-marine-le-pen-a-la-reunion-pour-en-decoudre-avec-ses-opposants-a-l-election-presidentielle_VN-202612140732.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T17:35:33Z",
+      "title": "De Jean-Luc Mélenchon à Marine Le Pen en passant par Édouard Philippe: face à la percée de David Lisnard dans les sondages, ses adversaires cherchent la parade",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/de-jean-luc-melenchon-a-marine-le-pen-en-passant-par-edouard-philippe-face-a-la-percee-de-david-lisnard-dans-les-sondages-ses-adversaires-cherchent-la-parade_AN-202612140713.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : à quoi pourrait ressembler le « contrat de travail unique » que David Lisnard souhaite mettre en place ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-quoi-pourrait-ressembler-le-contrat-de-travail-unique-que-david-lisnard-souhaite-mettre-en-place-14-12-2026-KRRKFPAI5JA4ZESSLZD6QFEEMA.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-14T17:45:57Z",
+      "title": "David Lisnard et le discours du « bon sens » : « Ça active un imaginaire anti-élites, anti-système et anti-idéologies »",
+      "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-14T17:18:05Z",
+      "title": "70 élus quittent EELV pour rejoindre Yannick Jadot : « Une mise en scène politique du micro parti satellite de Glucksmann », selon le sénateur Thomas Dossus",
+      "url": "https://www.publicsenat.fr/actualites/politique/70-elus-quittent-eelv-pour-rejoindre-yannick-jadot-une-mise-en-scene-politique-du-micro-parti-satellite-de-glucksmann-selon-le-senateur-thomas-dossus"
+    }
+  ],
+  "schema_version": "1.0"
+}
