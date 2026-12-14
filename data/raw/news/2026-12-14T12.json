@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T12:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T12:07:36Z",
+      "title": "Mélenchon/Lisnard : le duel est lancé",
+      "url": "https://www.franceinfo.fr/politique/melenchon/melenchon-lisnard-le-duel-est-lance_8328729.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T11:38:34Z",
+      "title": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
+      "url": "https://www.franceinfo.fr/elections/david-lisnard-veut-reduire-la-depense-publique-de-200-mds-d-euros-an-gabirel-zucman-professeur-d-economie-a-l-ens_8328687.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-14T11:36:58Z",
+      "title": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+      "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-14T11:47:31Z",
+      "title": "Présidentielle 2027 : « Trop de bureaucratie », « pas un politicard »… Pourquoi vont-ils voter David Lisnard ?",
+      "url": "https://www.20minutes.fr/politique/4269912-20261214-presidentielle-2027-trop-bureaucratie-politicard-pourquoi-vont-voter-david-lisnard"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-14T11:48:10Z",
+      "title": "Présidentielle 2027 : le candidat de droite libérale David Lisnard, cible LFI",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-14T11:32:21Z",
+      "title": "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard",
+      "url": "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard"
+    }
+  ],
+  "schema_version": "1.0"
+}
