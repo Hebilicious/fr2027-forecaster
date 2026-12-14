@@ -1,0 +1,126 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;892b2117&#46;1797232693&#46;4036f8da\n<P>https&#58;&#47;&#47;errors&#4",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;892b2117&#46;1797232693&#46;4036f910\n<P>https&#58;",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T07:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-14T07:00:08Z",
+      "title": "A Mayotte, les étrangers désignés comme la cause de tous les maux, mais indispensables à l’économie",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/14/a-mayotte-les-etrangers-designes-comme-la-cause-de-tous-les-maux-mais-indispensables-a-l-economie_6821526_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-14T06:59:14Z",
+      "title": "«Ces règlements de comptes ont occupé trop de temps» : Jean-Luc Mélenchon, en meeting en Martinique, tout droit sur Lisnard",
+      "url": "https://www.liberation.fr/politique/ces-reglements-de-comptes-ont-occupe-beaucoup-trop-de-temps-jean-luc-melenchon-en-meeting-en-martinique-devant-partisans-et-curieux-20261214_N2PP467FAFDXVN4FPTSSJNZ7SA/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-14T06:53:31Z",
+      "title": "EN DIRECT – Budget 2027 : Sébastien Lecornu face à quatre motions de censure de la gauche ce lundi",
+      "url": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-14T05:04:32Z",
+      "title": "EN DIRECT Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard…",
+      "url": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard"
+    }
+  ],
+  "schema_version": "1.0"
+}
