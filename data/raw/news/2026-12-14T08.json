@@ -1,0 +1,170 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T08:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-14T08:12:02Z",
+      "title": "Anne de Guigné : « Et si c’était la dette qui faisait grimper David Lisnard? »",
+      "url": "https://www.lefigaro.fr/conjoncture/anne-de-guigne-et-si-c-etait-la-dette-qui-faisait-grimper-david-lisnard-et-non-l-inverse-20261214"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T07:39:05Z",
+      "title": "David Lisnard veut remplacer le CDI et le CDD par un contrat de travail unique",
+      "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/david-lisnard-veut-remplacer-le-cdi-et-le-cdd-par-un-contrat-de-travail-unique_8306280.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T07:30:36Z",
+      "title": "\"Cet homme a décidé de tout détruire autour de lui\" : en meeting en Martinique, Jean-Luc Mélenchon cible David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T07:10:02Z",
+      "title": "EDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8306283.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-14T08:02:42Z",
+      "title": "Les Écologistes se rallient à Jean-Luc Mélenchon pour l'élection présidentielle de 2027",
+      "url": "https://www.franceinfo.fr/politique/marine-tondelier/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-l-election-presidentielle-de-2027_8328324.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T08:03:40Z",
+      "title": "Présidentielle 2027: Jean-François Copé \"ne sait pas encore dire\" si David Lisnard est un candidat populiste",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-francois-cope-ne-sait-pas-encore-dire-si-david-lisnard-est-un-candidat-populiste_AV-202612140272.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T08:01:15Z",
+      "title": "Jean-François Copé, maire LR de Meaux, assure \"ne pas savoir encore dire\" si David Lisnard est un candidat populiste",
+      "url": "https://www.bfmtv.com/politique/video-jean-francois-cope-maire-lr-de-meaux-assure-ne-pas-savoir-encore-dire-si-david-lisnard-est-un-candidat-populiste_VN-202612140273.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T07:48:38Z",
+      "title": "\"Je veux que notre pays échappe au cauchemar\" d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon, espère Jean-François Copé, maire LR de Meaux",
+      "url": "https://www.bfmtv.com/politique/video-je-veux-que-notre-pays-echappe-au-cauchemar-d-un-second-tour-entre-marine-le-pen-et-jean-luc-melenchon-espere-jean-francois-cope-maire-lr-de-meaux_VN-202612140253.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T07:40:56Z",
+      "title": "\"Tout l'enjeu de David Lisnard et des autres candidats de droite\" est de rendre \"crédible ce qu'ils annoncent\", estime Jean-François Copé, maire de Meaux",
+      "url": "https://www.bfmtv.com/politique/video-tout-l-enjeu-de-david-lisnard-et-des-autres-candidats-de-droite-est-de-rendre-credible-ce-qu-ils-annoncent-estime-jean-francois-cope-maire-de-meaux_VN-202612140243.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
