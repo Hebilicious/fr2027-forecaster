@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T11:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon",
+        "royal"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-14T11:16:36Z",
+      "title": "Quand l’ancienne porte-parole de Ségolène Royal se pointe au meeting de Jean-Luc Mélenchon",
+      "url": "https://www.liberation.fr/politique/quand-lancienne-porte-parole-de-segolene-royal-se-pointe-au-meeting-de-jean-luc-melenchon-20261214_RUPZP4L56BH2FMUNBRQTNV5MKQ/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-14T10:50:31Z",
+      "title": "David Lisnard, le candidat extrême limite",
+      "url": "https://www.liberation.fr/politique/david-lisnard-le-candidat-extreme-limite-20261214_KD7U4NS3EBDPDBEUX57A2VRAVI/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-14T10:35:33Z",
+      "title": "Présidentielle 2027 : Morin, Galzi, Pauget… Quels politiques ont assisté au meeting de David Lisnard à Lyon ?",
+      "url": "https://www.20minutes.fr/politique/4269905-20261214-presidentielle-2027-morin-galzi-pauget-politiques-assiste-meeting-david-lisnard-lyon"
+    }
+  ],
+  "schema_version": "1.0"
+}
