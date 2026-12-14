@@ -1,0 +1,194 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;2278ce17&#46;1797283096&#46;a0226e16\n<P>https&#58;&#47;&#47;errors&#4",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;2278ce17&#46;1797283096&#46;a0226f3f\n<P>https&#58;",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;59721102&#46;1797283098&#46;2ab1d135\n<P>https&#58;&#47;&#47;errors",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-14T21:18:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:14:42Z",
+      "title": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:11:56Z",
+      "title": "\"C'est leur choix\": Fabien Roussel \"respecte\" la décision des Écologistes de se rallier à Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-leur-choix-fabien-roussel-respecte-la-decision-des-ecologistes-de-se-rallier-a-jean-luc-melenchon_AV-202612140867.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:05:24Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle, \"préfère la France du travail\" à \"la France des allocations\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-prefere-la-france-du-travail-a-la-france-des-allocations_VN-202612140862.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T21:03:28Z",
+      "title": "David Lisnard: \"Je crains que cette purge sur les dépenses publiques conduise à une mise en panne de l'économie\", estime Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-je-crains-que-cette-purge-sur-les-depenses-publiques-conduise-a-une-mise-en-panne-de-l-economie-estime-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140861.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:57:31Z",
+      "title": "Premier tour de l'élection présidentielle: \"Ceux qui veulent voter pour Jean-Luc Mélenchon sont déjà partis\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-tour-de-l-election-presidentielle-ceux-qui-veulent-voter-pour-jean-luc-melenchon-sont-deja-partis-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140853.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:53:07Z",
+      "title": "\"Nous condamnons l'antisémitisme, d'où qu'il vienne\", assure Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-condamnons-l-antisemitisme-d-ou-qu-il-vienne-assure-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140848.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:37:50Z",
+      "title": "Élus PCF qui ont rejoint la campagne de LFI: \"C'est leur choix et je le regrette\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-elus-pcf-qui-ont-rejoint-la-campagne-de-lfi-c-est-leur-choix-et-je-le-regrette-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140838.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:31:37Z",
+      "title": "Coalition Les Écologistes / LFI: \"Pour moi, tout ça c'est de la tambouille, mais je respecte le choix des adhérents\", lance Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-pour-moi-tout-ca-c-est-de-la-tambouille-mais-je-respecte-le-choix-des-adherents-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612140835.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:28:23Z",
+      "title": "\"Je préfère la France du travail plutôt que la France des allocations\", lance Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-prefere-la-france-du-travail-plutot-que-la-france-des-allocations-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612140834.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:22:17Z",
+      "title": "\"L'erreur est humaine\": Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/l-erreur-est-humaine-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_AD-202612140833.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T20:17:16Z",
+      "title": "Son fils dans un comité d'accueil anti-Le Pen: \"Il ne m'a même pas prévenu\", raconte Fabien Roussel, candidat du Parti communiste français à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-son-fils-dans-un-comite-d-accueil-anti-le-pen-il-ne-m-a-meme-pas-prevenu-raconte-fabien-roussel-candidat-du-parti-communiste-francais-a-l-election-presidentielle_VN-202612140831.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
