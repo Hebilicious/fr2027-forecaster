@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-14T10:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-14T09:30:02Z",
+      "title": "« Ouvrir la boîte de Pandore de la rémunération des dépôts, c’est remettre en cause le crédit immobilier à taux fixe pour tous »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/14/ouvrir-la-boite-de-pandore-de-la-remuneration-des-depots-c-est-remettre-en-cause-le-credit-immobilier-a-taux-fixe-pour-tous_6821544_3234.html"
+    },
+    {
+      "candidate_ids": [
+        "batho",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T10:05:54Z",
+      "title": "Présidentielle 2027: la candidate Delphine Batho fustige le vote d'un accord \"révoltant\" entre Les Écologistes et la France insoumise",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-delphine-batho-fustige-le-vote-d-un-accord-revoltant-entre-les-ecologistes-et-la-france-insoumise_AV-202612140378.html"
+    },
+    {
+      "candidate_ids": [
+        "batho"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-14T09:23:28Z",
+      "title": "Delphine Batho, candidate Génération Écologie, réagit au ralliement des Écologistes à LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-delphine-batho-candidate-generation-ecologie-reagit-au-ralliement-des-ecologistes-a-lfi_VN-202612140347.html"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-13T18:47:40Z",
+      "title": "À Mayotte, Marine Le Pen multiplie les promesses et met un coup de pression à Macron",
+      "url": "https://www.france24.com/fr/france/20261213-%C3%A0-mayotte-marine-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-%C3%A0-macron"
+    }
+  ],
+  "schema_version": "1.0"
+}
