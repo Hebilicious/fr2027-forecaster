@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T22:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T21:29:22Z",
+      "title": "\"Il ne me viendrait pas à l'idée de m'imposer à un enterrement\": Édouard Philippe réagit à la polémique sur la présence du RN à l'hommage national pour Ginette Kolinka",
+      "url": "https://www.bfmtv.com/politique/video-il-ne-me-viendrait-pas-a-l-idee-de-m-imposer-a-un-enterrement-edouard-philippe-reagit-a-la-polemique-sur-la-presence-du-rn-a-l-hommage-national-pour-ginette-kolinka_VN-202612150911.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Ne perdez plus de temps à me convaincre, je vais voter pour moi » : David Lisnard récompensé pour un tweet",
+      "url": "https://www.leparisien.fr/politique/ne-perdez-plus-de-temps-a-me-convaincre-je-vais-voter-pour-moi-david-lisnard-recompense-pour-un-tweet-15-12-2026-DO4WIHZZGJFGBPY4OWIBXMV5IE.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Je ne renonce pas à mes convictions » : à Lille, Marine Tondelier lance la campagne des écolos pour Jean-Luc Mélenchon",
+      "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-renonce-pas-a-mes-convictions-a-lille-marine-tondelier-lance-la-campagne-des-ecolos-pour-jean-luc-melenchon-15-12-2026-GT2FAYPQWNG65DF4LHRMQKH4YE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

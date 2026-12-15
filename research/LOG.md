@@ -2,6 +2,19 @@
 
 Dated entries for every assumption, parameter change, source added or dropped, and the reason. Newest first within a day.
 
+## 2026-12-15
+
+### Field: 2026-12-13-tondelier-withdraws (via Grok Bot field_change `2026-12-13-tondelier-withdraws`)
+
+Marine Tondelier, national secretary of Les Écologistes, withdrew from the 2027 presidential election on 13 December 2026 after party members approved the coalition agreement with La France insoumise by 67%, rallying to Jean-Luc Mélenchon.
+
+On 13 December 2026 Marine Tondelier announced that Les Écologistes members, voting from 10 to 13 December, had approved the coalition agreement with La France insoumise by 67% of votes cast, with 75% turnout, and said 'Je quitte la course à l'Élysée, mais sûrement pas le débat présidentiel' (franceinfo with AFP; Le Parisien). Status changes from declared to withdrawn. Slot tondelier probability set from 0.55 to 0: a withdrawn candidate stays in the slot at p 0.
+
+- `config/candidates.yaml`: `tondelier` status declared → withdrawn; slot `tondelier` tondelier 0.55 → tondelier 0; `as_of` 2026-12-15.
+- Sources: [Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle](https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html), [Présidentielle 2027 : les militants écologistes approuvent l'accord avec LFI à 67 %, Marine Tondelier se retire de la course à l'Élysée](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-militants-ecologistes-approuvent-laccord-avec-lfi-a-67-marine-tondelier-se-retire-de-la-course-a-lelysee-13-12-2026-M6GVFKSR4JBVDE2PICZEM5MGRE.php).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2026-12-15T21:28Z`); checked and applied by the Live workflow.
+
 ## 2026-12-08
 
 ### Field: 2026-12-01-biaut-declares (via Grok Bot field_change `2026-12-01-biaut-declares`)
