@@ -1,0 +1,181 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;730f3417&#46;1797329898&#46;26c1c3fe\n<P>https&#58;&#47;&#47;errors&#4",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;730f3417&#46;1797329898&#46;26c1c4ea\n<P>https&#58;",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T10:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T09:53:24Z",
+      "title": "EN DIRECT, présidentielle 2027 : David Lisnard veut faire de la « lutte contre l’incivisme » une cause nationale",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-veut-faire-de-la-lutte-contre-l-incivisme-une-cause-nationale_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T09:45:08Z",
+      "title": "Présidentielle 2027 : les départements d’outre-mer méritent mieux qu’un défilé de démagogues",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-les-departements-d-outre-mer-meritent-mieux-qu-un-defile-de-demagogues_6821813_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T10:05:57Z",
+      "title": "«C’est bien écrit» : aperçu à une dédicace de Jordan Bardella, le rappeur Yanns défendu par un Pascal Praud ambiancé",
+      "url": "https://www.liberation.fr/culture/musique/cest-bien-ecrit-apercu-a-une-dedicace-de-jordan-bardella-le-rappeur-yanns-defendu-par-un-pascal-praud-ambiance-20261215_XGYN2OQV6FAZBN5IRINMRSSHEU/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T09:40:31Z",
+      "title": "Face au duel Le Pen-Mélenchon, la mode Lisnard, les boulets macronistes et le doute Glucksmann",
+      "url": "https://www.liberation.fr/politique/face-au-duel-le-pen-melenchon-la-mode-lisnard-les-boulets-macronistes-et-le-doute-glucksmann-20261215_MUEHIIQTWNGHLGP7ZKERPH4DII/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "zemmour"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T09:27:34Z",
+      "title": "David Lisnard défend son porte-parole, qui avait relativisé la responsabilité de Vichy dans la déportation des Juifs",
+      "url": "https://www.liberation.fr/politique/david-lisnard-defend-son-porte-parole-qui-avait-relativise-la-responsabilite-de-vichy-dans-la-deportation-des-juifs-20261215_EW63RECMONGERJUA5Q2CBGBIG4/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T09:54:25Z",
+      "title": "Alain Madelin, ancien ministre de l'Économie, loue la capacité de David Lisnard à \"bousculer des choses que l'on croyait figées\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-alain-madelin-ancien-ministre-de-l-economie-loue-la-capacite-de-david-lisnard-a-bousculer-des-choses-que-l-on-croyait-figees_VN-202612150376.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T09:51:44Z",
+      "title": "\"Nous menons campagne sans avoir à recevoir d'injonction de personne\": Clémence Guetté répond à Marine Tondelier après ses propos sur l'antisémitisme",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/nous-menons-campagne-sans-avoir-a-recevoir-d-injonction-de-personne-clemence-guette-repond-a-marine-tondelier-apres-ses-propos-sur-l-antisemitisme_AD-202612150372.html"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« J’ai fait passer mon ego après mon objectif » : les confidences de Karim Bouamrane, le maire de Saint-Ouen, qui a dit adieu à l’Élysée",
+      "url": "https://www.leparisien.fr/seine-saint-denis-93/jai-fait-passer-mon-ego-apres-mon-objectif-les-confidences-de-karim-bouamrane-le-maire-de-saint-ouen-qui-a-dit-adieu-a-lelysee-15-12-2026-EVJVP7FPUZFM5KD2E2D5TVC7GQ.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-15T09:37:59Z",
+      "title": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
+      "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-15T09:23:40Z",
+      "title": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
+      "url": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle"
+    }
+  ],
+  "schema_version": "1.0"
+}
