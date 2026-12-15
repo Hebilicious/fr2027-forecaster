@@ -1,0 +1,129 @@
+schema_version: "1.0"
+poll_id: elabe-2026-12-11-10430
+firm: elabe
+sponsor: BFMTV / La Tribune Dimanche
+field_start: "2026-12-10"
+field_end: "2026-12-11"
+published_at: "2026-12-12"
+sample_size: 1506
+method: online
+population: likely
+source_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-15T20:31:00Z"
+entry: primary
+notes: >-
+  Entered from Commission notice 10430, figures matching Elabe's report of 12
+  December 2026. Sample of 1,506 adults including 1,420 registered voters; voting
+  intentions count registered voters with a probability of voting of 8 to 10, as a
+  share of expressed votes. Respondents expressing no intention (12% to 16% in the
+  first round, 23% to 31% in the runoffs) are outside the shares. First published on
+  elabe.fr on 12 December 2026 at 20:00. Five first-round configurations and four
+  runoffs against Marine Le Pen; configuration 3 tests François Hollande in place of
+  Raphaël Glucksmann.
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-15T20:25Z
+  skill_version: polls-2
+scenarios:
+- label: >-
+    Configuration 1 - offre la plus large, avec Tondelier, Polony, Riner, Villepin,
+    Attal, Philippe, Retailleau et Lisnard
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 1
+    attal: 3
+    dupont_aignan: 3
+    glucksmann: 11.5
+    le_pen: 30
+    lisnard: 14.5
+    melenchon: 17
+    philippe: 6.5
+    polony: 1.5
+    retailleau: 2.5
+    riner: 1.5
+    roussel: 1.5
+    tondelier: 1.5
+    villepin: 2
+    zemmour: 3
+- label: Configuration 2 - Glucksmann, Philippe et Lisnard
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 1.5
+    dupont_aignan: 3
+    glucksmann: 13
+    le_pen: 31
+    lisnard: 18
+    melenchon: 18.5
+    philippe: 9.5
+    roussel: 2
+    zemmour: 3.5
+- label: >-
+    Configuration 3 - François Hollande à la place de Raphaël Glucksmann, avec
+    Philippe et Lisnard
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 1
+    dupont_aignan: 3
+    hollande: 8
+    le_pen: 32
+    lisnard: 19.5
+    melenchon: 20
+    philippe: 10.5
+    roussel: 3
+    zemmour: 3
+- label: Configuration 4 - David Lisnard seul candidat de la droite et du centre
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 1
+    dupont_aignan: 3.5
+    glucksmann: 17
+    le_pen: 33
+    lisnard: 21
+    melenchon: 19
+    roussel: 2.5
+    zemmour: 3
+- label: Configuration 5 - Édouard Philippe seul candidat de la droite et du centre
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 1
+    dupont_aignan: 3.5
+    glucksmann: 15.5
+    le_pen: 38.5
+    melenchon: 19
+    philippe: 15.5
+    roussel: 3
+    zemmour: 4
+- label: Jean-Luc Mélenchon vs Marine Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 67.5
+    melenchon: 32.5
+- label: Raphaël Glucksmann vs Marine Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    glucksmann: 44
+    le_pen: 56
+- label: Édouard Philippe vs Marine Le Pen
+  round: 2
+  scenario_id: H3
+  shares:
+    le_pen: 56
+    philippe: 44
+- label: David Lisnard vs Marine Le Pen
+  round: 2
+  scenario_id: H4
+  shares:
+    le_pen: 49.5
+    lisnard: 50.5
