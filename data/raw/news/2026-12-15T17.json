@@ -1,0 +1,140 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T17:18:33Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T17:12:48Z",
+      "title": "Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T16:53:42Z",
+      "title": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T16:19:48Z",
+      "title": "\"Question de dignité\", \"exigence claire\", \"indécence crasse\"... : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage à Ginette Kolinka ne passe pas",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T17:10:26Z",
+      "title": "Présidentielle: David Lisnard se mettra en \"réserve\" de la présidence de l'AMF à partir du 15 janvier",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-david-lisnard-se-mettra-en-reserve-de-la-presidence-de-l-amf-a-partir-du-15-janvier_AD-202612150682.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : David Lisnard se mettra en réserve de la présidence de l’Association des maires France le 15 janvier",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-mettra-en-reserve-de-la-presidence-de-lassociation-des-maires-france-le-15-janvier-15-12-2026-H37UMSRP4VHLLLZFRCHDV7KU2Q.php"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Le député Insoumis Raphaël Arnault porte plainte pour diffamation contre Jordan Bardella et Marion Maréchal",
+      "url": "https://www.leparisien.fr/politique/le-depute-insoumis-raphael-arnault-porte-plainte-pour-diffamation-contre-jordan-bardella-et-marion-marechal-15-12-2026-ZIO2GSFD2FBVLIEWMDUZHKQNQY.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
