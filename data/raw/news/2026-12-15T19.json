@@ -1,0 +1,125 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T19:18:24Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "royal"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-15T19:13:50Z",
+      "title": "EN DIRECT, présidentielle 2027 : David Lisnard, Marine Le Pen ou encore Ségolène Royal… Les lauréats du prix de l’humour politique",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T18:45:36Z",
+      "title": "Hommage national à Ginette Kolinka : \"Sur le plan moral, on est heurté\", par la présence du RN, estime Violette Spillebout",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T18:47:05Z",
+      "title": "\"Je comprends qu'il dise ça\": Édouard Philippe revient sur les déclarations de Gabriel Attal, qui a acté l'échec de la primaire du centre et de la droite",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-comprends-qu-il-dise-ca-edouard-philippe-revient-sur-les-declarations-de-gabriel-attal-qui-a-acte-l-echec-de-la-primaire-du-centre-et-de-la-droite_VN-202612150786.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T18:37:58Z",
+      "title": "Hommage national à Ginette Kolinka: \"Dans cette affaire on ne parle pas de madame Kolinka\", fustige Guillaume Lacroix (PRG) à propos de la participation de Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/front-national/video-hommage-national-a-ginette-kolinka-dans-cette-affaire-on-ne-parle-pas-de-madame-kolinka-fustige-guillaume-lacroix-prg-a-propos-de-la-participation-de-marine-le-pen_VN-202612150781.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
