@@ -1,0 +1,207 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T09:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-15T08:47:33Z",
+      "title": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T08:52:25Z",
+      "title": "EN DIRECT – Hommage à Ginette Kolinka : le RN «ne peut être exclu» estime Le Pen, Genevard appelle à «respecter les défunts»",
+      "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T09:07:52Z",
+      "title": "Il n'y a \"ni espoir, ni stratégie\", affirme Sébastien Chenu avant l'examen des questions prioritaires de constitutionnalité dans le pourvoi Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T08:58:15Z",
+      "title": "REPORTAGE. \"On ne peut même pas passer dans la rue\" : en Martinique, Jean-Luc Mélenchon à la rencontre des habitants confrontés aux sargasses",
+      "url": "https://www.franceinfo.fr/france/martinique/reportage-on-ne-peut-meme-pas-passer-dans-la-rue-en-martinique-jean-luc-melenchon-a-la-rencontre-des-habitants-confrontes-aux-sargasses_8329923.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T08:28:56Z",
+      "title": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-code-du-travail-francais-est-il-trop-long-par-rapport-au-suisse-comme-l-affirme-david-lisnard_8307717.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-15T08:38:56Z",
+      "title": "DIRECT. \"On ne va pas attendre janvier pour savoir à quelle date sera la présidentielle\", estime Marine Le Pen avant la réunion sur le calendrier du scrutin",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T09:12:27Z",
+      "title": "La famille de Ginette Kolinka envisage de ne pas se rendre à l'hommage national en raison de la présence du RN, Marine Le Pen juge qu'il ne \"peut pas se faire en excluant une partie de la nation\"",
+      "url": "https://www.bfmtv.com/politique/front-national/la-famille-de-ginette-kolinka-envisage-de-ne-pas-se-rendre-a-l-hommage-national-en-raison-de-la-presence-du-rn-marine-le-pen-juge-qu-il-ne-peut-pas-se-faire-en-excluant-une-partie-de-la-nation_AV-202612150338.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T09:03:55Z",
+      "title": "\"Il aurait été un militant stalinien, j'aurai tenu le même discours\": David Lisnard estime qu'il ne faut pas \"pratiquer l’inversion victimaire\" après la mort de Quentin Deranque",
+      "url": "https://www.bfmtv.com/politique/il-aurait-ete-un-militant-stalinien-j-aurai-tenu-le-meme-discours-david-lisnard-estime-qu-il-ne-faut-pas-pratiquer-l-inversion-victimaire-apres-la-mort-de-quentin-deranque_AN-202612150329.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T08:58:28Z",
+      "title": "Le projet de David Lisnard est \"radical\" pour Marine Le Pen qui estime qu'\"il propose la liberté du renard dans le poulailler\"",
+      "url": "https://www.bfmtv.com/politique/video-le-projet-de-david-lisnard-est-radical-pour-marine-le-pen-qui-estime-qu-il-propose-la-liberte-du-renard-dans-le-poulailler_VN-202612150320.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T08:55:54Z",
+      "title": "Proposition de David Lisnard de privatiser partiellement la Sécurité sociale: Marine Le Pen pointe \"une forme de négation de ce qu'est notre pays\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-proposition-de-david-lisnard-de-privatiser-partiellement-la-securite-sociale-marine-le-pen-pointe-une-forme-de-negation-de-ce-qu-est-notre-pays_VN-202612150316.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T08:53:44Z",
+      "title": "Dates de l'élection présidentielle: \"Quelle que soit la décision qu'ils vont prendre, il faut la prendre\", souligne Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-quelle-que-soit-la-decision-qu-ils-vont-prendre-il-faut-la-prendre-souligne-marine-le-pen_VN-202612150314.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-15T08:56:50Z",
+      "title": "Présidentielle 2027 : LFI n’a pas d'« injonction » à recevoir de Marine Tondelier",
+      "url": "https://www.20minutes.fr/politique/4270129-20261215-presidentielle-2027-lfi-injonction-recevoir-marine-tondelier"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-15T08:33:22Z",
+      "title": "Présidentielle 2027 : « Je l’ai découvert »… Le fils de Roussel dans le comité d’accueil hostile à Le Pen à Mayotte",
+      "url": "https://www.20minutes.fr/politique/4270121-20261215-presidentielle-2027-decouvert-fils-roussel-comite-accueil-hostile-pen-mayotte"
+    }
+  ],
+  "schema_version": "1.0"
+}
