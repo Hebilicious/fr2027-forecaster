@@ -38,7 +38,7 @@ pub fn read_clean(repo: &Repo) -> Result<Signals> {
         }
     }
     if present(grok::CLEAN_FILE) {
-        // A day's support share is the mean over its drops (one every 12 hours) whose two blind
+        // A day's support share is the mean over its drops (one a day; the first windows were 12 hours) whose two blind
         // labelling passes agreed well enough.
         let mut by_day: BTreeMap<(String, String), Vec<f64>> = BTreeMap::new();
         for row in grok::read_clean_rows(repo)? {
