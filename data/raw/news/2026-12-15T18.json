@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T18:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T17:59:11Z",
+      "title": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+      "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe",
+        "royal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T18:06:58Z",
+      "title": "Prix Press Club Humour et Politique 2026: Édouard Philippe, David Lisnard, Ségolène Royal... qui sera le grand élu de la soirée?",
+      "url": "https://www.bfmtv.com/politique/video-prix-press-club-humour-et-politique-2026-edouard-philippe-david-lisnard-segolene-royal-qui-sera-le-grand-elu-de-la-soiree_VN-202612150757.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T17:41:12Z",
+      "title": "\"Jusqu'à présent, il a fui le débat\": Louis Aliot (RN) appelle David Lisnard à \"discuter du fond\"",
+      "url": "https://www.bfmtv.com/politique/sondages/video-jusqu-a-present-il-a-fui-le-debat-louis-aliot-rn-appelle-david-lisnard-a-discuter-du-fond_VN-202612150734.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T17:30:06Z",
+      "title": "David Lisnard: quelles sont ses principales propositions?",
+      "url": "https://www.bfmtv.com/politique/video-david-lisnard-quelles-sont-ses-principales-propositions_VN-202612150714.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-15T17:29:35Z",
+      "title": "David Lisnard ressort le « vieux débat » du contrat de travail unique : une mesure « imprécise » et un diagnostic du marché du travail « peu clair », selon l’économiste Bruno Coquet",
+      "url": "https://www.publicsenat.fr/actualites/economie/david-lisnard-ressort-le-vieux-debat-du-contrat-de-travail-unique-une-mesure-imprecise-et-un-diagnostic-du-marche-du-travail-peu-clai"
+    }
+  ],
+  "schema_version": "1.0"
+}
