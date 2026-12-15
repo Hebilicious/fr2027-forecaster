@@ -79,7 +79,7 @@ The payload contracts are the JSON Schemas in [`schemas/`](../schemas): `grok_dr
 
 | Routine                          | Schedule                      | Sends                                |
 | -------------------------------- | ----------------------------- | ------------------------------------ |
-| 1. X activity                    | 00:20 and 12:20 UTC           | `x_drop`                             |
+| 1. X activity                    | 00:20 UTC                     | `x_drop`                             |
 | 2. New polls                     | 09:30 and 21:30, Europe/Paris | `poll`, `event`                      |
 | 3. Campaign events               | 09:00 and 21:00, Europe/Paris | `event`                              |
 | 4. Poll checks and field changes | 10:30 and 22:30, Europe/Paris | `poll_check`, `poll`, `field_change` |
@@ -141,10 +141,10 @@ Neutral, factual English.
 
 ## Routine 1: X activity
 
-**Schedule:** 00:20 and 12:20 UTC. Skill version `x-activity-3`.
+**Schedule:** 00:20 UTC, once a day. Skill version `x-activity-3`.
 
 ```text
-1. WINDOW: the last full 12 hours, ending at the most recent 00:00 or 12:00 UTC. Its key is
+1. WINDOW: the last full 24 hours, ending at the most recent 00:00 UTC. Its key is
    "<start>/<end>". If the inbox has an x_drop with that key, stop.
 2. RUBRIC: fetch
    https://raw.githubusercontent.com/Hebilicious/fr2027-forecaster/main/docs/x-stance-rubric.md
@@ -163,8 +163,9 @@ Neutral, factual English.
    - Eligible posts: matching the query, in the window, not reposts, not from accounts that look
      automated (posting every few minutes all day, only links or slogans, a handle of random
      digits), at most 2 per author (keep the first 2 drawn).
-   - 100 mentions or more: draw 200 eligible posts at random, spread over the whole 12 hours
-     (split the window into 12 one-hour slices and draw from each in proportion to its posts).
+   - 100 mentions or more: draw 100 eligible posts at random, spread over the whole 24 hours
+     (split the window into 12 equal slices of 2 hours and draw from each in proportion to its
+     posts).
      Never take the top, most relevant or most engaged posts. read_all false.
    - Fewer than 100 mentions: read every eligible post. read_all true.
    - posts_drawn: the posts you drew and read. sample_size: the same number.
@@ -176,7 +177,7 @@ Neutral, factual English.
    neutral + off_topic = N. Write each post's first label to a file under /workspace, keyed by
    a local number (never the post id), and do not reopen that file until step 7 is done.
    - top_topics: up to 5 short topics of the relevant posts, in English.
-7. RELABEL: for each candidate, pick at random 20% of its drawn posts (rounded up). In a separate
+7. RELABEL: for each candidate, pick at random 10% of its drawn posts (rounded up). In a separate
    pass, with the first labels out of view, label those posts again from the rubric and the post
    text alone. Then join the two passes and add up, over every candidate, how many posts got
    each pair (first label, second label): double_labels = {"posts": <posts relabelled>,
@@ -194,9 +195,9 @@ Neutral, factual English.
      "query_method": "Grok Bot native X search, one query per candidate, lang:fr, routine v3",
      "agent": {"name": "Grok Bot fr2027", "skill_version": "x-activity-3", "run_id": RUN_ID},
      "rubric_version": RUBRIC_VERSION,
-     "sampling": {"method": "random_spread", "posts_per_candidate": 200, "read_all_below": 100,
+     "sampling": {"method": "random_spread", "posts_per_candidate": 100, "read_all_below": 100,
                   "max_posts_per_author": 2, "reposts_excluded": true,
-                  "automated_excluded": true, "relabel_share": 0.2},
+                  "automated_excluded": true, "relabel_share": 0.1},
      "double_labels": {"posts": ..., "counts": {...}},
      "candidates": [{"candidate_id": "...", "query": "... lang:fr", "mentions": ...,
                      "mentions_method": "...", "sample_size": ..., "unique_authors": null,
@@ -225,12 +226,15 @@ Cohen's kappa over the four labels (`drop_kappa`), repeated on every row of the 
 intervals and kappa are rounded to four decimals. Drops before `x-activity-3` keep their
 sentiment, and their stance columns are empty.
 
-**Cost:** two runs a day. Each makes one count per candidate (31 in the first drop), then reads
-200 posts for each candidate with at least 100 mentions (18 in the first drop: 3,600 posts) and
-every eligible post of the others (at most about 300), and relabels 20% of what it read (about
-780): about 4,700 labels a run and 9,400 a day, against 500 posts a day for `x-activity-2`.
-Grok Bot's docs warn that frequent routines can use a week's allowance in a day; if it runs low,
-run once a day at 00:20 UTC with a 24-hour window. The pipeline accepts any window length.
+**Cost:** one run a day. Each makes one count per candidate, then reads at most 100 posts for each
+candidate with at least 100 mentions and every eligible post of the others, and relabels 10% of
+what it read. On the data of 15 December (32 candidates, 12-hour window), 100 posts and 10% would
+have been about 2,400 labels, against the 4,200 that 200 posts and 20% took (3,479 posts and 701
+relabels), and against about 500 posts a day for `x-activity-2`. Grok Bot's docs warn that
+frequent routines can use a week's allowance in a day. Earlier drops cover 12 hours, with 200
+posts and 20%; later ones cover 24 hours. The pipeline accepts any window length, and takes
+`posts_per_candidate` and `relabel_share` from each drop. With 10% relabelled, `double_labels`
+holds about 200 posts a drop instead of 700, so `drop_kappa` has a wider margin of error.
 
 ## Routine 2: new polls
 
@@ -457,7 +461,7 @@ These open points come from Grok Bot's documentation as read on 2026-10-09:
   Entering the check from the other primary document (routine 4(a) step 4) reduces this, but
   does not remove it.
 - Whether Grok Bot labels the same post the same way from one run, or one pass, to the next. The
-  stance shares are only as good as that consistency. Routine 1 relabels 20% of its posts blind to
+  stance shares are only as good as that consistency. Routine 1 relabels 10% of its posts blind to
   the first labels, and the pipeline's `drop_kappa` (Cohen's kappa per drop, in
   `data/clean/grok.csv`) measures it: watch it, and revise the rubric, under a new version, if it
   stays low. Both passes come from one agent, so kappa shows inconsistency, not shared bias.

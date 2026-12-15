@@ -2,6 +2,22 @@
 
 Dated entries for every assumption, parameter change, source added or dropped, and the reason. Newest first within a day.
 
+## 2026-12-15
+
+### Routine 1: one 24-hour window a day, 100 posts per candidate, 10% relabelled
+
+Grok Bot's X activity took 66% of the weekly usage in the last 7 days, and the owner ran out. Routine 1 already runs once a day, so half of each day was never sampled. Three parameters change, all inside the contract (`schemas/grok_drop.schema.json` takes them from each drop; the pipeline accepts any window length):
+
+- `window`: the last full 24 hours ending at 00:00 UTC, drawn from 12 equal slices of 2 hours (was 12 hours, 12 slices of 1 hour). The counts are still hourly.
+- `sampling.posts_per_candidate`: 200 → 100. For a share near 0.5 among 100 relevant posts the 95% Wilson interval is about ±10 points, against ±7 at 200; the site pools drops in a range, so it narrows again over several days.
+- `sampling.relabel_share`: 0.2 → 0.1. A drop holds about 200 relabelled posts instead of 700, so `drop_kappa` is noisier; the 0.4 threshold that gates the daily support share and `x_shift` flags is unchanged.
+
+Estimate, not a measurement: on the 15 December data (3,479 posts drawn, 701 relabelled), 100 posts and 10% would have been about 2,400 labels, against 4,200. The first 24-hour window will show the real figure. Earlier drops keep their 12-hour windows; the daily signal is the mean of the drops that end the same UTC day.
+
+Health: the X source is expected daily and is flagged stale after 36 hours (was every 12 hours, 48 hours). The Sources page says "every day" for X; the events collector keeps its 12-hour label, as docs/grok-bot.md still gives routine 3 two runs a day.
+
+Not changed: the rubric (`stance-1`), the exclusions, the 100-mention read-all threshold, the maximum of 2 posts per author, and the weights and config of the model.
+
 ## 2026-12-08
 
 ### Field: 2026-12-01-biaut-declares (via Grok Bot field_change `2026-12-01-biaut-declares`)

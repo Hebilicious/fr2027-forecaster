@@ -297,7 +297,7 @@ fn export_writes_the_site_and_respects_the_blackout() {
         .collect();
     assert_eq!(
         cadences,
-        ["on_publication", "hourly", "hourly", "daily", "daily", "12h", "12h"]
+        ["on_publication", "hourly", "hourly", "daily", "daily", "daily", "12h"]
     );
 
     // Inside a publication blackout nothing is built, and the exit code says so.
