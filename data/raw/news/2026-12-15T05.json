@@ -1,0 +1,120 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T05:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bertrand",
+        "hollande",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T05:05:30Z",
+      "title": "Présidentielle 2027 : « David Lisnard, en développant un discours simpliste mais positif autour de la baisse des normes, bouscule le jeu politique »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-en-developpant-un-discours-simpliste-mais-positif-autour-de-la-baisse-des-normes-bouscule-le-jeu-politique_6821781_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lefigaro-politique",
+      "published_at": "2026-12-15T05:00:00Z",
+      "title": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-15T04:00:00Z",
+      "title": "Sondage : la cote de popularité de David Lisnard continue de progresser, Édouard Philippe fait le chemin inverse",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-cote-de-popularite-de-david-lisnard-continue-de-progresser-edouard-philippe-fait-le-chemin-inverse"
+    }
+  ],
+  "schema_version": "1.0"
+}
