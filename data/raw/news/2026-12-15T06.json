@@ -1,0 +1,128 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T06:18:11Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T05:33:26Z",
+      "title": "Présidentielle 2027 : Gabriel Attal enterre sa primaire et justifie son maintien",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-gabriel-attal-enterre-sa-primaire-et-justifie-son-maintien_6821787_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T06:03:44Z",
+      "title": "DIRECT. Présidentielle 2027: Marine Tondelier estime que Jean-Luc Mélenchon n'a \"plus le droit à l'erreur\" sur l'antisémitisme, le leader insoumis lui répond",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T05:22:41Z",
+      "title": "Des propos d'Étienne Blanc, porte-parole de David Lisnard, sur les décrets du maréchal Pétain concernant les Juifs refont surface",
+      "url": "https://www.bfmtv.com/politique/video-des-propos-d-etienne-blanc-porte-parole-de-david-lisnard-sur-les-decrets-du-marechal-petain-concernant-les-juifs-refont-surface_VN-202612150078.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-15T06:00:00Z",
+      "title": "« À l’EHPAD ! » : « Pourquoi refusez-vous de participer à une primaire ? », Édouard Philippe face aux questions des résidents",
+      "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-pourquoi-refusez-vous-de-participer-a-une-primaire-edouard-philippe-face-aux-questions-des-residents"
+    }
+  ],
+  "schema_version": "1.0"
+}
