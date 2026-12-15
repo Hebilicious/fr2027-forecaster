@@ -1,0 +1,160 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T20:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-15T19:24:36Z",
+      "title": "Présidentielle 2027 : Marine Le Pen assume le choc frontal avec David Lisnard",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T19:48:19Z",
+      "title": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+      "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T20:00:02Z",
+      "title": "\"À gauche, on est nombreuses et nombreux à dire à Mélenchon qu'il n'est pas carré sur l'antisémitisme\" : Caroline De Haas, militante de gauche",
+      "url": "https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T19:26:52Z",
+      "title": "Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T20:09:13Z",
+      "title": "\"Il ne me viendrait pas à l'idée de m'imposer à un enterrement\": Édouard Philippe réagit à la polémique sur la présence du RN à l'hommage national pour Ginette Kolinka",
+      "url": "https://www.bfmtv.com/politique/horizons/il-ne-me-viendrait-pas-a-l-idee-de-m-imposer-a-un-enterrement-edouard-philippe-reagit-a-la-polemique-sur-la-presence-du-rn-a-l-hommage-national-pour-ginette-kolinka_AV-202612150862.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T19:58:47Z",
+      "title": "Édouard Philippe, \"conscient\" d’être \"derrière d’autres candidats\" dans les sondages, affirme qu’il va \"monter le son et accélérer\"",
+      "url": "https://www.bfmtv.com/politique/horizons/edouard-philippe-conscient-d-etre-derriere-d-autres-candidats-dans-les-sondages-affirme-qu-il-va-monter-le-son-et-accelerer_AV-202612150854.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T19:34:40Z",
+      "title": "Mort de Quentin Deranque: \"Rien ne justifie le lynchage\", assure Édouard Philippe, candidat Horizons à l'élection présidentielle, même s'il ne partage \"aucune de ses thèses\"",
+      "url": "https://www.bfmtv.com/politique/horizons/video-mort-de-quentin-deranque-rien-ne-justifie-le-lynchage-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle-meme-s-il-ne-partage-aucune-de-ses-theses_VN-202612150839.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T19:18:33Z",
+      "title": "\"Je ne renonce pas à mes convictions\", assure Marine Tondelier lors d'un meeting LFI à Lille",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-renonce-pas-a-mes-convictions-assure-marine-tondelier-lors-d-un-meeting-lfi-a-lille_VN-202612150824.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
