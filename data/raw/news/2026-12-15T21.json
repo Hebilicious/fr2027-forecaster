@@ -1,0 +1,151 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T21:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T21:06:54Z",
+      "title": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
+      "url": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T21:02:01Z",
+      "title": "Programme de Raphaël Glucksmann: \"C'est une inflexion du macronisme mais pas une rupture avec le macronisme\", estime Sandrine Rousseau (Les Écologistes)",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-programme-de-raphael-glucksmann-c-est-une-inflexion-du-macronisme-mais-pas-une-rupture-avec-le-macronisme-estime-sandrine-rousseau-les-ecologistes_VN-202612150890.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T20:53:51Z",
+      "title": "Présidentielle 2027: en meeting avec LFI à Lille, Marine Tondelier affirme que Jean-Luc Mélenchon \"sera au deuxième tour face à l'extrême droite\"",
+      "url": "https://www.bfmtv.com/politique/extreme-droite/video-presidentielle-2027-en-meeting-avec-lfi-a-lille-marine-tondelier-affirme-que-jean-luc-melenchon-sera-au-deuxieme-tour-face-a-l-extreme-droite_VN-202612150888.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T20:49:05Z",
+      "title": "Article de Mediapart sur les partages sur des comptes de Jean-Luc Mélenchon: \"Il y a une surinterprétation de ce qui s'est passé\", estime Sandrine Rousseau (Les Écologistes)",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-article-de-mediapart-sur-les-partages-sur-des-comptes-de-jean-luc-melenchon-il-y-a-une-surinterpretation-de-ce-qui-s-est-passe-estime-sandrine-rousseau-les-ecologistes_VN-202612150884.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T20:43:09Z",
+      "title": "\"Ne perdez plus de temps à essayer de me convaincre; je vais voter pour moi\": David Lisnard décroche le Grand prix de l'humour politique",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-decroche-le-grand-prix-de-l-humour-politique_VN-202612150881.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T20:37:12Z",
+      "title": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: \"Qui peut imaginer qu'il est très heureux de cette séquence? Personne\", lance Sandrine Rousseau, députée Les Écologistes",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-messages-sur-les-comptes-facebook-de-jean-luc-melenchon-qui-peut-imaginer-qu-il-est-tres-heureux-de-cette-sequence-personne-lance-sandrine-rousseau-deputee-les-ecologistes_VN-202612150877.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "royal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T20:35:09Z",
+      "title": "Raphaël Glucksmann comparé à un \"stagiaire\": Ségolène Royal décroche le prix de la camaraderie",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-raphael-glucksmann-compare-a-un-stagiaire-segolene-royal-decroche-le-prix-de-la-camaraderie_VN-202612150875.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
