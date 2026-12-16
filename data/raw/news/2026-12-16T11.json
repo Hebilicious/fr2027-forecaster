@@ -1,0 +1,144 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T11:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-16T10:42:02Z",
+      "title": "Comment Raphaël Glucksmann prépare déjà sa rentrée",
+      "url": "https://www.liberation.fr/politique/comment-raphael-glucksmann-prepare-deja-sa-rentree-20261216_C53MS7GT3VCPFB3BHYVD4ZUBAQ/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-16T10:23:25Z",
+      "title": "Monique Canto-Sperber et Rokhaya Diallo en débat : «Une société fragmentée, c’est un risque de guerre de tous contre tous»",
+      "url": "https://www.liberation.fr/idees-et-debats/monique-canto-sperber-et-rokhaya-diallo-en-debat-une-societe-fragmentee-cest-un-risque-de-guerre-de-tous-contre-tous-20261216_AZN3Z7XH45DE3GDM62BKQWMPWA/"
+    },
+    {
+      "candidate_ids": [
+        "bertrand",
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-16T10:17:10Z",
+      "title": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
+      "url": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T10:42:23Z",
+      "title": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T10:25:14Z",
+      "title": "Présidentielle 2027: Gérard Larcher confie qu'il \"n'avait pas vu venir\" la percée de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gerard-larcher-confie-qu-il-n-avait-pas-vu-venir-la-percee-de-david-lisnard_AN-202612160372.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-16T10:25:55Z",
+      "title": "Affaire des assistants parlementaires du FN : quels sont les enjeux de cette première audience devant la Cour de cassation pour Marine Le Pen ?",
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-quels-sont-les-enjeux-de-cette-premiere-audience-devant-la-cour-de-cassation-pour-marine-le-pen"
+    }
+  ],
+  "schema_version": "1.0"
+}
