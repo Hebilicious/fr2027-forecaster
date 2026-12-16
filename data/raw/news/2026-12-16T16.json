@@ -1,0 +1,161 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T16:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-16T15:30:04Z",
+      "title": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-16T15:45:00Z",
+      "title": "La drôle de passion des candidats à la présidentielle pour le punk",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/la-drole-de-passion-des-candidats-a-la-presidentielle-pour-le-punk-20261216"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T16:16:31Z",
+      "title": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T15:49:16Z",
+      "title": "Hommage national à Ginette Kolinka: Marine Le Pen tacle Emmanuel Macron qui \"ne comprend rien à ce qu’est la Nation\"",
+      "url": "https://www.bfmtv.com/politique/front-national/hommage-national-a-ginette-kolinka-marine-le-pen-tacle-emmanuel-macron-qui-ne-comprend-rien-a-a-ce-qu-est-la-nation_AV-202612160599.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T15:28:54Z",
+      "title": "David Lisnard, Marine Le Pen... Qui sont les lauréats du prix de l'humour politique?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-marine-le-pen-qui-sont-les-laureats-du-prix-de-l-humour-politique_VN-202612160581.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Mon candidat c’est Bruno Retailleau », réaffirme Gérard Larcher face à la dynamique de David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mon-candidat-cest-bruno-retailleau-reaffirme-gerard-larcher-face-a-la-dynamique-de-david-lisnard-16-12-2026-2NJNZUHTEZHFLCNZKAATUKSVTU.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : la drag-queen Soa de Muse s’affiche dans un « look Mélenchon 2027 » lors d’un défilé Netflix",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-drag-queen-soa-de-muse-saffiche-dans-un-look-melenchon-2027-lors-dun-defile-netflix-16-12-2026-XHJAPNBOAJGW7PQMMCZX2VESZQ.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-16T15:23:39Z",
+      "title": "Hommage à Ginette Kolinka : les limites de la \"dédiabolisation\" du RN ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261216-hommage-%C3%A0-ginette-kolinka-les-limites-de-la-d%C3%A9diabolisation-du-rn"
+    }
+  ],
+  "schema_version": "1.0"
+}
