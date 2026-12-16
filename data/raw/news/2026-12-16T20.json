@@ -1,0 +1,191 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;e572cd17&#46;1797452308&#46;e8fe4a1\n<P>https&#58;&#47;&#47;errors&#46",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;e572cd17&#46;1797452308&#46;e8fe4dd\n<P>https&#58;&",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T20:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-16T19:21:56Z",
+      "title": "Malgré les polémiques et la poussée de David Lisnard, Jean-Luc Mélenchon poursuit sa campagne « pieds sous la table »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/malgre-les-polemiques-et-la-poussee-de-david-lisnard-jean-luc-melenchon-poursuit-sa-campagne-pieds-sous-la-table-20261216"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-16T19:37:28Z",
+      "title": "Face à la percée de Lisnard, les camps Mélenchon et Glucksmann oscillent entre aubaine et embûche",
+      "url": "https://www.liberation.fr/politique/elections/face-a-la-percee-de-lisnard-les-camps-melenchon-et-glucksmann-oscillent-entre-aubaine-et-embuche-20261216_LUCYG36RCJFWPF532N2DM6HLSM/"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:14:21Z",
+      "title": "\"C'est notre sécurité qui est en cause\", affirme François Hollande, ancien président de la République, à propos de la guerre en Ukraine",
+      "url": "https://www.bfmtv.com/politique/video-c-est-notre-securite-qui-est-en-cause-affirme-francois-hollande-ancien-president-de-la-republique-a-propos-de-la-guerre-en-ukraine_VN-202612160834.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:09:11Z",
+      "title": "La Réunion: Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:07:44Z",
+      "title": "Pour l'ancien président de la République, François Hollande, \"si Marine Le Pen arrivait aux responsabilités, la Russie aurait moins d'obstacles sur sa route\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-l-ancien-president-de-la-republique-francois-hollande-si-marine-le-pen-arrivait-aux-responsabilites-la-russie-aurait-moins-d-obstacles-sur-sa-route_VN-202612160827.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:01:12Z",
+      "title": "\"Une forme de brutalité\": Jean-Luc Mélenchon réagit à la présence du RN à l'hommage national à Ginette Kolinka",
+      "url": "https://www.bfmtv.com/politique/front-national/video-une-forme-de-brutalite-jean-luc-melenchon-reagit-a-la-presence-du-rn-a-l-hommage-national-a-ginette-kolinka_VN-202612160822.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T19:55:22Z",
+      "title": "Pour Philippe Ballard, député RN, David Lisnard \"fait du en même temps, c'est pour ça qu'il est macroniste\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-philippe-ballard-depute-rn-david-lisnard-fait-du-en-meme-temps-c-est-pour-ca-qu-il-est-macroniste_VN-202612160816.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T19:42:36Z",
+      "title": "Présence du RN à l'hommage à Ginette Kolinka: \"Chacun est renvoyé à sa conscience\", assure Guillaume Lacroix, président du Parti radical de gauche",
+      "url": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-a-l-hommage-a-ginette-kolinka-chacun-est-renvoye-a-sa-conscience-assure-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612160808.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T19:34:41Z",
+      "title": "Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied_VN-202612160811.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T19:17:52Z",
+      "title": "Financement de la campagne présidentielle: Marine Le Pen admet qu'il n'y a \"pas encore\" d'accord avec les banques européennes",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-financement-de-la-campagne-presidentielle-marine-le-pen-admet-qu-il-n-y-a-pas-encore-d-accord-avec-les-banques-europeennes_VN-202612160793.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T19:17:14Z",
+      "title": "Marine Le Pen \"souhaite\" que Jordan Bardella soit Premier ministre pendant cinq ans en cas de victoire à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-que-jordan-bardella-soit-premier-ministre-pendant-cinq-ans-en-cas-de-victoire-a-l-election-presidentielle_VN-202612160792.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
