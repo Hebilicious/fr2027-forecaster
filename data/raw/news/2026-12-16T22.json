@@ -1,0 +1,150 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T22:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-16T21:54:05Z",
+      "title": "Présidentielle 2027 : à Bordeaux, Édouard Philippe en campagne pour éviter un échec à la Juppé",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-bordeaux-edouard-philippe-en-campagne-pour-eviter-un-echec-a-la-juppe-20261216"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T21:56:28Z",
+      "title": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html"
+    },
+    {
+      "candidate_ids": [
+        "polony"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T22:02:27Z",
+      "title": "19 décembre: pour Natacha Polony, candidate à l'élection présidentielle, il faut \"répondre à la demande du mouvement social, qui est légitime\", pour éviter d'éventuels débordements",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-19-decembre-pour-natacha-polony-candidate-a-l-election-presidentielle-il-faut-repondre-a-la-demande-du-mouvement-social-qui-est-legitime-pour-eviter-d-eventuels-debordements_VN-202612160892.html"
+    },
+    {
+      "candidate_ids": [
+        "polony"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:54:27Z",
+      "title": "\"Le problème que nous avons c'est que nous ne sommes pas passés en économie de guerre\", assure Natacha Polony, candidate à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-probleme-que-nous-avons-c-est-que-nous-ne-sommes-pas-passes-en-economie-de-guerre-assure-natacha-polony-candidate-a-l-election-presidentielle_VN-202612160887.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:26:45Z",
+      "title": "Russie, élection présidentielle: l'interview en intégralité de François Hollande",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-russie-election-presidentielle-l-interview-en-integralite-de-francois-hollande_VN-202612160879.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:21:03Z",
+      "title": "Rejoindre la campagne de Raphaël Gluckmann: \"C'est possible\", s'il peut être au second tour, explique François Hollande",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-rejoindre-la-campagne-de-raphael-gluckmann-c-est-possible-s-il-peut-etre-au-second-tour-explique-francois-hollande_VN-202612160868.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Marine Le Pen critique une surtaxe « idéologique » sur le rhum produit à la Réunion",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-critique-une-surtaxe-ideologique-sur-le-rhum-produit-a-la-reunion-16-12-2026-MPMFQVMBFVECFDJQVYSRLVP5NA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
