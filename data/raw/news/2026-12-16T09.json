@@ -1,0 +1,124 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T09:18:26Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T09:03:33Z",
+      "title": "Hommage national à Ginette Kolinka: \"La meilleure preuve de dédiabolisation (du RN), c'est de ne pas y aller\", estime Alain Jakubowicz, avocat et président d'honneur de la Licra",
+      "url": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-la-meilleure-preuve-de-dediabolisation-du-rn-c-est-de-ne-pas-y-aller-estime-alain-jakubowicz-avocat-et-president-d-honneur-de-la-licra_VN-202612160323.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T08:58:59Z",
+      "title": "\"R-haine ni ici ni ailleurs\": Marine Le Pen chahutée à La Réunion pendant un hommage à l'abolition de l'esclavage",
+      "url": "https://www.bfmtv.com/politique/front-national/r-haine-ni-ici-ni-ailleurs-marine-le-pen-chahutee-a-la-reunion-pendant-un-hommage-a-l-abolition-de-l-esclavage_AD-202612160318.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T08:21:28Z",
+      "title": "Présidentielle 2027: l'avocat et essayiste Richard Malka assume qu'il \"voterait blanc\" en cas de second tour entre Jean-Luc Mélenchon et Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-presidentielle-2027-l-avocat-et-essayiste-richard-malka-assume-qu-il-voterait-blanc-en-cas-de-second-tour-entre-jean-luc-melenchon-et-marine-le-pen_VN-202612160287.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T08:20:02Z",
+      "title": "Accusations d'antisémitisme visant Jean-Luc Mélenchon: \"Qui peut croire qu'il a appuyé sur un bouton par erreur?\", questionne l'avocat et et essayiste Richard Malka",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-accusations-d-antisemitisme-visant-jean-luc-melenchon-qui-peut-croire-qu-il-a-appuye-sur-un-bouton-par-erreur-questionne-l-avocat-et-et-essayiste-richard-malka_VN-202612160282.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
