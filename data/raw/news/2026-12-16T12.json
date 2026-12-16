@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T12:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T12:09:57Z",
+      "title": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-dynamique-a-gauche-est-du-cote-de-raphael-glucksmann-martele-guillaume-garot-depute-ps-de-mayenne_VN-202612160445.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T11:30:32Z",
+      "title": "Présidentielle 2027 : Raphaël Glucksmann en hausse dans les sondages après son premier grand meeting de campagne à La Villette",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-raphael-glucksmann-en-hausse-dans-les-sondages-apres-son-premier-grand-meeting-de-campagne-a-la-villette_VN-202612160417.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T11:23:20Z",
+      "title": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-16T11:47:24Z",
+      "title": "Présidentielle 2027 : Cette phrase qui vaut à David Lisnard le grand prix de l’humour politique",
+      "url": "https://www.20minutes.fr/politique/4270430-20261216-presidentielle-2027-phrase-vaut-david-lisnard-grand-prix-humour-politique"
+    }
+  ],
+  "schema_version": "1.0"
+}
