@@ -1,0 +1,159 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T14:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T11:40:42Z",
+      "title": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T14:16:45Z",
+      "title": "DIRECT. Présidentielle: Marine Le Pen se dit prête à faire \"campagne avec un boulet au pied\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T13:57:16Z",
+      "title": "Participation du RN à l'hommage national à Ginette Kolinka: Marine Le Pen estime qu'Emmanuel Macron \"ne comprend rien ni à ce qu'est la Nation, ni à ce qu'est la République\"",
+      "url": "https://www.bfmtv.com/politique/front-national/video-participation-du-rn-a-l-hommage-national-a-ginette-kolinka-marine-le-pen-estime-qu-emmanuel-macron-ne-comprend-rien-ni-a-ce-qu-est-la-nation-ni-a-ce-qu-est-la-republique_VN-202612160497.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : à La Réunion, la campagne prudente de Marine Le Pen",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-la-campagne-prudente-de-marine-le-pen-16-12-2026-F2BIE5UDRNEVDNY572KBK2MUFE.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : David Lisnard battrait Marine Le Pen au second tour selon une enquête d’opinion",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-david-lisnard-battrait-marine-le-pen-au-second-tour-selon-une-enquete-dopinion-16-12-2026-C7RUC6P5MFEAFAQNUNAKLXZRYE.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Je me sens très proche des Insoumis », l’ancien athlète Yohann Diniz s’engage aux côtés de Jean-Luc Mélenchon",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-me-sens-tres-proche-des-insoumis-lancien-athlete-yohann-diniz-sengage-aux-cotes-de-jean-luc-melenchon-16-12-2026-AQ5V55ULFBH2RMI4R57YUS3WP4.php"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-16T13:30:09Z",
+      "title": "Présidentielle 2027 : « Aujourd’hui, c’est Cachou la star »… Teddy Riner tente de relancer une campagne au point mort",
+      "url": "https://www.20minutes.fr/politique/4270383-20261216-presidentielle-2027-aujourd-hui-cachou-star-teddy-riner-tente-relancer-campagne-point-mort"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-15T23:49:38Z",
+      "title": "Audience de Marine Le Pen : une décision de la Cour de cassation attendue en fin d'après-midi",
+      "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi"
+    }
+  ],
+  "schema_version": "1.0"
+}
