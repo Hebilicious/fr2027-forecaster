@@ -1,0 +1,132 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;adc83017&#46;1797513515&#46;78f9848\n<P>https&#58;&#47;&#47;errors&#46",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;adc83017&#46;1797513515&#46;78f989c\n<P>https&#58;&",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T13:18:34Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-17T12:27:03Z",
+      "title": "Hommage national à Ginette Kolinka : Emmanuel Macron dénonce « l’offense insupportable » de ceux qui ont voulu réduire « les chambres à gaz des camps d’extermination nazis à un point de détail de l’histoire »",
+      "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-14T07:50:51Z",
+      "title": "Bonjour chez vous ! — Marine Le Pen fera-t-elle campagne « le boulet au pied » ?",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/marine-le-pen-fera-t-elle-campagne-le-boulet-au-pied-e0"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-14T07:50:49Z",
+      "title": "Bonjour chez vous ! — Aurore Bergé : « Aucune amnésie envers le passé du RN, pas de pardon pour le FN »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/aurore-berge-aucune-amnesie-envers-le-passe-du-rn-pas-de-pardon-pour-le-fn-e0"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-17T12:52:51Z",
+      "title": "Hommage à Ginette Kolinka : Emmanuel Macron dénonce les \"assassins de mémoire\"",
+      "url": "https://www.france24.com/fr/france/20261217-hommage-ginette-kolinka-shoah-macron-d%C3%A9nonce-les-assassins-m%C3%A9moire-rn-le-pen"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-17T12:39:22Z",
+      "title": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire"
+    }
+  ],
+  "schema_version": "1.0"
+}
