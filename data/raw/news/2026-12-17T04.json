@@ -1,0 +1,115 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T04:18:12Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
+      "url": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
+      "url": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-17T03:53:55Z",
+      "title": "Présidentielle 2027 : Mélenchon refuse que la justice arbitre son duel avec Le Pen",
+      "url": "https://www.20minutes.fr/politique/4270584-20261217-presidentielle-2027-melenchon-refuse-justice-arbitre-duel-pen"
+    }
+  ],
+  "schema_version": "1.0"
+}
