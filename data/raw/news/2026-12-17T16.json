@@ -1,0 +1,124 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T16:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-17T16:00:00Z",
+      "title": "« Entre Lisnard et Retailleau, c’est un “mamihlapinatapai” » : les indiscrétions du Figaro Magazine",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/entre-lisnard-et-retailleau-c-est-un-mamihlapinatapai-les-indiscretions-du-figaro-magazine-20261217"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-17T16:00:00Z",
+      "title": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/meeting-de-david-lisnard-a-lyon-un-inacceptable-tri-parmi-les-journalistes-20261217_RICXFQNJHRCZHCUKQBTMKE4O3I/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : le député Charles de Courson, l’élu le plus ancien de l’Assemblée, soutien David Lisnard « pour battre Marine Le Pen »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-depute-charles-de-courson-doyen-de-lassemblee-soutien-david-lisnard-17-12-2026-26HZSZKLJVBBVHQAHRHFJXXWX4.php"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-17T15:15:24Z",
+      "title": "En images - Hommage à Ginette Kolinka : Macron, Hollande, Ruquier, Chenu… Qui était présent ce jeudi ?",
+      "url": "https://www.20minutes.fr/diaporama/diaporama-4270709-images-hommage-ginette-kolinka-macron-ruquier-chenu-present-jeudi"
+    }
+  ],
+  "schema_version": "1.0"
+}
