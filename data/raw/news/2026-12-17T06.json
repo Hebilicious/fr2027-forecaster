@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T06:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-17T05:30:00Z",
+      "title": "Hier vote d’élites, aujourd’hui arme antisystème : du revers de Madelin en 2002 à la percée de Lisnard, les ressorts d’un libéralisme réinventé",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/hier-vote-d-elites-aujourd-hui-arme-antisysteme-du-revers-de-madelin-en-2002-a-la-percee-de-lisnard-les-ressorts-d-un-liberalisme-reinvente-20261217"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-17T06:18:22Z",
+      "title": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon se dit \"très surpris par le calendrier\" judiciaire de Marine Le Pen, après le rejet des QPC par la Cour de cassation",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T06:07:41Z",
+      "title": "DIRECT. Jean-Luc Mélenchon se dit \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T05:55:04Z",
+      "title": "\"Peser d'une manière qui n'est pas juste sur le vote\": Jean-Luc Mélenchon \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-tres-surpris-par-le-rejet-de-la-qpc-soulevee-par-marine-le-pen_AD-202612170111.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-17T04:31:36Z",
+      "title": "EN DIRECT Présidentielle 2027 : L’incertitude sur la candidature de Le Pen va planer au moins jusqu’au 4 mars…",
+      "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-17T05:47:36Z",
+      "title": "Outre-mer : Marine Le Pen veut baisser la TVA sur les énergies, mais n’y a-t-il pas déjà des régimes spéciaux ?",
+      "url": "https://www.20minutes.fr/politique/4270399-20261217-outre-mer-marine-pen-veut-baisser-tva-energies-deja-regimes-speciaux"
+    }
+  ],
+  "schema_version": "1.0"
+}
