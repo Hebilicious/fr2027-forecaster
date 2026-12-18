@@ -1,0 +1,134 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-18T11:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T11:11:00Z",
+      "title": "La déchéance de nationalité de Lisnard à l’épreuve du bon sens",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/la-decheance-de-nationalite-de-lisnard-a-lepreuve-du-bon-sens-20261218_WXCWG4COVRBQDLAQUXKT24P75A/"
+    },
+    {
+      "candidate_ids": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T11:05:53Z",
+      "title": "EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann",
+      "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T10:45:30Z",
+      "title": "Présidentielle : Retailleau désormais prêt à renoncer à sa candidature",
+      "url": "https://www.liberation.fr/politique/presidentielle-retailleau-desormais-pret-a-renoncer-a-sa-candidature-20261218_CU6YC7Y6NFALPEXZP5D3DYBSKY/"
+    },
+    {
+      "candidate_ids": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T10:54:23Z",
+      "title": "Présidentielle: \"Je suis là pour vous aider\", affirme Bernard Cazeneuve à Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-la-pour-vous-aider-affirme-bernard-cazeneuve-a-raphael-glucksmann_VN-202612180403.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Pathétique », « honte de la République » : Lisnard, Retailleau, Ciotti… La demande de stage de Hamza « La Douane » à l’Élysée fait réagir",
+      "url": "https://www.leparisien.fr/elections/presidentielle/pathetique-honte-de-la-republique-lisnard-retailleau-ciotti-la-demande-de-stage-de-hamza-la-douane-a-lelysee-fait-reagir-18-12-2026-EVOUMQMDEBEF3P4PF7TUUGXNQE.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
