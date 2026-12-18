@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;5aa3717&#46;1797621505&#46;5228244\n<P>https&#58;&#47;&#47;errors&#",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-18T19:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T18:53:02Z",
+      "title": "Présidentielle 2027: \"Je resterai fidèle\" à Édouard Philippe, confie Jean-Pierre Raffarin, ancien Premier ministre",
+      "url": "https://www.bfmtv.com/politique/horizons/video-presidentielle-2027-je-resterai-fidele-a-edouard-philippe-confie-jean-pierre-raffarin-ancien-premier-ministre_VN-202612180793.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T18:27:49Z",
+      "title": "Candidature de David Lisnard: \"C'est la fin de la droite la plus bête du monde, je l'espère\", affirme Frank Tapiro, communicant et soutien du candidat",
+      "url": "https://www.bfmtv.com/politique/les-republicains/video-candidature-de-david-lisnard-c-est-la-fin-de-la-droite-la-plus-bete-du-monde-je-l-espere-affirme-frank-tapiro-communicant-et-soutien-du-candidat_VN-202612180768.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
