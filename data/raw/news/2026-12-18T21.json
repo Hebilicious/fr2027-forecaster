@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-18T21:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T21:15:11Z",
+      "title": "Présidentielle 2027: \"Le fait d'avoir été aux responsabilités ces dernières années rend difficile, à première vue, d'incarner un changement crédible\", reconnaît Gabriel Attal, candidat Renaissance à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-fait-d-avoir-ete-aux-responsabilites-ces-dernieres-annees-rend-difficile-a-premiere-vue-d-incarner-un-changement-credible-reconnait-gabriel-attal-candidat-renaissance-a-l-election-presidentielle_VN-202612180863.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T20:21:22Z",
+      "title": "Présidentielle 2027: Gabriel Attal affirme que Vladimir Poutine \"veut la victoire de Marine Le Pen\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-affirme-que-vladimir-poutine-veut-la-victoire-de-marine-le-pen_AV-202612180842.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : en Alsace, Marine Le Pen termine l’année sur une carte postale de Noël",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-alsace-marine-le-pen-termine-lannee-sur-une-carte-postale-de-noel-18-12-2026-LWONNG4ED5GCBDUMTZJ3ISIRIA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
