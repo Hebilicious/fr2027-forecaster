@@ -1,0 +1,170 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-18T09:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-18T09:08:20Z",
+      "title": "EN DIRECT, présidentielle 2027 : « si Marine Le Pen prend le pouvoir, elle sera celle qui distribue les postes »",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-18T09:00:27Z",
+      "title": "Présidentielle 2027 : En Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-18T08:00:00Z",
+      "title": "Stéphane Azihari : «Lisnard-Le Pen ou la question de l’ordre des priorités»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/stephane-azihari-lisnard-le-pen-ou-la-question-de-l-ordre-des-priorites-20261218"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T09:10:16Z",
+      "title": "Critiqué à Florange par Raphaël Glucksmann, Hollande défend son bilan industriel",
+      "url": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
+    },
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T08:43:31Z",
+      "title": "Zone euro : comment des oiseaux et bâtiments de l’UE sont apparus sur les futurs billets ?",
+      "url": "https://www.liberation.fr/checknews/zone-euro-comment-des-oiseaux-et-batiments-de-lue-sont-apparus-sur-les-futurs-billets-20261218_OINOYLPVF5FN3B4GPGMAXU2WRA/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T08:21:53Z",
+      "title": "Présidentielle : David Lisnard et la stratégie des petits riens",
+      "url": "https://www.liberation.fr/politique/presidentielle-david-lisnard-et-la-strategie-des-petits-riens-20261218_UZFLG6MR7RDY5AAASI26JZTZ6A/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-18T08:52:36Z",
+      "title": "Audience de Le Pen devant la Cour de cassation : \"C'est une ingérence sur la vie démocratique\", dénonce le député RN Thomas Ménagé",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-18T08:43:16Z",
+      "title": "Budget, Arcom, présidentielle... Le \"8h30 franceinfo\" de Charles Alloncle",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-arcom-presidentielle-le-8h30-franceinfo-de-charles-alloncle_8313513.html"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-18T08:39:24Z",
+      "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
