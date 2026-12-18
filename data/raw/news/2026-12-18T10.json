@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-18T10:18:06Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T09:27:06Z",
+      "title": "Présidentielle : Renaud Muselier quitte Renaissance et lâche Attal",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-renaud-muselier-quitte-renaissance-et-lache-attal-20261218_7UAOYDSZ75D6RJUJQVLWJZCGRQ/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T09:47:44Z",
+      "title": "\"Il faut être juste\": Marion Maréchal qualifie de \"condamnables\" les propos négationnistes de Jean-Marie Le Pen, une \"figure complexe\", selon elle",
+      "url": "https://www.bfmtv.com/politique/front-national/il-faut-etre-juste-marion-marechal-qualifie-de-condamnables-les-propos-negationnistes-de-jean-marie-le-pen-une-figure-complexe-selon-elle_AV-202612180358.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Quand est-ce qu’on vote ? On ne sait pas », alerte Jean-Luc Mélenchon en Guadeloupe",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quand-est-ce-quon-vote-on-ne-sait-pas-alerte-jean-luc-melenchon-en-guadeloupe-18-12-2026-VZLIWVZZCNGBHHDJQY566IL7FY.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-18T09:36:42Z",
+      "title": "Présidentielle 2027 : « L’oncle qui dit qu’on n’a jamais essayé le RN »… LFI sort son jeu des 7 familles pour Noël",
+      "url": "https://www.20minutes.fr/politique/4270870-20261218-presidentielle-2027-oncle-dit-jamais-essaye-rn-lfi-sort-jeu-7-familles-noel"
+    }
+  ],
+  "schema_version": "1.0"
+}
