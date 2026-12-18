@@ -1,0 +1,154 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-18T13:19:59Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-18T13:00:07Z",
+      "title": "« Le Rassemblement national a du mal à conserver son assise » : comment évolue l’image du parti à l’approche de la présidentielle ?",
+      "url": "https://www.lemonde.fr/videos/video/2026/12/18/le-rassemblement-national-a-du-mal-a-conserver-son-assise-comment-evolue-l-image-du-parti-a-l-approche-de-la-presidentielle_6822827_1669088.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T12:50:12Z",
+      "title": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
+      "url": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/"
+    },
+    {
+      "candidate_ids": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-18T13:09:28Z",
+      "title": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T13:09:50Z",
+      "title": "\"Il y a un sujet de calendrier\", estime Daniel Fasquelle, trésorier de la campagne de Bruno Retailleau, après l'appel de Renaud Muselier au retrait des candidats crédités de moins de 5% dans les sondages",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-sujet-de-calendrier-estime-daniel-fasquelle-tresorier-de-la-campagne-de-bruno-retailleau-apres-l-appel-de-renaud-muselier-au-retrait-des-candidats-credites-de-moins-de-5-dans-les-sondages_VN-202612180480.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T12:57:10Z",
+      "title": "Marine Le Pen et Jean-Luc Mélenchon s'y sont pressés: avec 2 millions d'électeurs, pourquoi les Outre-mer pourraient faire basculer la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-et-jean-luc-melenchon-s-y-sont-presses-avec-2-millions-d-electeur-pourquoi-les-outre-mers-pourraient-faire-basculer-la-presidentielle_AN-202612180470.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-18T12:32:22Z",
+      "title": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer Lisnard",
+      "url": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard"
+    },
+    {
+      "candidate_ids": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-18T05:41:45Z",
+      "title": "EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l'ex-Premier ministre Bernard Cazeneuve...",
+      "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos"
+    }
+  ],
+  "schema_version": "1.0"
+}
