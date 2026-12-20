@@ -1,0 +1,106 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-20T20:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-20T19:43:26Z",
+      "title": "Présidentielle 2027 : hostile à la « radicalité » du maire de Cannes, Jean-Philippe Tanguy « ne veut pas revivre un deuxième Macron »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-hostile-a-la-radicalite-du-maire-de-cannes-jean-philippe-tanguy-ne-veut-pas-revivre-un-deuxieme-macron-20261220"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-20T20:04:09Z",
+      "title": "Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+      "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude"
+    }
+  ],
+  "schema_version": "1.0"
+}
