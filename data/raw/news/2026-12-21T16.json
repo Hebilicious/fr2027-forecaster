@@ -1,0 +1,125 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;590c0317&#46;1797869899&#46;8511e747\n<P>https&#58;&#47;&#47;errors&#4",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;590c0317&#46;1797869899&#46;8511e7b1\n<P>https&#58;",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;5aab3717&#46;1797869900&#46;643613bc\n<P>https&#58;&#47;&#47;errors",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-21T16:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-21T15:30:07Z",
+      "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-21T15:27:03Z",
+      "title": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-21T15:18:29Z",
+      "title": "Soirée pizzas 2027 à Marseille : «On va encore une fois faire un vote barrage, on en est encore là ?»",
+      "url": "https://www.liberation.fr/politique/elections/soiree-pizzas-2027-a-marseille-on-va-encore-une-fois-faire-un-vote-barrage-on-en-est-encore-la-20261221_K2PD4WUMPJAULFQOMXULET3CXU/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-21T16:03:43Z",
+      "title": "La France insoumise accuse Laurent Nuñez de \"minimiser\" les menaces qui la concernent après le projet d'attentat déjoué",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/la-france-insoumise-accuse-laurent-nunez-de-minimiser-les-menaces-qui-la-concernent-apres-le-projet-d-attentat-dejoue_AV-202612210511.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
