@@ -1,0 +1,85 @@
+schema_version: "1.0"
+poll_id: toluna-harris-2026-12-17-10442
+firm: toluna-harris
+sponsor: M6 / RTL / L'Express
+field_start: "2026-12-15"
+field_end: "2026-12-17"
+published_at: "2026-12-21"
+sample_size: 2388
+method: online
+population: likely
+source_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-22T20:35:10Z"
+entry: primary
+notes: "Entered from Commission notice 10442, dated 21 December 2026 (Toluna Harris Interactive wave 12 for M6, RTL and L'Express). Online, 15-17 December 2026: 2,059 registered voters drawn from a sample of 2,388 adults. Shares are of expressed votes among registered voters certain to vote and expressing an intention. Three first-round hypotheses and two runoffs (Mélenchon-Le Pen, Lisnard-Le Pen) are published; the questionnaire lists six second-round hypotheses, but only those two results appear in the notice."
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-22T20:32Z
+  skill_version: polls-2
+scenarios:
+- label: Hypothèse Gabriel Attal et Édouard Philippe
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 1
+    attal: 5
+    dupont_aignan: 1
+    glucksmann: 10
+    le_pen: 31
+    lisnard: 17
+    melenchon: 19
+    philippe: 6
+    retailleau: 3
+    riner: 1
+    roussel: 1
+    villepin: 2
+    zemmour: 3
+- label: Hypothèse Édouard Philippe candidat unique du centre
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 1
+    dupont_aignan: 1
+    glucksmann: 10
+    le_pen: 31
+    lisnard: 18
+    melenchon: 19
+    philippe: 8
+    retailleau: 3
+    riner: 1
+    roussel: 2
+    villepin: 2
+    zemmour: 4
+- label: Hypothèse Gabriel Attal candidat unique du centre
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 1
+    attal: 6
+    dupont_aignan: 1
+    glucksmann: 11
+    le_pen: 32
+    lisnard: 18
+    melenchon: 18
+    retailleau: 4
+    riner: 1
+    roussel: 2
+    villepin: 2
+    zemmour: 4
+- label: Jean-Luc Mélenchon v Marine Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 66
+    melenchon: 34
+- label: David Lisnard v Marine Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    le_pen: 50
+    lisnard: 50
