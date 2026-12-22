@@ -1,0 +1,115 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-22T12:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « On a envie d’un côté Chirac, plus tactile », Édouard Philippe sur la corde raide",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-envie-dun-cote-chirac-plus-tactile-edouard-philippe-sur-la-corde-raide-22-12-2026-6R42DYSMPJGQRE3BUNSYYOCIG4.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-22T11:24:37Z",
+      "title": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
+      "url": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes"
+    },
+    {
+      "candidate_ids": [
+        "le_maire",
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-22T06:03:27Z",
+      "title": "EN DIRECT Présidentielle 2027 : Bruno Le Maire renonce et flatte Lisnard, « Patoche » tape l'incruste...",
+      "url": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez"
+    }
+  ],
+  "schema_version": "1.0"
+}
