@@ -1,0 +1,134 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-22T20:18:39Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-22T19:15:56Z",
+      "title": "Malaise LFI et surprise chez les Verts : les coulisses du ralliement d’Amine Kessaci à Raphaël Glucksmann",
+      "url": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-22T20:08:46Z",
+      "title": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+      "url": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T19:59:04Z",
+      "title": "Programme politique de David Lisnard: \"Aujourd'hui, il n'est pas chiffré\", lance Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T19:58:22Z",
+      "title": "Présidentielle: “Il y a un flou manifeste”, réagit Charles Alloncle, porte-parole de la campagne de Marine Le Pen, à propos de la candidature de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-il-y-a-un-flou-manifeste-reagit-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen-a-propos-de-la-candidature-de-david-lisnard_VN-202612220632.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T19:21:19Z",
+      "title": "\"David est d'extrême France\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-est-d-extreme-france-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_VN-202612220617.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
