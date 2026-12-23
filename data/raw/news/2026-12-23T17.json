@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-23T17:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-23T16:30:08Z",
+      "title": "« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-23T17:00:00Z",
+      "title": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-23T16:30:00Z",
+      "title": "Alexandre Devecchio : « Ce que révèle vraiment la guerre de Jean-Luc Mélenchon contre Noël »",
+      "url": "https://www.lefigaro.fr/vox/politique/alexandre-devecchio-ce-que-revele-vraiment-la-guerre-de-jean-luc-melenchon-contre-noel-20261223"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-23T16:47:46Z",
+      "title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
+      "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
