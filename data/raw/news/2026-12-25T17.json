@@ -1,0 +1,113 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-25T17:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-25T17:01:13Z",
+      "title": "\"Je m'en remets à toi\": l'énigmatique vidéo de vœux de l'ancien président de la République François Hollande",
+      "url": "https://www.bfmtv.com/politique/video-je-m-en-remets-a-toi-l-enigmatique-video-de-v-ux-de-l-ancien-president-de-la-republique-francois-hollande_VN-202612250246.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Teddy Riner est filmé en train de s’interposer dans une bagarre à Saint-Ouen et dément toute mise en scène",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-est-filme-en-train-de-sinterposer-dans-une-bagarre-a-saint-ouen-et-dement-toute-mise-en-scene-25-12-2026-FFWOLPFKEBHLDMFCQSPW2KJ5BI.php"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
+      "url": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
