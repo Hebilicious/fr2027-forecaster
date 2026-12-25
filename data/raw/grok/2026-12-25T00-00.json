@@ -1,0 +1,824 @@
+{
+  "agent": {
+    "name": "Grok Bot fr2027",
+    "run_id": "x-activity-2026-12-25T00:33Z",
+    "skill_version": "x-activity-3"
+  },
+  "candidates": [
+    {
+      "bot_share_estimate": 0.025,
+      "candidate_id": "arthaud",
+      "engagement": null,
+      "mentions": 136,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Nathalie Arthaud\" OR \"Arthaud\") lang:fr",
+      "sample_size": 39,
+      "sentiment": null,
+      "stance": {
+        "neutral": 21,
+        "off_topic": 0,
+        "oppose": 11,
+        "posts_drawn": 39,
+        "read_all": false,
+        "support": 7
+      },
+      "top_topics": [
+        "presidential vote checklists",
+        "poll forecasts",
+        "fantasy left-wing cabinets",
+        "voting intentions and affection",
+        "far-left positioning debates"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0612,
+      "candidate_id": "kazib",
+      "engagement": null,
+      "mentions": 256,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Anasse Kazib\" OR \"Kazib\") lang:fr",
+      "sample_size": 45,
+      "sentiment": null,
+      "stance": {
+        "neutral": 22,
+        "off_topic": 1,
+        "oppose": 21,
+        "posts_drawn": 45,
+        "read_all": false,
+        "support": 1
+      },
+      "top_topics": [
+        "Saint-Denis council dispute",
+        "RP class background and token accusations",
+        "presidential candidacy mockery"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "labib",
+      "engagement": null,
+      "mentions": 1,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Selma Labib\") lang:fr",
+      "sample_size": 1,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 1,
+        "read_all": true,
+        "support": 1
+      },
+      "top_topics": [
+        "defence of Labib against a media error"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0759,
+      "candidate_id": "melenchon",
+      "engagement": null,
+      "mentions": 17502,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jean-Luc Mélenchon\" OR \"Mélenchon\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 48,
+        "off_topic": 0,
+        "oppose": 101,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 51
+      },
+      "top_topics": [
+        "calls to vote for or against Mélenchon",
+        "attacks and insults against Mélenchon",
+        "procuration controversy",
+        "polls and rejection figures",
+        "Christmas family political debates"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0533,
+      "candidate_id": "glucksmann",
+      "engagement": null,
+      "mentions": 2690,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Raphaël Glucksmann\" OR \"Glucksmann\") lang:fr",
+      "sample_size": 199,
+      "sentiment": null,
+      "stance": {
+        "neutral": 83,
+        "off_topic": 4,
+        "oppose": 83,
+        "posts_drawn": 199,
+        "read_all": false,
+        "support": 29
+      },
+      "top_topics": [
+        "GRS Marseille defections to Mélenchon",
+        "polls and second-round scenarios",
+        "Saakashvili and Georgia criticism",
+        "Kessaci rally and online attacks",
+        "Christmas greetings"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1667,
+      "candidate_id": "faure",
+      "engagement": null,
+      "mentions": 8,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Olivier Faure\") lang:fr",
+      "sample_size": 5,
+      "sentiment": null,
+      "stance": {
+        "neutral": 1,
+        "off_topic": 0,
+        "oppose": 3,
+        "posts_drawn": 5,
+        "read_all": true,
+        "support": 1
+      },
+      "top_topics": [
+        "criticism of Olivier Faure",
+        "left alliances"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "royal",
+      "engagement": null,
+      "mentions": 25,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Ségolène Royal\") lang:fr",
+      "sample_size": 15,
+      "sentiment": null,
+      "stance": {
+        "neutral": 9,
+        "off_topic": 0,
+        "oppose": 4,
+        "posts_drawn": 15,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "mockery of Ségolène Royal",
+        "Christmas wishes",
+        "support for Mélenchon"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0645,
+      "candidate_id": "guedj",
+      "engagement": null,
+      "mentions": 47,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jérôme Guedj\" OR \"Guedj\") lang:fr",
+      "sample_size": 29,
+      "sentiment": null,
+      "stance": {
+        "neutral": 7,
+        "off_topic": 6,
+        "oppose": 14,
+        "posts_drawn": 29,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "social security debate with Lisnard",
+        "criticism of Guedj and Glucksmann as anti-LFI",
+        "insults and attacks over Israel and antisemitism",
+        "borrowing and public debt",
+        "presidential election date change"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.3333,
+      "candidate_id": "maurel",
+      "engagement": null,
+      "mentions": 8,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Emmanuel Maurel\") lang:fr",
+      "sample_size": 4,
+      "sentiment": null,
+      "stance": {
+        "neutral": 2,
+        "off_topic": 0,
+        "oppose": 2,
+        "posts_drawn": 4,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "GRS rallying to Mélenchon",
+        "mockery of Maurel"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0837,
+      "candidate_id": "hollande",
+      "engagement": null,
+      "mentions": 1516,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"François Hollande\" OR \"Hollande\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 71,
+        "off_topic": 20,
+        "oppose": 103,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 6
+      },
+      "top_topics": [
+        "possible 2027 candidacy and comeback",
+        "criticism of his presidential record",
+        "ex-partners and private life",
+        "Minsk agreements and Ukraine",
+        "Christmas campaign communication"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1011,
+      "candidate_id": "roussel",
+      "engagement": null,
+      "mentions": 178,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Fabien Roussel\" OR \"Roussel\") lang:fr",
+      "sample_size": 75,
+      "sentiment": null,
+      "stance": {
+        "neutral": 18,
+        "off_topic": 6,
+        "oppose": 32,
+        "posts_drawn": 75,
+        "read_all": false,
+        "support": 19
+      },
+      "top_topics": [
+        "left unity and 2022 runoff blame",
+        "presidential preference lists",
+        "calls to vote Roussel",
+        "fantasy government picks"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1818,
+      "candidate_id": "cazeneuve",
+      "engagement": null,
+      "mentions": 34,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Bernard Cazeneuve\" OR \"Cazeneuve\") lang:fr",
+      "sample_size": 9,
+      "sentiment": null,
+      "stance": {
+        "neutral": 2,
+        "off_topic": 0,
+        "oppose": 7,
+        "posts_drawn": 9,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "Hollande-era record and police violence",
+        "Cazeneuve backing Glucksmann",
+        "criticism of the social-democratic line"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.2,
+      "candidate_id": "batho",
+      "engagement": null,
+      "mentions": 7,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Delphine Batho\") lang:fr",
+      "sample_size": 4,
+      "sentiment": null,
+      "stance": {
+        "neutral": 4,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 4,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "Batho on Tondelier rallying to Mélenchon",
+        "pesticides and cancer incidence claims",
+        "Batho as sole ecologist candidate and sponsorships"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0192,
+      "candidate_id": "philippe",
+      "engagement": null,
+      "mentions": 241,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Édouard Philippe\") lang:fr",
+      "sample_size": 49,
+      "sentiment": null,
+      "stance": {
+        "neutral": 33,
+        "off_topic": 1,
+        "oppose": 11,
+        "posts_drawn": 49,
+        "read_all": false,
+        "support": 4
+      },
+      "top_topics": [
+        "Gaspard G interviews",
+        "polls and moderate camp",
+        "policy proposals",
+        "criticism of his record",
+        "Christmas greetings and jokes"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0871,
+      "candidate_id": "attal",
+      "engagement": null,
+      "mentions": 641,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Gabriel Attal\" OR \"Attal\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 88,
+        "off_topic": 19,
+        "oppose": 75,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 18
+      },
+      "top_topics": [
+        "polls and online influence",
+        "criticism of Macron continuity",
+        "Ukraine and Russian assets",
+        "private life and Christmas greetings",
+        "voting intentions and candidate checklists"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "becht",
+      "engagement": null,
+      "mentions": 4,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Olivier Becht\") lang:fr",
+      "sample_size": 3,
+      "sentiment": null,
+      "stance": {
+        "neutral": 3,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 3,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "campaign sponsorships",
+        "presidential election date change",
+        "covid street disinfection"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0464,
+      "candidate_id": "retailleau",
+      "engagement": null,
+      "mentions": 1280,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Bruno Retailleau\" OR \"Retailleau\") lang:fr",
+      "sample_size": 133,
+      "sentiment": null,
+      "stance": {
+        "neutral": 63,
+        "off_topic": 2,
+        "oppose": 55,
+        "posts_drawn": 133,
+        "read_all": false,
+        "support": 13
+      },
+      "top_topics": [
+        "dinner with an Algerian family in Marseille and CNews remarks",
+        "proposal to write Judeo-Christian roots into the Constitution",
+        "presidential preference lists",
+        "possible rally to Lisnard",
+        "Christmas wishes"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1034,
+      "candidate_id": "lisnard",
+      "engagement": null,
+      "mentions": 15911,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"David Lisnard\" OR \"Lisnard\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 54,
+        "off_topic": 2,
+        "oppose": 112,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 32
+      },
+      "top_topics": [
+        "polls and media coverage",
+        "comparisons with Macron and the far right",
+        "voting intentions",
+        "economic, health and pension programme",
+        "campaign team and endorsements"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.15,
+      "candidate_id": "bertrand",
+      "engagement": null,
+      "mentions": 29,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Xavier Bertrand\") lang:fr",
+      "sample_size": 17,
+      "sentiment": null,
+      "stance": {
+        "neutral": 1,
+        "off_topic": 1,
+        "oppose": 13,
+        "posts_drawn": 17,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "insults calling Bertrand a traitor or washed-up",
+        "mockery of Bertrand as champion of the Gaullist right",
+        "Bertrand preparing for 2027",
+        "Christmas messages"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0765,
+      "candidate_id": "villepin",
+      "engagement": null,
+      "mentions": 814,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Dominique de Villepin\" OR \"Villepin\") lang:fr",
+      "sample_size": 156,
+      "sentiment": null,
+      "stance": {
+        "neutral": 45,
+        "off_topic": 4,
+        "oppose": 71,
+        "posts_drawn": 156,
+        "read_all": false,
+        "support": 36
+      },
+      "top_topics": [
+        "replies to Villepin's Christmas MERCI post",
+        "mockery over Qatar ties, 2% polls and highway privatisation",
+        "praise of Villepin as unifying humanist Gaullist",
+        "criticism of long social media posts on cinema",
+        "online favourability figures"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0435,
+      "candidate_id": "le_pen",
+      "engagement": null,
+      "mentions": 6172,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Marine Le Pen\" OR \"Le Pen\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 86,
+        "off_topic": 18,
+        "oppose": 65,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 31
+      },
+      "top_topics": [
+        "polls and second-round matchups",
+        "trial, conviction and eligibility",
+        "Christmas messages",
+        "accusations of extremism and Russia ties",
+        "voting intentions and rejection"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0899,
+      "candidate_id": "bardella",
+      "engagement": null,
+      "mentions": 2490,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jordan Bardella\" OR \"Bardella\") lang:fr",
+      "sample_size": 162,
+      "sentiment": null,
+      "stance": {
+        "neutral": 76,
+        "off_topic": 3,
+        "oppose": 55,
+        "posts_drawn": 162,
+        "read_all": false,
+        "support": 28
+      },
+      "top_topics": [
+        "school song mocking Bardella",
+        "antisemitism accusations",
+        "Christmas greetings",
+        "confidence polls",
+        "fake withdrawal alerts"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1034,
+      "candidate_id": "zemmour",
+      "engagement": null,
+      "mentions": 4736,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Éric Zemmour\" OR \"Zemmour\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 59,
+        "off_topic": 0,
+        "oppose": 61,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 80
+      },
+      "top_topics": [
+        "Christmas message reactions",
+        "voting intentions for Zemmour",
+        "comparisons with Lisnard and the RN",
+        "accusations of racism and convictions",
+        "Reconquête campaign"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1311,
+      "candidate_id": "dupont_aignan",
+      "engagement": null,
+      "mentions": 1395,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Nicolas Dupont-Aignan\" OR \"Dupont-Aignan\") lang:fr",
+      "sample_size": 102,
+      "sentiment": null,
+      "stance": {
+        "neutral": 19,
+        "off_topic": 2,
+        "oppose": 38,
+        "posts_drawn": 102,
+        "read_all": false,
+        "support": 43
+      },
+      "top_topics": [
+        "Ukraine TV clashes",
+        "pro-Russia accusations",
+        "Asselineau and Frexit rivalry",
+        "praise for his positions",
+        "Young Leader claims"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0845,
+      "candidate_id": "philippot",
+      "engagement": null,
+      "mentions": 488,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Florian Philippot\" OR \"Philippot\") lang:fr",
+      "sample_size": 120,
+      "sentiment": null,
+      "stance": {
+        "neutral": 34,
+        "off_topic": 2,
+        "oppose": 56,
+        "posts_drawn": 120,
+        "read_all": false,
+        "support": 28
+      },
+      "top_topics": [
+        "controlled opposition accusations",
+        "Christmas wishes",
+        "presidential vote checklists",
+        "clashes with Pascal Praud",
+        "Frexit and sovereignist alliances"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1071,
+      "candidate_id": "asselineau",
+      "engagement": null,
+      "mentions": 1378,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"François Asselineau\" OR \"Asselineau\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 48,
+        "off_topic": 0,
+        "oppose": 37,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 115
+      },
+      "top_topics": [
+        "media invisibility and boycott of Asselineau",
+        "Frexit and sovereignty",
+        "voting intentions and Asselineau president slogans",
+        "rivalry with Dupont-Aignan, Philippot and other sovereignists",
+        "criticism and mockery of Asselineau"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "bonnal",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Sébastien Bonnal\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1034,
+      "candidate_id": "polony",
+      "engagement": null,
+      "mentions": 44,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Natacha Polony\" OR \"Polony\") lang:fr",
+      "sample_size": 26,
+      "sentiment": null,
+      "stance": {
+        "neutral": 8,
+        "off_topic": 0,
+        "oppose": 9,
+        "posts_drawn": 26,
+        "read_all": true,
+        "support": 9
+      },
+      "top_topics": [
+        "presidential preference lists",
+        "employee shareholding",
+        "Christmas greetings and support"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0317,
+      "candidate_id": "riner",
+      "engagement": null,
+      "mentions": 283,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Teddy Riner\" OR \"Riner\") lang:fr",
+      "sample_size": 60,
+      "sentiment": null,
+      "stance": {
+        "neutral": 38,
+        "off_topic": 1,
+        "oppose": 16,
+        "posts_drawn": 60,
+        "read_all": false,
+        "support": 5
+      },
+      "top_topics": [
+        "first campaign meeting in Guadeloupe",
+        "mockery of Riner candidacy",
+        "media coverage and AI videos",
+        "Morocco funding allegations",
+        "defence of Riner against media and rivals"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0714,
+      "candidate_id": "lagarde",
+      "engagement": null,
+      "mentions": 16,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Christine Lagarde\" OR \"Lagarde\") lang:fr",
+      "sample_size": 13,
+      "sentiment": null,
+      "stance": {
+        "neutral": 5,
+        "off_topic": 4,
+        "oppose": 3,
+        "posts_drawn": 13,
+        "read_all": true,
+        "support": 1
+      },
+      "top_topics": [
+        "globalist conspiracy accusations",
+        "Lagarde as a presidential option",
+        "departure from the ECB",
+        "fabricated candidacy claims"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "biaut",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Patrick Biaut\" OR \"Biaut\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    }
+  ],
+  "collected_at": "2026-12-25T01:06:30Z",
+  "double_labels": {
+    "counts": {
+      "neutral": {
+        "neutral": 161,
+        "off_topic": 1,
+        "oppose": 18,
+        "support": 17
+      },
+      "off_topic": {
+        "neutral": 0,
+        "off_topic": 16,
+        "oppose": 4,
+        "support": 0
+      },
+      "oppose": {
+        "neutral": 26,
+        "off_topic": 3,
+        "oppose": 177,
+        "support": 8
+      },
+      "support": {
+        "neutral": 8,
+        "off_topic": 0,
+        "oppose": 7,
+        "support": 94
+      }
+    },
+    "posts": 540
+  },
+  "query_method": "Grok Bot native X search, one query per candidate, lang:fr, routine v3",
+  "rubric_version": "stance-1",
+  "sampling": {
+    "automated_excluded": true,
+    "max_posts_per_author": 2,
+    "method": "random_spread",
+    "posts_per_candidate": 200,
+    "read_all_below": 100,
+    "relabel_share": 0.2,
+    "reposts_excluded": true
+  },
+  "schema_version": "1.0",
+  "window": {
+    "end": "2026-12-25T00:00:00Z",
+    "start": "2026-12-24T12:00:00Z"
+  }
+}
