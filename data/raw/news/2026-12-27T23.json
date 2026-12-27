@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-27T23:18:22Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-27T22:50:25Z",
+      "title": "Clip IA de François Hollande: \"Je trouve que c'est bien d'avoir quelqu'un de connu qui fait parler de notre camp\", estime Romain Eskenazi, député Socialistes et apparentés",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-clip-ia-de-francois-hollande-je-trouve-que-c-est-bien-d-avoir-quelqu-un-de-connu-qui-fait-parler-de-notre-camp-estime-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612270304.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-27T22:46:39Z",
+      "title": "Tensions entre les États-Unis et Cuba: \"Le droit international est pleinement mis en cause\", déclare Fabien Roussel, candidat PCF à l'élection présidentielle",
+      "url": "https://www.bfmtv.com/politique/video-tensions-entre-les-etats-unis-et-cuba-le-droit-international-est-pleinement-mis-en-cause-declare-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612270301.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-27T22:27:37Z",
+      "title": "Teddy Riner: \"Tout le monde a le droit de se présenter, mais ce qui lui manque c'est le travail\", déclare Romain Eskenazi, député Socialistes et apparentés",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-tout-le-monde-a-le-droit-de-se-presenter-mais-ce-qui-lui-manque-c-est-le-travail-declare-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612270294.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-27T22:26:04Z",
+      "title": "Teddy Riner: \"Il a le droit de se présenter, c'est la démocratie, sauf qu’il ne m'a jamais convaincu\", raconte Richard Ramos, député Modem",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-a-le-droit-de-se-presenter-c-est-la-democratie-sauf-qu-il-ne-m-a-jamais-convaincu-raconte-richard-ramos-depute-modem_VN-202612270292.html"
+    }
+  ],
+  "schema_version": "1.0"
+}
