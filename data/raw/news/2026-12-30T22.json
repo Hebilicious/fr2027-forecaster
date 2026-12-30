@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-30T22:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-30T21:17:10Z",
+      "title": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html"
+    },
+    {
+      "candidate_ids": [
+        "le_maire"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« On a retenu trois lignes » : l’ex-ministre de l’Économie Bruno Le Maire revient sur le passage érotique de son roman et le « petit doute » de son éditeur",
+      "url": "https://www.leparisien.fr/politique/on-a-retenu-trois-lignes-lex-ministre-de-leconomie-bruno-le-maire-revient-sur-le-passage-erotique-de-son-roman-et-le-petit-doute-de-son-editeur-30-12-2026-FRDQA7DPB5AOZD3WQOA44HTIKM.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
