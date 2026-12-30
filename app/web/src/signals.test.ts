@@ -340,7 +340,7 @@ const stanceRow = (window_end: string, candidate_id: string, counts: [number, nu
   } satisfies XRow
 }
 
-// 12-hour window ends on a day of October 2026.
+// A window ends on a day of October 2026 (the first drops cover 12 hours).
 const T = (date: number, hour: number) =>
   `2026-10-${String(date).padStart(2, "0")}T${String(hour).padStart(2, "0")}:00:00Z`
 

@@ -378,7 +378,7 @@ fn health(repo: &Repo, now: Timestamp) -> Result<Value> {
             Some(50),
             Cadence::Daily,
         ),
-        ("x", field(&grok_drop, "collected_at"), Some(48), Cadence::Every12Hours),
+        ("x", field(&grok_drop, "collected_at"), Some(36), Cadence::Daily),
         ("events", event.map(|e| e.reported_at), None, Cadence::Every12Hours),
     ];
     let mut collectors = Vec::new();
@@ -662,7 +662,7 @@ fn news_signal(repo: &Repo, sources: &SourcesConfig, since: &str, volume_since: 
     }))
 }
 
-/// The last 28 windows (two weeks at two drops a day) of Grok Bot's X measurements. Stance shares
+/// The last 28 windows (four weeks at one drop a day, two at two) of Grok Bot's X measurements. Stance shares
 /// come with their 95% intervals and the counts behind them, so the page can pool several windows;
 /// `drop_kappa` is the drop's labelling agreement, and `rubric_version` is empty for the first drops,
 /// read for sentiment before the stance rubric.

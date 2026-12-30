@@ -15,4 +15,5 @@ image_urls:
 
 # Candidates shown with initials, and why. The portrait step adds a line here when it finds nothing
 # for a new candidate, and a test fails for a candidate who has neither a file nor a line.
-no_portrait: {}
+no_portrait:
+  biaut: Patrick Biaut has no Wikipedia article and no photo has been added yet; add an address under image_urls and remove this line.
