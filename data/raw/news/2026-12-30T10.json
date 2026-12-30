@@ -1,0 +1,331 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;1e7619b8&#46;1798624818&#46;7ec8fbc\n<P>https&#58;&#47;&#47;errors&",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-30T10:00:15Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-29T18:46:15Z",
+      "title": "Ces millions d’électeurs volatils qui pourraient rebattre les cartes de la présidentielle",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/ces-millions-d-electeurs-volatils-qui-pourraient-rebattre-les-cartes-de-la-presidentielle-20261229"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-29T17:23:13Z",
+      "title": "« Ne pas gaspiller sa voix » : face à Marine Le Pen et Jean-Luc Mélenchon, comment le vote utile a remplacé le vote d’adhésion",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/ne-pas-gaspiller-sa-voix-face-a-marine-le-pen-et-jean-luc-melenchon-comment-le-vote-utile-a-remplace-le-vote-d-adhesion-20261229"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-30T07:00:00Z",
+      "title": "Campagne présidentielle : face à l’extrême droite, les influenceurs à la rescousse des associations",
+      "url": "https://www.liberation.fr/politique/elections/campagne-presidentielle-face-a-lextreme-droite-les-influenceurs-a-la-rescousse-des-associations-20261230_PQTA5R2AL5BEXAE7HSW4NE2THY/"
+    },
+    {
+      "candidate_ids": [
+        "bardella",
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-29T14:27:41Z",
+      "title": "Crise Bardella-Le Pen, disques antisémites et «brebis galeuses» : retour sur les révélations de Frontal qui ont marqué 2026",
+      "url": "https://www.liberation.fr/politique/crise-bardella-le-pen-disques-antisemites-et-brebis-galeuses-retour-sur-les-revelations-de-frontal-qui-ont-marque-2026-20261229_4AGWWGZOVBAIRKDVUEBAOIQR6Q/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-29T07:00:00Z",
+      "title": "Plus autoritaire que libéral, David Lisnard se montre réactionnaire et contradictoire",
+      "url": "https://www.liberation.fr/politique/plus-autoritaire-que-liberal-david-lisnard-se-montre-reactionnaire-et-contradictoire-20261229_GI4VLZEIZ5BNNAZMAPAW7KMNKY/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-30T08:23:07Z",
+      "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+      "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-29T09:47:32Z",
+      "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-30T08:59:44Z",
+      "title": "David Lisnard, candidat à la présidentielle 2027, propose de rétablir le septennat \"renouvelable une fois\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois_VN-202612300213.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-30T07:31:10Z",
+      "title": "L'ÉDITO POLITIQUE - La bataille pour le second tour entre David Lisnard et Jean-Luc Mélenchon toujours d'actualité?",
+      "url": "https://www.bfmtv.com/politique/video-l-edito-politique-la-bataille-pour-le-second-tour-entre-david-lisnard-et-jean-luc-melenchon-toujours-d-actualite_VN-202612300143.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-29T21:27:28Z",
+      "title": "LIGNE ROUGE - Ambition Élysée: Raphaël Glucksmann, la fabrique d’un candidat",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-raphael-glucksmann-la-fabrique-d-un-candidat_VN-202612290515.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-29T20:39:51Z",
+      "title": "LIGNE ROUGE - Ambition Élysée: Marine Le Pen, favorite envers et contre tout",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-marine-le-pen-favorite-envers-et-contre-tout_VN-202612290503.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-29T18:11:43Z",
+      "title": "LIGNE ROUGE - \"Raphaël Glucksmann, une course de fond à travers la France\"",
+      "url": "https://www.bfmtv.com/politique/parti-socialiste/video-ligne-rouge-raphael-glucksmann-une-course-de-fond-a-travers-la-france_VN-202612290441.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-29T17:35:58Z",
+      "title": "LIGNE ROUGE - \"Marine Le Pen: opération séducton auprès du monde rural\"",
+      "url": "https://www.bfmtv.com/politique/video-ligne-rouge-marine-le-pen-operation-seducton-aupres-du-monde-rural_VN-202612290419.html"
+    },
+    {
+      "candidate_ids": [
+        "bertrand",
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-29T09:51:28Z",
+      "title": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-29T08:50:11Z",
+      "title": "\"Une ligne rouge\": soutien de David Lisnard, Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo en raison de son \"alliance\" avec l'AFD au Parlement européen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/une-ligne-rouge-soutien-de-david-lisnard-guillaume-kasbarian-exclut-un-rapprochement-avec-sarah-knafo-en-raison-de-son-alliance-avec-l-afd-au-parlement-europeen_AV-202612290177.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Ça le met en première ligne » : Jean-Luc Mélenchon reprend sa campagne et se pose en principal défenseur de Cuba",
+      "url": "https://www.leparisien.fr/elections/presidentielle/ca-le-met-en-premiere-ligne-jean-luc-melenchon-reprend-sa-campagne-et-se-pose-en-principal-defenseur-de-cuba-29-12-2026-2Y5FYLWSCBFW3FNFMTE2NUEVHM.php"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Une ligne rouge a été franchie », fustige Teddy Riner après les frappes américaines sur Cuba",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-ligne-rouge-a-ete-franchie-fustige-teddy-riner-apres-les-frappes-americaines-sur-cuba-29-12-2026-AQRDROWGIFE4BDVGD76AXBX2MY.php"
+    },
+    {
+      "candidate_ids": [
+        "villepin"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Dominique de Villepin accuse Washington de « déstabiliser l’ordre mondial » après les frappes à Cuba",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-washington-de-destabiliser-lordre-mondial-apres-les-frappes-a-cuba-29-12-2026-UVXARBZBOJDXRDTQKS2R76WMLU.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : vers un rapprochement entre Lisnard et Knafo ? Il y a une « ligne rouge », assure Guillaume Kasbarian",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-29T09:25:27Z",
+      "title": "Présidentielle 2027 : David Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
+      "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-29T10:13:40Z",
+      "title": "Retailleau, Mélenchon, Le Pen, Glucksmann… Avec quelle figure politique souhaiteriez-vous dîner ?",
+      "url": "https://www.20minutes.fr/politique/4272529-20261229-retailleau-melenchon-pen-glucksmann-figure-politique-souhaiteriez-diner"
+    }
+  ],
+  "schema_version": "1.0"
+}
