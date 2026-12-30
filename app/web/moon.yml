@@ -6,7 +6,7 @@ project:
   title: "Web UI"
   description: "The local Vue app: reads only the fr2027 serve API."
 
-# .intlayer/ is shared by every task below that sets `mutex: "intlayer"`, and `vite build` deletes and rebuilds
+# .intlayer/ is shared by every task below that sets `lock: { type: "mutex", name: "intlayer" }`, and `vite build` deletes and rebuilds
 # all of it (vite-intlayer prepares with `clean: true` for a build), so those tasks never run at the same time:
 # a type check reading .intlayer/types while the build wipes it sees the `Locale` type of every locale Intlayer
 # knows, and fails.
@@ -27,7 +27,7 @@ tasks:
       ]
     outputs: ["dist"]
     options:
-      mutex: "intlayer"
+      lock: { type: "mutex", name: "intlayer" }
 
   # The *.content.ts dictionaries, compiled into .intlayer/ with the types that make `useIntlayer` typed.
   # Not cached: Intlayer updates .intlayer/ in place, writing only the files that changed and each one
@@ -40,7 +40,7 @@ tasks:
     inputs: ["src/**/*.content.ts", "intlayer.config.ts", "package.json", "/pnpm-lock.yaml"]
     options:
       cache: false
-      mutex: "intlayer"
+      lock: { type: "mutex", name: "intlayer" }
 
   articles:
     description: "Refresh src/articles.ts, each candidate's Wikipedia article in every site language, from config/sources.yaml."
@@ -65,7 +65,7 @@ tasks:
     deps: ["~:dictionaries"]
     inputs: ["src/**/*.content.ts", "intlayer.config.ts"]
     options:
-      mutex: "intlayer"
+      lock: { type: "mutex", name: "intlayer" }
 
   dev:
     description: "Vite dev server with hot reload; proxies /api to fr2027 serve (FR2027_API overrides the address)."
@@ -82,7 +82,7 @@ tasks:
     deps: ["~:dictionaries"]
     inputs: ["src/**/*", "intlayer.config.ts", "tsconfig.json", "vize.config.json", "package.json", "/pnpm-lock.yaml"]
     options:
-      mutex: "intlayer"
+      lock: { type: "mutex", name: "intlayer" }
 
   lint:
     description: "Lint Vue files with vize."
@@ -97,7 +97,7 @@ tasks:
     deps: ["~:dictionaries"]
     inputs: ["src/**/*", "vite.config.ts", "intlayer.config.ts", "package.json", "/pnpm-lock.yaml"]
     options:
-      mutex: "intlayer"
+      lock: { type: "mutex", name: "intlayer" }
 
   # No shell for the two format tasks: bash would expand src/**/*.vue as src/*/*.vue (no globstar),
   # skipping src/App.vue and nested folders. vize expands the glob itself.
