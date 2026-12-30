@@ -1,0 +1,171 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-22T09:18:21Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-22T09:00:16Z",
+      "title": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html"
+    },
+    {
+      "candidate_ids": [
+        "le_maire",
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-22T08:57:40Z",
+      "title": "Bruno Le Maire renonce à la présidentielle et défend les positions de David Lisnard",
+      "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T08:54:55Z",
+      "title": "\"Les propositions de David Lisnard risquent de mettre à mal l'accessibilité à la Sécurité sociale\", estime Xavier Iacovelli, soutien de Gabriel Attal",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-propositions-de-david-lisnard-risquent-de-mettre-a-mal-l-accessibilite-a-la-securite-sociale-estime-xavier-iacovelli-soutien-de-gabriel-attal_VN-202612220240.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T08:52:20Z",
+      "title": "Amine Kessaci annonce quitter le parti des Écologistes après l'accord signé avec LFI",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-annonce-quitter-le-parti-des-ecologistes-apres-l-accord-signe-avec-lfi_VN-202612220243.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T08:36:55Z",
+      "title": "Amine Kessaci, ancien porte-parole des Écologistes, se dit \"ravi d'accueillir Raphaël Glucksmann à Marseille\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-ancien-porte-parole-des-ecologistes-se-dit-ravi-d-accueillir-raphael-glucksmann-a-marseille_VN-202612220224.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T08:35:43Z",
+      "title": "\"Je quitte les Écologistes\", annonce Amine Kessaci après l'accord entre les Écologistes et La France insoumise",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-quitte-les-ecologistes-annonce-amine-kessaci-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_VN-202612220223.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T08:33:56Z",
+      "title": "\"Je ne me retrouve pas dans ce combat que porte La France insoumise\", assure Amine Kessaci, ancien porte-parole des Écologistes",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-me-retrouve-pas-dans-ce-combat-que-porte-la-france-insoumise-assure-amine-kessaci-ancien-porte-parole-des-ecologistes_VN-202612220222.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T08:31:55Z",
+      "title": "\"Jamais je ne pourrais militer pour LFI\", déclare Amine Kessaci",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jamais-je-ne-pourrais-militer-pour-lfi-declare-amine-kessaci_VN-202612220221.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-22T09:07:56Z",
+      "title": "Florange s’est-il vraiment moins bien porté sous le mandat de François Hollande, comme l'affirme Raphaël Glucksmann ?",
+      "url": "https://www.20minutes.fr/politique/4271398-20261222-florange-vraiment-moins-bien-porte-sous-mandat-francois-hollande-comme-affirme-raphael-glucksmann"
+    }
+  ],
+  "schema_version": "1.0"
+}

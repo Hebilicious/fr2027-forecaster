@@ -1,0 +1,155 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T09:18:18Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-17T09:14:54Z",
+      "title": "EN DIRECT, présidentielle 2027 | La décision de la Cour de cassation « fragilise incontestablement les moyens des avocats de Marine Le Pen »",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-17T08:34:05Z",
+      "title": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "zemmour"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-17T08:50:30Z",
+      "title": "Présidentielle 2027 : et si Knafo finissait par rallier Lisnard ?",
+      "url": "https://www.liberation.fr/politique/presidentielle-2027-et-si-knafo-finissait-par-rallier-lisnard-20261217_2VTCFC2OZJEELOTSIAZYLVZVHY/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-17T08:56:18Z",
+      "title": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-17T08:54:08Z",
+      "title": "Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le \"8h30 franceinfo\" d'Éric Dupond-Moretti",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T09:11:38Z",
+      "title": "L'ÉDITO POLITIQUE - Présidentielle: David Lisnard cale dans un nouveau sondage, tandis que la gauche retrouve des couleurs",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-david-lisnard-cale-dans-un-nouveau-sondage-tandis-que-la-gauche-retrouve-des-couleurs_VN-202612170339.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-17T08:54:44Z",
+      "title": "Présidentielle 2027 : « Il y aura des décisions à prendre »… François Hollande poursuit sa vraie-fausse campagne",
+      "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne"
+    }
+  ],
+  "schema_version": "1.0"
+}

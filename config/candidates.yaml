@@ -4,7 +4,7 @@
 # Each candidate belongs to exactly one slot. A slot draws at most one option, and an option lists
 # the candidates who run together; 1 - sum(p) is the chance nobody from the slot runs.
 schema_version: "1.0"
-as_of: 2026-12-08
+as_of: 2026-12-15
 blocs: [far_left, left, centre, right, far_right, other]
 candidates:
   - id: arthaud
@@ -126,15 +126,17 @@ candidates:
     name: "Marine Tondelier"
     party: "Les Écologistes (LE)"
     bloc: left
-    status: declared
+    status: withdrawn
     declared_on: 2025-10-22
-    notes: "Declared 22 Oct 2025, designated by Les Ecologistes on 8 Dec 2025 (86%) to run in the 'gauche unitaire' primary planned for 11 Oct 2026. That primary collapsed in July 2026 after PS members chose a closed PS-PP-GRS primary (9 Jul, 55.5%). As of a 21 Jul 2026 summary she was consulting her party on an autonomous candidacy; no later confirmation or withdrawal found. Still tested in nearly all polls (2-7%)."
+    notes: "Declared 22 Oct 2025 and designated by Les Écologistes on 8 Dec 2025. Withdrew on 13 December 2026 after party members approved the coalition agreement with La France insoumise by 67%, rallying to Jean-Luc Mélenchon (franceinfo/AFP, Le Parisien)."
     sources:
       - url: "https://www.franceinfo.fr/elections/presidentielle/la-patronne-des-ecologistes-marine-tondelier-se-declare-candidate-a-l-election-presidentielle-de-2027_7568824.html"
         date: 2025-10-22
       - url: "https://votons-2027.fr/primaires-presidentielle-2027"
         date: 2026-07-21
         note: "page states it is dated 21 Jul 2026"
+      - url: "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html"
+        date: 2026-12-13
   - id: ruffin
     name: "François Ruffin"
     party: "Debout !"
@@ -479,9 +481,9 @@ slots:
     options:
       - { run: [roussel], p: 0.8 }
   - id: tondelier
-    rationale: "Designated by Les Écologistes for a unity primary that collapsed in July 2026; no later confirmation or withdrawal found."
+    rationale: "Withdrew on 13 December 2026 after Les Écologistes members approved the coalition agreement with La France insoumise by 67%, rallying to Jean-Luc Mélenchon (franceinfo/AFP, Le Parisien). Remains in the slot at p 0."
     options:
-      - { run: [tondelier], p: 0.55 }
+      - { run: [tondelier], p: 0 }
   - id: ruffin
     rationale: "Withdrew on 21 November 2026, taking note of the impasse of his campaign after failing to secure a broad left primary; remains in the slot at p 0."
     options:

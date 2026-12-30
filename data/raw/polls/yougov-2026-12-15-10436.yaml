@@ -1,0 +1,152 @@
+schema_version: "1.0"
+poll_id: yougov-2026-12-15-10436
+firm: yougov
+sponsor: Le HuffPost
+field_start: "2026-12-09"
+field_end: "2026-12-15"
+published_at: "2026-12-17"
+sample_size: 1135
+method: online
+population: likely
+source_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-17T20:34:03Z"
+entry: primary
+notes: "Entered from Commission notice 10436, dated 17 December 2026. Online, 9-15 December 2026, for Le HuffPost: 1,135 adults, of whom 1,045 are registered voters. Voting intentions are among decided voters (registered, not certain not to vote, and naming a candidate); weighted shares as published. Six first-round hypotheses and six runoffs."
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-17T20:32Z
+  skill_version: polls-2
+scenarios:
+- label: Hypothèse 1
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 2
+    attal: 4
+    dupont_aignan: 3
+    glucksmann: 12
+    le_pen: 31
+    lisnard: 15
+    melenchon: 15
+    philippe: 5
+    retailleau: 4
+    roussel: 3
+    tondelier: 2
+    villepin: 2
+    zemmour: 3
+- label: Hypothèse 2 – G. Attal
+  round: 1
+  scenario_id: S2
+  shares:
+    arthaud: 1
+    attal: 5
+    dupont_aignan: 2
+    glucksmann: 12
+    le_pen: 34
+    lisnard: 18
+    melenchon: 15
+    roussel: 3
+    tondelier: 3
+    villepin: 3
+    zemmour: 4
+- label: Hypothèse 3 – E. Philippe
+  round: 1
+  scenario_id: S3
+  shares:
+    arthaud: 2
+    dupont_aignan: 2
+    glucksmann: 12
+    le_pen: 33
+    lisnard: 17
+    melenchon: 14
+    philippe: 7
+    roussel: 3
+    tondelier: 2
+    villepin: 4
+    zemmour: 4
+- label: Hypothèse 4 – D. Lisnard
+  round: 1
+  scenario_id: S4
+  shares:
+    arthaud: 1
+    dupont_aignan: 3
+    glucksmann: 14
+    le_pen: 35
+    lisnard: 20
+    melenchon: 16
+    roussel: 3
+    villepin: 5
+    zemmour: 4
+- label: Hypothèse 5 – E. Philippe seul
+  round: 1
+  scenario_id: S5
+  shares:
+    arthaud: 2
+    dupont_aignan: 4
+    glucksmann: 15
+    le_pen: 39
+    melenchon: 16
+    philippe: 12
+    roussel: 3
+    villepin: 5
+    zemmour: 5
+- label: Hypothèse 6
+  round: 1
+  scenario_id: S6
+  shares:
+    arthaud: 1
+    attal: 3
+    dupont_aignan: 2
+    glucksmann: 12
+    le_pen: 32
+    lisnard: 14
+    melenchon: 13
+    philippe: 6
+    polony: 1
+    retailleau: 4
+    riner: 1
+    roussel: 2
+    tondelier: 2
+    villepin: 2
+    zemmour: 4
+- label: Édouard Philippe vs Marine Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 58
+    philippe: 42
+- label: Marine Le Pen vs Raphaël Glucksmann
+  round: 2
+  scenario_id: H2
+  shares:
+    glucksmann: 44
+    le_pen: 56
+- label: Jean-Luc Mélenchon vs Marine Le Pen
+  round: 2
+  scenario_id: H3
+  shares:
+    le_pen: 67
+    melenchon: 33
+- label: Gabriel Attal vs Marine Le Pen
+  round: 2
+  scenario_id: H4
+  shares:
+    attal: 40
+    le_pen: 60
+- label: Édouard Philippe vs Jean-Luc Mélenchon
+  round: 2
+  scenario_id: H5
+  shares:
+    melenchon: 38
+    philippe: 62
+- label: Marine Le Pen vs David Lisnard
+  round: 2
+  scenario_id: H6
+  shares:
+    le_pen: 53
+    lisnard: 47

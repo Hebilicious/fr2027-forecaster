@@ -1,0 +1,127 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-21T06:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "zemmour"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-21T06:00:00Z",
+      "title": "« David Lisnard est-il un nouveau Zemmour ou un nouveau Macron ? » : la cacophonie du RN face au candidat Nouvelle Énergie",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/david-lisnard-est-il-un-nouveau-zemmour-ou-un-nouveau-macron-la-cacophonie-du-rn-face-au-candidat-nouvelle-energie-20261221"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-21T05:45:00Z",
+      "title": "La France, mais quelle France… Celle des slogans et des canons ? par Denis Pingaud",
+      "url": "https://www.liberation.fr/idees-et-debats/opinions/la-france-mais-quelle-france-celle-des-slogans-et-des-canons-par-denis-pingaud-20261221_PJWRJZM43ZHGLBMQQBOV4Q53HU/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-21T06:08:20Z",
+      "title": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027: face à David Lisnard, Marine Le Pen tire à boulet rouge",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

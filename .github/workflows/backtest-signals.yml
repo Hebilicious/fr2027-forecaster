@@ -96,7 +96,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           persist-credentials: false
-      - uses: moonrepo/setup-toolchain@261c62cb5b0f580c7be7c8cd0f023a2e96756095 # v0.6.4
+      - uses: titon/setup-toolchain@c4aa12fe097d6e6170213db1e7dbe63ab1e23955 # v0.6.6
         with:
           auto-install: true
       # The runner image's rustup may hold the pinned channel without cargo; reinstall it then.

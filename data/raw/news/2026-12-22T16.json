@@ -1,0 +1,141 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-22T16:18:25Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-22T15:26:37Z",
+      "title": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
+      "url": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-22T15:19:23Z",
+      "title": "L’improbable ascension de Stéphane Séjourné, de «Mister nobody» à baron noir de la macronie",
+      "url": "https://www.liberation.fr/politique/limprobable-ascension-de-stephane-sejourne-de-mister-nobody-a-baron-noir-de-la-macronie-20261222_WITIYQZY5NE6LCRWKVW7YYHQZU/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T15:44:59Z",
+      "title": "Présidentielle 2027: le militant anti-narcotrafic Amine Kessaci annonce \"rejoindre Raphaël Glucksmann\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-militant-anti-narcotrafic-amine-kessaci-annonce-rejoindre-raphael-glucksmann_VN-202612220489.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Fake news » : David Lisnard dément avoir fait nettoyer les plages de Cannes à la javel pour lutter contre le Covid",
+      "url": "https://www.leparisien.fr/politique/fake-news-david-lisnard-dement-avoir-fait-nettoyer-les-plages-de-cannes-a-la-javel-pour-lutter-contre-le-covid-22-12-2026-L4H2Q7UHUZFGLCKVZUQ3BTRVNU.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-22T16:01:39Z",
+      "title": "Présidentielle 2027 : Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann",
+      "url": "https://www.20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "tondelier"
+      ],
+      "feed": "france24-france",
+      "published_at": "2026-12-22T15:17:44Z",
+      "title": "Opposé au ralliement des Écologistes à LFI, le militant Amine Kessaci rallie Raphaël Glucksmann",
+      "url": "https://www.france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann"
+    }
+  ],
+  "schema_version": "1.0"
+}

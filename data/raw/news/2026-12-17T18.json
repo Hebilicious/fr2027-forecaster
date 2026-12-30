@@ -1,0 +1,137 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T18:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-17T18:05:27Z",
+      "title": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-edouard-philippe-campe-la-stature-face-a-la-rupture-20261217_54RDVS6A7RH47OPKKOWDRAE66Q/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-17T17:43:15Z",
+      "title": "Marine Le Pen, \"extrêmement zen\"? \"On/Off\", épisode 14",
+      "url": "https://www.franceinfo.fr/elections/marine-le-pen-extremement-zen-on-off-episode-14_8333196.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T17:43:03Z",
+      "title": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
+      "url": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-renaud-muselier-demande-a-bruno-retailleau-et-gabriel-attal-a-se-retirer-de-la-course_VN-202612170766.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : en visite à Florange, Raphaël Glucksmann plaide pour la relance de l’industrie française",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-visite-a-florange-raphael-glucksmann-plaide-pour-la-relance-de-lindustrie-francaise-17-12-2026-JHICV4PKDZAAHA4P3SNGK4TW3M.php"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "hollande",
+        "philippe"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-17T17:15:10Z",
+      "title": "« Il n’a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le jeu",
+      "url": "https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu"
+    }
+  ],
+  "schema_version": "1.0"
+}

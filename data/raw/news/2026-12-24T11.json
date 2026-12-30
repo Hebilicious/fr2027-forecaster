@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-24T11:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-24T11:00:10Z",
+      "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-24T10:40:23Z",
+      "title": "EN DIRECT – Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
+      "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "franceinfo-presidentielle",
+      "published_at": "2026-12-24T11:12:49Z",
+      "title": "Teddy Riner organise son premier meeting de campagne pour la présidentielle en Guadeloupe, samedi",
+      "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html"
+    },
+    {
+      "candidate_ids": [
+        "batho",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-24T10:28:14Z",
+      "title": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html"
+    }
+  ],
+  "schema_version": "1.0"
+}

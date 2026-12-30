@@ -1,0 +1,144 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-20T10:18:17Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-20T09:58:55Z",
+      "title": "Présidentielle 2027 : face à la percée de David Lisnard, Edouard Philippe continue de faire le pari du sérieux",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-20T10:09:20Z",
+      "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-20T09:00:52Z",
+      "title": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T09:36:23Z",
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon et David Lisnard tous deux en progression et presque à égalité pour le second tour, selon un sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-tous-deux-en-progression-et-presque-a-egalite-pour-le-second-tour-selon-un-sondage_AN-202612200132.html"
+    },
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T09:23:18Z",
+      "title": "\"Tout est loin d'être terminé\": Édouard Philippe se laisse \"trois mois pour démontrer sa capacité à rompre\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/tout-est-loin-d-etre-termine-edouard-philippe-se-laisse-trois-mois-pour-demontrer-sa-capacite-a-rompre_AN-202612200126.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

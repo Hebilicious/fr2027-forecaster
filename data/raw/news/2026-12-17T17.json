@@ -1,0 +1,131 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T17:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-17T16:54:20Z",
+      "title": "EN DIRECT – Les anciens insoumis de l’Après appellent à voter Mélenchon pour la présidentielle",
+      "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T17:03:57Z",
+      "title": "Présidentielle 2027: \"sans taire leurs critiques\", les ex-insoumis de l’Après appellent à voter Jean-Luc Mélenchon",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-sans-taire-leurs-critiques-les-ex-insoumis-de-l-apres-appellent-a-voter-jean-luc-melenchon_AD-202612170707.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T16:49:24Z",
+      "title": "LES ÉCLAIREURS - Comment les intentions de vote pour Marine Le Pen ont-elles évolué depuis sa première condamnation?",
+      "url": "https://www.bfmtv.com/politique/video-les-eclaireurs-comment-les-intentions-de-vote-pour-marine-le-pen-ont-elles-evolue-depuis-sa-premiere-condamnation_VN-202612170691.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-17T17:06:37Z",
+      "title": "Présidentielle 2027 : Malgré la polémique, LFI publie un livret « Convainquez vos parents » pour Noël",
+      "url": "https://www.20minutes.fr/politique/4270787-20261217-presidentielle-2027-malgre-polemique-lfi-publie-livret-convainquez-parents-noel"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-17T16:42:37Z",
+      "title": "448.000 euros pour Nouvelle Energie, le parti de David Lisnard, Renaud Muselier qui quitte Renaissance… Les surprises du rattachement politique 2027",
+      "url": "https://www.publicsenat.fr/actualites/parlementaire/448-000-euros-pour-nouvelle-energie-le-parti-de-david-lisnard-renaud-muselier-qui-quitte-renaissance-les-surprises-du-rattachement-politique-2027"
+    }
+  ],
+  "schema_version": "1.0"
+}

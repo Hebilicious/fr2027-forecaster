@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-21T11:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-21T10:40:27Z",
+      "title": "Mettre en concurrence l’Assurance maladie avec le privé, comme le propose Lisnard ? «Sans régulation, ça ne peut que créer de gros dégâts»",
+      "url": "https://www.liberation.fr/societe/sante/mettre-en-concurrence-lassurance-maladie-avec-le-prive-comme-le-propose-lisnard-sans-regulation-ca-ne-peut-que-creer-de-gros-degats-20261221_47NVVBMXANFQREHRWISPPFPC7E/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-21T10:57:27Z",
+      "title": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-21T06:59:40Z",
+      "title": "EN DIRECT Présidentielle 2027 : Lisnard talonne toujours Mélenchon, Philippe ne remonte pas…",
+      "url": "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage"
+    }
+  ],
+  "schema_version": "1.0"
+}

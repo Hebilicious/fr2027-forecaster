@@ -1,0 +1,123 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-20T14:18:09Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-20T13:32:06Z",
+      "title": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
+      "url": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T13:41:20Z",
+      "title": "“Il y a une certaine forme de rupture qui plaît”: Hervé Marseille, président de l’UDI, n’exclut pas de soutenir David Lisnard pour la présidentielle",
+      "url": "https://www.bfmtv.com/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-de-l-udi-n-exclut-pas-de-soutenir-david-lisnard-pour-la-presidentielle_AN-202612200241.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T13:23:03Z",
+      "title": "Présidentielle : être le “David Lisnard de gauche?\": “Je le souhaite”, répond Fabien Roussel (PCF)",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-etre-le-david-lisnard-de-gauche-je-le-souhaite-repond-fabien-roussel-pcf_VN-202612200229.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "L’ancien maire de Nice Jacques Peyrat, compagnon de route de Jean-Marie Le Pen, est mort à 95 ans",
+      "url": "https://www.leparisien.fr/alpes-maritimes-06/lancien-maire-de-nice-jacques-peyrat-compagnon-de-route-de-jean-marie-le-pen-est-mort-a-95-ans-20-12-2026-ZCY5BT2OIZC7RFR4KJWREZEJHM.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

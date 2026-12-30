@@ -1,0 +1,270 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-20T12:18:02Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-20T11:35:02Z",
+      "title": "«Je ne cherche pas la lumière» : Matthieu Pigasse renonce à sa candidature et appelle à une coalition derrière Mélenchon",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:14:05Z",
+      "title": "Droit de vote à 16 ans: \"Que l'on puisse voter à 16 ans, pourquoi pas, mais que l'on puisse baisser la majorité à 16 ans, ça me gêne\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-droit-de-vote-a-16-ans-que-l-on-puisse-voter-a-16-ans-pourquoi-pas-mais-que-l-on-puisse-baisser-la-majorite-a-16-ans-ca-me-gene-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200206.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:13:26Z",
+      "title": "Fabien Roussel, candidat PCF à la présidentielle, appelle à ce que \"les débats politiques en famille à Noël se passent avec bienveillance\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-appelle-a-ce-que-les-debats-politiques-en-famille-a-noel-se-passent-avec-bienveillance_VN-202612200205.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:12:52Z",
+      "title": "Fabien Roussel: \"Moi président de la République, je ne mettrai pas fin aux investissements annoncés\" sur le nucléaire",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-moi-president-de-la-republique-je-ne-mettrai-pas-fin-aux-investissements-annonces-sur-le-nucleaire_VN-202612200204.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:11:36Z",
+      "title": "Florange: \"Un des symboles du renoncement\" selon Fabien Roussel, candidat PCF à la présidentielle, qui plaide pour \"la reconstruction d’une véritable filière industrielle\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-florange-un-des-symboles-du-renoncement-selon-fabien-roussel-candidat-pcf-a-la-presidentielle-qui-plaide-pour-la-reconstruction-d-une-veritable-filiere-industrielle_VN-202612200203.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:09:41Z",
+      "title": "Fabien Roussel: Raphaël Glucksmann fait \"un choix de campagne avec des propositions qui s’éloignent de la gauche, et c’est regrettable”, “on ne peut pas faire du en même temps”",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-raphael-glucksmann-fait-un-choix-de-campagne-avec-des-propositions-qui-s-eloignent-de-la-gauche-et-c-est-regrettable-on-ne-peut-pas-faire-du-en-meme-temps_VN-202612200202.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:08:14Z",
+      "title": "Coalition entre Les Écologistes et LFI: \"Je ne veux pas m'en mêler pas\", balaie Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-entre-les-ecologistes-et-lfi-je-ne-veux-pas-m-en-meler-pas-balaie-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200201.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:07:15Z",
+      "title": "Être le \"David Lisnard de gauche\" pour la présidentielle? : \"Je le souhaite, répond Fabien Roussel, candidat PCF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-etre-le-david-lisnard-de-gauche-pour-la-presidentielle-je-le-souhaite-repond-fabien-roussel-candidat-pcf_VN-202612200199.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:00:20Z",
+      "title": "Présidentielle: \"Je suis différent de Jean-Luc Mélenchon\", affirme Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-different-de-jean-luc-melenchon-affirme-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200195.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:59:34Z",
+      "title": "Sondages sur les intentions de vote: \"Je continue de me battre, car j'ai des convictions\", assure Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondages-sur-les-intentions-de-vote-je-continue-de-me-battre-car-j-ai-des-convictions-assure-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200193.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:57:58Z",
+      "title": "Dates de la présidentielle: \"Je souhaite qu'il y ait un consensus\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:56:45Z",
+      "title": "Budget: \"C'est toujours aux même qu'on demande de payer\", fustige Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-c-est-toujours-aux-meme-qu-on-demande-de-payer-fustige-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200191.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:56:37Z",
+      "title": "Présidentielle: Fabien Roussel espère \"bousculer la gauche\" et faire une \"percée\" dans les sondages en s'inspirant de celle de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-fabien-roussel-espere-bousculer-la-gauche-et-faire-une-percee-dans-les-sondages-en-s-inspirant-de-celle-de-david-lisnard_AN-202612200189.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:55:04Z",
+      "title": "Budget : “La santé n’a pas de prix”, affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-la-sante-n-a-pas-de-prix-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200190.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:45:36Z",
+      "title": "Patients en affection longue durée imposés: \"S'en prendre aux malades du cancer, c'est indigne\", déplore Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-patients-en-affection-longue-duree-imposes-s-en-prendre-aux-malades-du-cancer-c-est-indigne-deplore-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200183.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:41:22Z",
+      "title": "Budget : le Rassemblement national \"protège le gouvernement\" en ne votant pas la censure, estime Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:40:28Z",
+      "title": "Acronyme \"ACAB\" : \"All communists are beautiful” (Tous les communistes sont beaux), lance Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-acronyme-acab-all-communists-are-beautiful-tous-les-communistes-sont-beaux-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200181.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:30:44Z",
+      "title": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF: \"Nous soutenons les commerçants\", qui subissent aussi \"la perte de pouvoir d'achat\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf-nous-soutenons-les-commercants-qui-subissent-aussi-la-perte-de-pouvoir-d-achat_VN-202612200178.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:28:48Z",
+      "title": "Projet de loi \"casseurs-payeurs\": \"Je ne pense pas que les députés communistes vont le voter\", déclare Fabien Roussel qui juge inutile de \"durcir la loi\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-de-loi-casseurs-payeurs-je-ne-pense-pas-que-les-deputes-communistes-vont-le-voter-declare-fabien-roussel-qui-juge-inutile-de-durcir-la-loi_VN-202612200177.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T11:26:25Z",
+      "title": "Manifestations : Fabien Roussel, candidat PCF à l’élection présidentielle, demande l'amnistie des jeunes \"qui n'ont pas été pris en train de piller ou d'agresser des forces de l'ordre\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-manifestations-fabien-roussel-candidat-pcf-a-l-election-presidentielle-demande-l-amnistie-des-jeunes-qui-n-ont-pas-ete-pris-en-train-de-piller-ou-d-agresser-des-forces-de-l-ordre_VN-202612200176.html"
+    }
+  ],
+  "schema_version": "1.0"
+}

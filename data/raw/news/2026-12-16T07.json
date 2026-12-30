@@ -1,0 +1,122 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T07:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-16T07:00:39Z",
+      "title": "Présidentielle 2027 : Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans l’outre-mer et en Corse",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html"
+    },
+    {
+      "candidate_ids": [
+        "zemmour"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-16T07:00:00Z",
+      "title": "Lecanuet, Chirac, Macron, Chevènement, Bayrou, Zemmour… Les heurs divers des « troisièmes hommes »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/lecanuet-chirac-macron-chevenement-bayrou-zemmour-les-heurs-divers-des-troisiemes-hommes-20261216"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-16T06:36:20Z",
+      "title": "Marine Le Pen : Ce qu’implique la question prioritaire de constitutionnalité pour la candidate du RN",
+      "url": "https://www.20minutes.fr/politique/4270356-20261216-marine-pen-candidate-peut-sauver-candidature-grace-question-prioritaire-constitutionnalite"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-16T05:20:16Z",
+      "title": "EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026…",
+      "url": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026"
+    }
+  ],
+  "schema_version": "1.0"
+}

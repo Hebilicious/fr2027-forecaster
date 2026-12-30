@@ -1,0 +1,153 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-22T18:19:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "bardella"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-22T17:58:26Z",
+      "title": "A Orléans, l’hymne de manif «On fait caca sur Bardella» ambiance la fête de l’école Charles-Pensée mais fait bondir le maire, le RN et le rectorat",
+      "url": "https://www.liberation.fr/politique/a-orleans-lhymne-de-manif-on-fait-caca-sur-bardella-ambiance-une-fete-decole-mais-fait-bondir-le-maire-lextreme-droite-et-le-rectorat-20261222_GJKF2NB4KJGOTEDZVY747RBROU/"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-22T18:05:08Z",
+      "title": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T18:00:47Z",
+      "title": "David Lisnard veut réformer l'assurance-maladie: \"On voit que le système, aujourd'hui, ne fonctionne plus\", explique Florian Dussoulier, soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-on-voit-que-le-systeme-aujourd-hui-ne-fonctionne-plus-explique-florian-dussoulier-soutien-de-david-lisnard_VN-202612220582.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T17:58:16Z",
+      "title": "David Lisnard veut réformer l'assurance-maladie: \"Cela pourrait créer un système à deux vitesses\", déclare Guilhem Carayon, vice-président délégué de l'UDR",
+      "url": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-cela-pourrait-creer-un-systeme-a-deux-vitesses-declare-guilhem-carayon-vice-president-delegue-de-l-udr_VN-202612220579.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "guedj",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T17:56:55Z",
+      "title": "David Lisnard veut réformer l'assurance-maladie: \"Il y a des économies à faire dans la Sécurité sociale mais pas en changeant le mode de gestion\", affirme Jérôme Guedj, député PS de l’Essonne et porte-parole de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-il-y-a-des-economies-a-faire-dans-la-securite-sociale-mais-pas-en-changeant-le-mode-de-gestion-affirme-jerome-guedj-depute-ps-de-l-essonne-et-porte-parole-de-raphael-glucksmann_VN-202612220576.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T17:33:34Z",
+      "title": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-rejoint-raphael-glucksmann-c-est-aussi-courageux-de-rallier-le-projet-de-jean-luc-melenchon-que-celui-de-raphael-glucksmann-pointe-benoit-biteau-depute-ecologiste-et-social_VN-202612220562.html"
+    },
+    {
+      "candidate_ids": [
+        "le_maire",
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Rien de pire que son soutien » : pourquoi le pas de Bruno Le Maire vers David Lisnard sème déjà la zizanie à droite",
+      "url": "https://www.leparisien.fr/elections/presidentielle/rien-de-pire-que-son-soutien-pourquoi-le-pas-de-bruno-le-maire-vers-david-lisnard-seme-deja-la-zizanie-a-droite-22-12-2026-3W5AVKXEZJDOPH4HZYUFG3EFBM.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

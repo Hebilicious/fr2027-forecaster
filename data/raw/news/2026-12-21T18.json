@@ -1,0 +1,105 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-21T18:18:09Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_maire",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-21T17:30:00Z",
+      "title": "« Aucun projet doctrinaire ne fonctionnera » : l’encouragement sous conditions de Bruno Le Maire à David Lisnard",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/aucun-projet-doctrinaire-ne-fonctionnera-l-encouragement-sous-conditions-de-bruno-le-maire-a-david-lisnard-20261221"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-21T17:18:52Z",
+      "title": "\"Je ne prends pas cette décision de gaieté de cœur\": Amine Kessaci démissionne de son poste de porte-parole des Écologistes après l'alliance avec LFI",
+      "url": "https://www.bfmtv.com/politique/je-ne-prends-pas-cette-decision-de-gaiete-de-c-ur-amine-kessaci-demissionne-de-son-poste-de-porte-parole-des-ecologistes-apres-l-alliance-avec-lfi_AV-202612210557.html"
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,150 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T08:18:14Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T08:16:43Z",
+      "title": "Polémique sur la présence du RN à l'hommage à Ginette Kolinka, budget, David Lisnard... Le \"8h30 franceinfo\" de Sébastien Chenu",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html"
+    },
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-15T07:39:55Z",
+      "title": "La France insoumise n'a d'\"injonction\" à recevoir de personne sur l'antisémitisme, répond Clémence Guetté à Marine Tondelier",
+      "url": "https://www.franceinfo.fr/politique/la-france-insoumise/nous-menons-cette-campagne-sans-avoir-a-recevoir-d-injonction-de-personne-repond-la-deputee-lfi-clemence-guette-apres-l-avertissement-de-marine-tondelier-sur-l-antisemitisme_8329872.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T08:04:16Z",
+      "title": "Hommage national à Ginette Kolinka: \"Un hommage national ne peut pas se faire en excluant une partie de la nation\", déclare Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-un-hommage-national-ne-peut-pas-se-faire-en-excluant-une-partie-de-la-nation-declare-marine-le-pen_VN-202612150275.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T08:00:52Z",
+      "title": "\"Il y a un manque de logements\" à La Réunion, souligne Marine Le Pen depuis Saint-Denis",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-manque-de-logements-a-la-reunion-souligne-marine-le-pen-depuis-saint-denis_VN-202612150272.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Marine Le Pen estime que l’hommage à Ginette Kolinka aux Invalides ne peut pas se faire en « excluant » le RN",
+      "url": "https://www.leparisien.fr/politique/marine-le-pen-estime-que-lhommage-a-ginette-kolinka-aux-invalides-ne-peut-pas-se-faire-en-excluant-le-rn-15-12-2026-OTEVFYOW2ZAK3HRWF6B4ZTXKRA.php"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : déplacements, QG, équipe renouvelée... au tapis dans les sondages, Teddy Riner tente de se relever",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-deplacements-qg-equipe-renouvelee-au-tapis-dans-les-sondages-teddy-riner-tente-de-se-relever-15-12-2026-AXSI5FDBONFJTBMCWWWJSYJ3JY.php"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-15T05:18:53Z",
+      "title": "EN DIRECT Présidentielle 2027 : Sur l’antisémitisme, Mélenchon répond à Tondelier, réunion sur les dates du scrutin...",
+      "url": "https://www.20minutes.fr/politique/4270106-20261215-direct-presidentielle-2027-antisemitisme-melenchon-repond-tondelier-erreur-humaine"
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,59 @@
+schema_version: "1.0"
+poll_id: opinionway-2026-12-15-10433
+firm: opinionway
+sponsor: CNews
+field_start: "2026-12-14"
+field_end: "2026-12-15"
+published_at: "2026-12-15"
+sample_size: 1032
+method: online
+population: likely
+source_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf
+notice_url: >-
+  https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf
+index_url: >-
+  https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027
+retrieved_at: "2026-12-16T20:29:40Z"
+entry: primary
+notes: "Entered from Commission notice 10433, dated 15 December 2026. Online (CAWI), 14-15 December 2026, for CNews: 1,001 registered voters drawn from a sample of 1,032 adults. The published column is weighted on socio-demographics, the 2022 presidential first round and the 2024 legislative first round, among voters certain to vote (9-10). '<1%' for Arthaud is entered as 0.5. Respondents expressing no voting intention are outside the shares. One first-round hypothesis and three runoffs against Marine Le Pen."
+agent:
+  name: Grok Bot fr2027
+  run_id: polls-2026-12-16T20:27Z
+  skill_version: polls-2
+scenarios:
+- label: Premier tour
+  round: 1
+  scenario_id: S1
+  shares:
+    arthaud: 0.5
+    attal: 2
+    dupont_aignan: 1
+    glucksmann: 12
+    le_pen: 32
+    lisnard: 18
+    melenchon: 19
+    philippe: 7
+    retailleau: 3
+    riner: 1
+    roussel: 1
+    villepin: 2
+    zemmour: 2
+- label: Jean-Luc Mélenchon contre Marine Le Pen
+  round: 2
+  scenario_id: H1
+  shares:
+    le_pen: 68
+    melenchon: 32
+- label: Raphaël Glucksmann contre Marine Le Pen
+  round: 2
+  scenario_id: H2
+  shares:
+    glucksmann: 45
+    le_pen: 55
+- label: David Lisnard contre Marine Le Pen
+  round: 2
+  scenario_id: H3
+  shares:
+    le_pen: 49
+    lisnard: 51

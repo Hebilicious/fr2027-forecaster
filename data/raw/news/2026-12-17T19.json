@@ -1,0 +1,171 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-17T19:18:28Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-17T18:30:00Z",
+      "title": "Guillaume Tabard : «L’offensive anti-Lisnard de Marine Le Pen»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-l-offensive-anti-lisnard-de-marine-le-pen-20261217"
+    },
+    {
+      "candidate_ids": [
+        "becht"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-17T19:09:33Z",
+      "title": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-17T18:39:00Z",
+      "title": "#OnVousRépond. Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/onvousrepond-course-a-la-presidentielle-pourvoi-en-cassation-decision-du-conseil-constitutionnel-notre-journaliste-a-repondu-a-vos-questions-sur-les-prochaines-etapes-pour-marine-le-pen_8333844.html"
+    },
+    {
+      "candidate_ids": [
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T19:03:46Z",
+      "title": "Présidentielle: pour l'ancien Premier ministre et député LR, Michel Barnier, \"le centre de gravité de la société française est pile-poil sur les idées que Bruno Retailleau défend\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-pour-l-ancien-premier-ministre-et-depute-lr-michel-barnier-le-centre-de-gravite-de-la-societe-francaise-est-pile-poil-sur-les-idees-que-bruno-retailleau-defend_VN-202612170875.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T19:01:47Z",
+      "title": "\"Je ne lui ferai plus de confidence\": le président du Medef Patrick Martin \"confirme\" avoir confié à Jean-Luc Mélenchon que sa fille avait pu voter LFI",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/je-ne-lui-ferai-plus-de-confidence-le-president-du-medef-patrick-martin-confirme-avoir-confie-a-jean-luc-melenchon-que-sa-fille-avait-pu-voter-lfi_AV-202612170865.html"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T18:48:36Z",
+      "title": "Candidature de Gabriel Attal à la presidentielle 2027: \"Bien sûr que j'y crois\", assure Patrick Vignal, ancien député Renaissance",
+      "url": "https://www.bfmtv.com/politique/sondages/video-candidature-de-gabriel-attal-a-la-presidentielle-2027-bien-sur-que-j-y-crois-assure-patrick-vignal-ancien-depute-renaissance_VN-202612170852.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "lisnard",
+        "melenchon",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T18:36:15Z",
+      "title": "Présidentielle 2027: \"Il faut se retirer à partir du moment où l'on n'est pas celui qui porte la dynamique pour être au second tour à la place de Jean-Luc Mélenchon\", affirme Olivier Galzi, maire d'Avignon et soutien de David Lisnard",
+      "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-il-faut-se-retirer-a-partir-du-moment-ou-l-on-n-est-pas-celui-qui-porte-la-dynamique-pour-etre-au-second-tour-a-la-place-de-jean-luc-melenchon-affirme-olivier-galzi-maire-d-avignon-et-soutien-de-david-lisnard_VN-202612170831.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-17T18:21:42Z",
+      "title": "Rejet des onze QPC de Marine Le Pen par la Cour de cassation: \"Une situation totalement ubuesque\", affirme Aleksandar Nikolic, porte-parole du RN",
+      "url": "https://www.bfmtv.com/politique/front-national/video-rejet-des-onze-qpc-de-marine-le-pen-par-la-cour-de-cassation-une-situation-totalement-ubuesque-affirme-aleksandar-nikolic-porte-parole-du-rn_VN-202612170816.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Il attend de voir de quel côté la pièce tombe » : François Hollande toujours dans la salle d’attente de la présidentielle 2027",
+      "url": "https://www.leparisien.fr/elections/presidentielle/il-attend-de-voir-de-quel-cote-la-piece-tombe-francois-hollande-toujours-dans-la-salle-dattente-de-la-presidentielle-2027-17-12-2026-SVBGULCYDFAL5DKMPLSHANU2AA.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

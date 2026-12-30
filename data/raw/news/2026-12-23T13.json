@@ -1,0 +1,114 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-23T13:18:23Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Guerre en Ukraine : « Je n’ai pas dit que nous allions arrêter l’aide », Marine Le Pen assure vouloir continuer à livrer des armes à Kiev",
+      "url": "https://www.leparisien.fr/politique/guerre-en-ukraine-je-nai-pas-dit-que-nous-allions-arreter-laide-marine-le-pen-assure-vouloir-continuer-a-livrer-des-armes-a-kiev-23-12-2026-P5HJAY7QOBG47IE7BA4KSEFR3I.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : David Lisnard critique « ceux dont il combat la politique et qui désormais regardent vers moi »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-critique-ceux-dont-il-combat-la-politique-et-qui-desormais-regardent-vers-moi-23-12-2026-34CQOH6PRVFXTJIK6PUKNU3TCM.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-23T10:58:47Z",
+      "title": "Présidentielle 2027 : « Le Pen et Mélenchon sont les deux favoris de Poutine », Garry Kasparov en est « convaincu »",
+      "url": "https://www.20minutes.fr/politique/4271826-20261223-presidentielle-2027-pen-melenchon-deux-favoris-poutine-garry-kasparov-convaincu"
+    }
+  ],
+  "schema_version": "1.0"
+}

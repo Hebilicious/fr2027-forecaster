@@ -1,0 +1,291 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-16T21:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-16T20:34:46Z",
+      "title": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-16T20:37:39Z",
+      "title": "«Beaucoup de bruit pour rien» : Marine Le Pen se rapproche un peu plus de sa condamnation définitive",
+      "url": "https://www.liberation.fr/societe/police-justice/beaucoup-de-bruit-pour-rien-marine-le-pen-se-rapproche-un-peu-plus-de-sa-condamnation-definitive-20261216_JJC6F2IKXVG4RPGUTLHKROLCCI/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T20:37:53Z",
+      "title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T19:58:38Z",
+      "title": "Marine Le Pen prête à faire campagne \"un boulet au pied\"",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "lisnard"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T19:51:21Z",
+      "title": "Déchéance de nationalité : d'où vient la mesure ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/decheance-de-nationalite-d-ou-vient-la-mesure_8332512.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T20:56:23Z",
+      "title": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
+      "url": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T19:37:09Z",
+      "title": "Marine Le Pen prête à faire campagne pour la présidentielle \"avec un boulet au pied\"",
+      "url": "https://www.franceinfo.fr/elections/marine-le-pen-prete-a-faire-campagne-pour-la-presidentielle-avec-un-boulet-au-pied_8332515.html"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "retailleau"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T19:20:35Z",
+      "title": "Présence du RN à l'hommage à Ginette Kolinka : \"On ne fait pas de la politique sur le dos des morts\", fustige Pierre-Henri Dumont, porte-parole de Bruno Retailleau",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/presence-du-rn-a-l-hommage-a-ginette-kolinka-on-ne-fait-pas-de-la-politique-sur-le-dos-des-morts-juge-pierre-henri-dumont-porte-parole-de-bruno-retailleau_8332488.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:15:46Z",
+      "title": "Antisémitisme: \"Jean-Luc Mélenchon ne peut pas être président de la République\", estime François Hollande",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-antisemitisme-jean-luc-melenchon-ne-peut-pas-etre-president-de-la-republique-estime-francois-hollande_VN-202612160862.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:05:54Z",
+      "title": "\"L'État est devenu lourd, inefficace, parfois impuissant\", constate François Hollande, ancien président de la République",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-etat-est-devenu-lourd-inefficace-parfois-impuissant-constate-francois-hollande-ancien-president-de-la-republique_VN-202612160858.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:03:04Z",
+      "title": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T21:01:22Z",
+      "title": "Programme de David Lisnard: François Hollande reconnaît qu'il y a \"une cohérence\"",
+      "url": "https://www.bfmtv.com/politique/video-programme-de-david-lisnard-francois-hollande-reconnait-qu-il-y-a-une-coherence_VN-202612160855.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:58:42Z",
+      "title": "La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+      "url": "https://www.bfmtv.com/politique/front-national/video-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-son-pourvoi-sera-bien-examine-le-4-mars-2027_VN-202612160854.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:58:03Z",
+      "title": "Pour François Hollande, ancien président de la République, David Lisnard est \"un candidat de la droite libérale et autoritaire\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-francois-hollande-ancien-president-de-la-republique-david-lisnard-est-un-candidat-de-la-droite-liberale-et-autoritaire_VN-202612160853.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:56:33Z",
+      "title": "Présence du RN lors de l'hommage national à Ginette Kolinka: \"C'est une affaire de conscience\", estime François Hollande",
+      "url": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-lors-de-l-hommage-national-a-ginette-kolinka-c-est-une-affaire-de-conscience-estime-francois-hollande_VN-202612160852.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande",
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:55:00Z",
+      "title": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027: \"C'est aux Français de décider\", juge François Hollande",
+      "url": "https://www.bfmtv.com/politique/front-national/video-pourvoi-en-cassation-de-marine-le-pen-sera-bien-examine-le-4-mars-2027-c-est-aux-francais-de-decider-juge-francois-hollande_VN-202612160851.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:40:18Z",
+      "title": "François Hollande, ancien président de la République, affirme que le plan de loi de finances 2027 est \"un mauvais budget\" mais ne \"veut pas que le pays n'ait pas de budget\"",
+      "url": "https://www.bfmtv.com/politique/video-francois-hollande-ancien-president-de-la-republique-affirme-que-le-plan-de-loi-de-finances-2027-est-un-mauvais-budget-mais-ne-veut-pas-que-le-pays-n-ait-pas-de-budget_VN-202612160848.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:33:43Z",
+      "title": "\"Ce qu'ils veulent c'est arrêter la construction européenne\", assure François Hollande, ancien président de la République, à propos de l'extrême droite",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ce-qu-ils-veulent-c-est-arreter-la-construction-europeenne-assure-francois-hollande-ancien-president-de-la-republique-a-propos-de-l-extreme-droite_VN-202612160845.html"
+    },
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T20:19:13Z",
+      "title": "Vladimir Poutine \"est sain d'esprit sauf qu'il ne raisonne pas comme vous et moi\", assure François Hollande",
+      "url": "https://www.bfmtv.com/politique/video-vladimir-poutine-est-sain-d-esprit-sauf-qu-il-ne-raisonne-pas-comme-vous-et-moi-assure-francois-hollande_VN-202612160839.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : Jean-Luc Mélenchon en progression, David Lisnard marque un peu le pas... la bataille pour le second tour se resserre",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-jean-luc-melenchon-en-progression-david-lisnard-marque-un-peu-le-pas-la-bataille-pour-le-second-tour-se-resserre-16-12-2026-YKYRBIH6AZFMBCZ4FMPIIW4GQ4.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Assistants parlementaires du RN : la Cour de cassation rejette la QPC de Marine Le Pen, l’examen des pourvois renvoyé au 4 mars",
+      "url": "https://www.leparisien.fr/politique/assistants-parlementaires-du-rn-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars-16-12-2026-5O6IPVKEPNGGZNYU3I4QFL5XVM.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-16T20:41:37Z",
+      "title": "Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite"
+    }
+  ],
+  "schema_version": "1.0"
+}

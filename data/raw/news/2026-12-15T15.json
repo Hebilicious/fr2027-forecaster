@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T15:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lefigaro-elections",
+      "published_at": "2026-12-15T14:48:17Z",
+      "title": "«Il n’y a pas beaucoup de monde pour aller au combat» : derrière l’objectif Élysée de Marine Le Pen, le défi de l’Assemblée pour le RN",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/il-n-y-a-pas-beaucoup-de-monde-pour-aller-au-combat-derriere-l-objectif-elysee-de-marine-le-pen-le-defi-de-l-assemblee-pour-le-rn-20261215"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : pourquoi Gabriel Attal passe en mode franc-tireur",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-gabriel-attal-passe-en-mode-franc-tireur-15-12-2026-K3OOZ7CU4RAR5HMNAETXZ27IUE.php"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et accuse ses rivaux d’avoir « torpillé » la primaire",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-maintient-sa-candidature-et-accuse-ses-rivaux-davoir-torpille-la-primaire-15-12-2026-JVMRA7EZMBG33J3T7RVIX7YSR4.php"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe",
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : la cote de popularité de David Lisnard progresse, celles d’Édouard Philippe et de Teddy Riner en chute libre",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-la-cote-de-popularite-de-david-lisnard-progresse-celles-dedouard-philippe-et-de-teddy-riner-en-chute-libre-15-12-2026-W6AGUVDHJFC27GI5TUX2PELE3Q.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-15T15:07:36Z",
+      "title": "Hommage national à Ginette Kolinka : Le RN justifie sa présence et répond à la famille qui ne veut pas le voir",
+      "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir"
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       # Installs proto, then every tool pinned in .prototools (moon, node, pnpm, rust).
-      - uses: moonrepo/setup-toolchain@261c62cb5b0f580c7be7c8cd0f023a2e96756095 # v0.6.4
+      - uses: titon/setup-toolchain@c4aa12fe097d6e6170213db1e7dbe63ab1e23955 # v0.6.6
         with:
           auto-install: true
       # On the hosted runner, proto's Rust install leaves rustup with a toolchain that holds clippy

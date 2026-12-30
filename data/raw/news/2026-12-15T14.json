@@ -1,0 +1,134 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T14:18:27Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-15T13:53:17Z",
+      "title": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/15/presidentielle-2027-notre-analyse-du-premier-meeting-de-campagne-de-david-lisnard_6821842_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T13:35:35Z",
+      "title": "\"La prochaine fois, on devra partir bien plus tôt\": après le retrait de sa candidature à la présidentielle, Karim Bouamrane assure qu'il \"a le niveau pour être président\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/la-prochaine-fois-on-devra-partir-bien-plus-tot-apres-le-retrait-de-sa-candidature-a-la-presidentielle-karim-bouamrane-assure-qu-il-a-le-niveau-pour-etre-president_AN-202612150521.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T13:31:50Z",
+      "title": "Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_VN-202612150520.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon",
+        "tondelier"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-15T13:26:30Z",
+      "title": "Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l’antisémitisme",
+      "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-15T13:23:33Z",
+      "title": "Présidentielle 2027 : « Pays réel » contre « pays légal », quand Lisnard reprend l’image favorite de l’extrême droite",
+      "url": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite"
+    }
+  ],
+  "schema_version": "1.0"
+}

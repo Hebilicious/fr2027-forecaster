@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-20T06:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "philippe"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-20T06:03:29Z",
+      "title": "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?",
+      "url": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T05:58:05Z",
+      "title": "L'ÉDITO POLITIQUE - Présidentielle: vive passe d’armes entre François Bayrou et David Lisnard sur les réseaux sociaux",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-vive-passe-d-armes-entre-francois-bayrou-et-david-lisnard-sur-les-reseaux-sociaux_VN-202612200058.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T05:20:59Z",
+      "title": "Présidentielle 2027: le nombre de satisfaits en hausse en cas de victoire de David Lisnard ou de Raphaël Glucksmann progresse, selon le baromètre de La Tribune Dimanche",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-nombre-de-satisfaits-en-hausse-en-cas-de-victoire-de-david-lisnard-ou-de-raphael-glucksmann-progresse-selon-le-barometre-de-la-tribune-dimanche_VN-202612200039.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T05:19:35Z",
+      "title": "Présidentielle 2027: le nombre de satisfaits en hausse en cas de victoire de David Lisnard ou Raphaël Glucksmann, selon un sondage",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-nombre-de-satisfaits-en-hausse-en-cas-de-victoire-de-david-lisnard-ou-raphael-glucksmann-selon-un-sondage_AD-202612200036.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-20T05:26:06Z",
+      "title": "Présidentielle 2027 : En pleine campagne, les critiques fusent entre Lisnard et Bayrou",
+      "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou"
+    }
+  ],
+  "schema_version": "1.0"
+}

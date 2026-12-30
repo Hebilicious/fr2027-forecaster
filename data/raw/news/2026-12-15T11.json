@@ -1,0 +1,146 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 19,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-15T11:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "tondelier"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T10:40:13Z",
+      "title": "Marine Tondelier cause toujours, ça n’intéresse pas LFI",
+      "url": "https://www.liberation.fr/politique/marine-tondelier-cause-toujours-ca-ninteresse-pas-lfi-20261215_3DOOWUOLQRFRBPYCNFLRLQNVAI/"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-15T10:19:05Z",
+      "title": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
+      "url": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/"
+    },
+    {
+      "candidate_ids": [
+        "attal"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-15T10:37:21Z",
+      "title": "Gabriel Attal regrette que des candidats \"ont tout fait pour torpiller\" la primaire de la droite et du centre et estime que c'est désormais \"aux autres de proposer des solutions\"",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-regrette-que-des-candidats-ont-tout-fait-pour-torpiller-la-primaire-de-la-droite-et-du-centre-et-estime-que-c-est-desormais-aux-autres-de-proposer-des-solutions_AN-202612150405.html"
+    },
+    {
+      "candidate_ids": [
+        "melenchon"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage, volonté des puissants », lance Jean-Luc Mélenchon depuis la Martinique",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-le-peuple-francais-na-voulu-lesclavage-volonte-des-puissants-lance-jean-luc-melenchon-depuis-la-martinique-15-12-2026-32CKRMWH5BECBJR72VDOI5MK2I.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « absolument rien ne peut m’empêcher » d’être candidate, assure Marine Le Pen",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-absolument-rien-ne-peut-mempecher-detre-candidate-assure-marine-le-pen-15-12-2026-IDWA6ACLNRCEFOLWVM67AN4M7Q.php"
+    },
+    {
+      "candidate_ids": [
+        "attal",
+        "le_pen",
+        "lisnard",
+        "melenchon",
+        "philippe",
+        "retailleau"
+      ],
+      "feed": "publicsenat",
+      "published_at": "2026-12-14T07:50:46Z",
+      "title": "Bonjour chez vous ! — Hervé Marseille : « Il y a une perte de confiance de la part du Sénat vis-à-vis du gouvernement »",
+      "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/herve-marseille-il-y-a-une-perte-de-confiance-de-la-part-du-senat-vis-a-vis-du-gouvernement-e0"
+    }
+  ],
+  "schema_version": "1.0"
+}

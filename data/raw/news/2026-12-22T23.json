@@ -1,0 +1,143 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.franceinfo.fr/politique.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;politique&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;570c3417&#46;1797981500&#46;a36ad51a\n<P>https&#58;&#47;&#47;errors&#4",
+      "id": "franceinfo-politique",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": "https://www.franceinfo.fr/elections/presidentielle.rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;franceinfo&#46;fr&#47;elections&#47;presidentielle&#46;rss\" on this server.<P>\nReference&#32;&#35;18&#46;570c3417&#46;1797981500&#46;a36ad611\n<P>https&#58;",
+      "id": "franceinfo-presidentielle",
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;4e0e2017&#46;1797981502&#46;6a40da5\n<P>https&#58;&#47;&#47;errors&",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-22T23:18:19Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "glucksmann"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T22:50:11Z",
+      "title": "Amine Kessaci avec Raphaël Glucksmann: \"Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs\", déclare Julien Odoul, député de l'Yonne et porte-parole du RN",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T22:38:13Z",
+      "title": "Amine Kessaci avec Raphaël Glucksmann: \"Je me réjouis de ce choix de monsieur Kessaci de ne pas servir, comme d'autres chez les Verts, de serpillère biodégradable à la propagande de LFI\", lance Céline Imart, porte-parole de Bruno Retailleau",
+      "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-me-rejouis-de-ce-choix-de-monsieur-kessaci-de-ne-pas-servir-comme-d-autres-chez-les-verts-de-serpillere-biodegradable-a-la-propagande-de-lfi-lance-celine-imart-porte-parole-de-bruno-retailleau_VN-202612220717.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T22:37:15Z",
+      "title": "David Lisnard veut réformer l'assurance-maladie: \"Ses solutions ne règlent aucun problème\", affirme Julien Odoul, député de l'Yonne et porte-parole du RN",
+      "url": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-ses-solutions-ne-reglent-aucun-probleme-affirme-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220716.html"
+    },
+    {
+      "candidate_ids": [
+        "glucksmann",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T22:21:01Z",
+      "title": "\"Je souhaiterais qu'il n'y ait plus que des Ehpad publics\", affirme François Kalfon, député européen PS-Place publique, soutien de Raphaël Glucksmann",
+      "url": "https://www.bfmtv.com/politique/video-je-souhaiterais-qu-il-n-y-ait-plus-que-des-ehpad-publics-affirme-francois-kalfon-depute-europeen-ps-place-publique-soutien-de-raphael-glucksmann_VN-202612220711.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T22:20:27Z",
+      "title": "Quel est le projet de David Lisnard pour la Sécurité sociale?",
+      "url": "https://www.bfmtv.com/politique/video-quel-est-le-projet-de-david-lisnard-pour-la-securite-sociale_VN-202612220710.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard",
+        "retailleau"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-22T22:20:00Z",
+      "title": "Sécurité sociale: \"On est dans une impasse sur le système de soins\", déclare Céline Imart, députée européenne \"Les Républicains\" et porte-parole de Bruno Retailleau",
+      "url": "https://www.bfmtv.com/politique/video-securite-sociale-on-est-dans-une-impasse-sur-le-systeme-de-soins-declare-celine-imart-deputee-europeenne-les-republicains-et-porte-parole-de-bruno-retailleau_VN-202612220709.html"
+    }
+  ],
+  "schema_version": "1.0"
+}

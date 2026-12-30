@@ -1,0 +1,133 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-20T13:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-politique",
+      "published_at": "2026-12-20T13:11:52Z",
+      "title": "Jacques Peyrat, ancien maire de Nice, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/20/jacques-peyrat-ancien-maire-de-nice-est-mort_6823746_3382.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:26:34Z",
+      "title": "Fabien Roussel (PCF) souhaite parler à \"ceux qui ne se retrouvent pas\" dans la candidature LFI ou PS",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-pcf-souhaite-parler-a-ceux-qui-ne-se-retrouvent-pas-dans-la-candidature-lfi-ou-ps_VN-202612200215.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "melenchon"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:21:16Z",
+      "title": "\"C'est logique\": en cas de victoire de Marine Le Pen ou de Jean-Luc Mélenchon à la présidentielle, le Haut-commissaire au Plan Clément Beaune démissionnera",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-logique-en-cas-de-victoire-de-marine-le-pen-ou-de-jean-luc-melenchon-a-la-presidentielle-le-haut-commissaire-au-plan-clement-beaune-demissionnera_AN-202612200210.html"
+    },
+    {
+      "candidate_ids": [
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:18:56Z",
+      "title": "Présence du RN à l’hommage national à Ginette Kolinka: elle ne voulait pas \"des héritiers du Front national\", un parti \"crée par des Waffen-SS\", affirme Fabien Roussel (PCF)",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-elle-ne-voulait-pas-des-heritiers-du-front-national-un-parti-cree-par-des-waffen-ss-affirme-fabien-roussel-pcf_VN-202612200209.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "roussel"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-20T12:15:57Z",
+      "title": "Chanson d'Aldebert dans une école: \"Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire\", interroge Fabien Roussel, candidat PCF à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-chanson-d-aldebert-dans-une-ecole-si-marine-le-pen-est-presidente-j-aimerais-qu-elle-nous-dise-ce-qu-elle-va-interdire-interroge-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200207.html"
+    }
+  ],
+  "schema_version": "1.0"
+}

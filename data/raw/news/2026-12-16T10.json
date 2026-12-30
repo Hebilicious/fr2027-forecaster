@@ -1,0 +1,160 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": "https://www.france24.com/fr/france/rss: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;france24&#46;com&#47;fr&#47;france&#47;rss\" on this server.<P>\nReference&#32;&#35;18&#46;1f0f2e17&#46;1797416296&#46;273f9b2\n<P>https&#58;&#47;&#47;errors&",
+      "id": "france24-france",
+      "items": 0,
+      "status": "error"
+    }
+  ],
+  "fetched_at": "2026-12-16T10:18:13Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "becht"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-16T10:00:12Z",
+      "title": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-16T09:45:04Z",
+      "title": "Hommage national à Ginette Kolinka : le RN, parti de la mémoire outragée",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "lemonde-presidentielle",
+      "published_at": "2026-12-16T09:18:20Z",
+      "title": "EN DIRECT, présidentielle 2027 : des motions de censure examinées à l’Assemblée ; Marine Le Pen huée à La Réunion",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T09:49:55Z",
+      "title": "Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-16T09:29:09Z",
+      "title": "Hommage national à Ginette Kolinka : l'appel d'Emmanuel Macron au Rassemblement national",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard",
+        "tondelier"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T10:08:53Z",
+      "title": "\"Je me battrai toujours face au RN\": Rania Kissi, porte-parole de Marine Tondelier, assure qu'elle voterait pour David Lisnard face à Marine Le Pen lors d'un éventuel second tour",
+      "url": "https://www.bfmtv.com/politique/video-je-me-battrai-toujours-face-au-rn-rania-kissi-porte-parole-de-marine-tondelier-assure-qu-elle-voterait-pour-david-lisnard-face-a-marine-le-pen-lors-d-un-eventuel-second-tour_VN-202612160359.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-16T10:00:54Z",
+      "title": "Présence du RN à l'hommage national à Ginette Kolinka: \"La décence veut que l'on respecte les dernières volontés d'un défunt\", juge Olga Givernet (Renaissance)",
+      "url": "https://www.bfmtv.com/politique/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-la-decence-veut-que-l-on-respecte-les-dernieres-volontes-d-un-defunt-juge-olga-givernet-renaissance_VN-202612160354.html"
+    },
+    {
+      "candidate_ids": [
+        "lisnard"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Sondage présidentielle 2027 : une nouvelle enquête d’opinion confirme la forte poussée de David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-une-nouvelle-enquete-dopinion-confirme-la-forte-poussee-de-david-lisnard-16-12-2026-TCTDVTY2I5BS3LVRS2QM456Q6Y.php"
+    }
+  ],
+  "schema_version": "1.0"
+}

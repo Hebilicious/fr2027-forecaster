@@ -8,7 +8,7 @@ It runs itself: a GitHub Actions workflow, started hourly by the Cloudflare Work
 
 ## Run it
 
-[proto](https://moonrepo.dev/proto) pins every tool in `.prototools` (moon, Node, pnpm, Rust), and [moon](https://moonrepo.dev/moon) runs every task. With proto installed:
+[proto](https://titon.dev/proto) pins every tool in `.prototools` (moon, Node, pnpm, Rust), and [moon](https://titon.dev/moon) runs every task. With proto installed:
 
 ```sh
 proto install          # moon, node, pnpm, rust at the pinned versions

@@ -1,0 +1,161 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-18T16:18:20Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "feed": "liberation-politique",
+      "published_at": "2026-12-18T15:42:48Z",
+      "title": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
+      "url": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "franceinfo-politique",
+      "published_at": "2026-12-18T15:57:57Z",
+      "title": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen",
+        "lisnard"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T14:56:29Z",
+      "title": "Présidentielle 2027 : Marine Le Pen affirme que \"le projet de David Lisnard\" est \"éloigné\" de celui du RN",
+      "url": "https://www.bfmtv.com/politique/front-national/video-presidentielle-2027-marine-le-pen-affirme-que-le-projet-de-david-lisnard-est-eloigne-de-celui-du-rn_VN-202612180557.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T14:48:39Z",
+      "title": "Mobilisations du 19 décembre: Marine Le Pen, candidate RN à l'élection présidentielle, affirme que des \"débordements\" ont eu lieu \"à chaque manifestation\"",
+      "url": "https://www.bfmtv.com/politique/front-national/video-mobilisations-du-19-decembre-marine-le-pen-candidate-rn-a-l-election-presidentielle-affirme-que-des-debordements-ont-eu-lieu-a-chaque-manifestation_VN-202612180552.html"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-18T14:39:51Z",
+      "title": "\"Pour l'instant, je n'ai aucune raison de retirer mon pourvoi\" en cassation, déclare Marine Le Pen, candidate RN à la présidentielle",
+      "url": "https://www.bfmtv.com/politique/video-pour-l-instant-je-n-ai-aucune-raison-de-retirer-mon-pourvoi-en-cassation-declare-marine-le-pen-candidate-rn-a-la-presidentielle_VN-202612180546.html"
+    },
+    {
+      "candidate_ids": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "« Sa venue va nous aider avec l’électorat centriste » : Glucksmann décroche le soutien de Cazeneuve et appelle au rassemblement",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sa-venue-va-nous-aider-avec-lelectorat-centriste-glucksmann-decroche-le-soutien-de-cazeneuve-et-appelle-au-rassemblement-18-12-2026-Y3KVWDAG3VBTFAAQOGS75RKWUA.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : Marine Le Pen dit n’avoir « aucune raison » de retirer son pourvoi en cassation « pour l’instant »",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-dit-navoir-aucune-raison-de-retirer-son-pourvoi-en-cassation-pour-linstant-18-12-2026-R7VMNGFRKZHXNCUGMTJLRV2NN4.php"
+    },
+    {
+      "candidate_ids": [
+        "le_pen"
+      ],
+      "feed": "20minutes-politique",
+      "published_at": "2026-12-18T16:05:02Z",
+      "title": "Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en Cassation",
+      "url": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation"
+    }
+  ],
+  "schema_version": "1.0"
+}

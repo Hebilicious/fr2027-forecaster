@@ -1,0 +1,820 @@
+{
+  "agent": {
+    "name": "Grok Bot fr2027",
+    "run_id": "x-activity-2026-12-29T00:28Z",
+    "skill_version": "x-activity-3"
+  },
+  "candidates": [
+    {
+      "bot_share_estimate": 0.0286,
+      "candidate_id": "arthaud",
+      "engagement": null,
+      "mentions": 110,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Nathalie Arthaud\" OR \"Arthaud\") lang:fr",
+      "sample_size": 34,
+      "sentiment": null,
+      "stance": {
+        "neutral": 15,
+        "off_topic": 1,
+        "oppose": 9,
+        "posts_drawn": 34,
+        "read_all": false,
+        "support": 9
+      },
+      "top_topics": [
+        "Reactions to US strikes on Cuba",
+        "Hypothetical runoff against Mélenchon",
+        "Presidential election polls and forecasts",
+        "Candidate endorsements and media coverage"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0588,
+      "candidate_id": "kazib",
+      "engagement": null,
+      "mentions": 37,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Anasse Kazib\" OR \"Kazib\") lang:fr",
+      "sample_size": 16,
+      "sentiment": null,
+      "stance": {
+        "neutral": 9,
+        "off_topic": 0,
+        "oppose": 5,
+        "posts_drawn": 16,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "Revolutionary presidential candidacy",
+        "Reactions to US strikes on Cuba",
+        "Left-wing political disputes"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "labib",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Selma Labib\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1038,
+      "candidate_id": "melenchon",
+      "engagement": null,
+      "mentions": 22928,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jean-Luc Mélenchon\" OR \"Mélenchon\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 38,
+        "off_topic": 0,
+        "oppose": 124,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 38
+      },
+      "top_topics": [
+        "US strikes on Cuba",
+        "Russia and Ukraine",
+        "2027 presidential election and voting",
+        "accusations of antisemitism and Israel",
+        "economic program and financing"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0735,
+      "candidate_id": "glucksmann",
+      "engagement": null,
+      "mentions": 4813,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Raphaël Glucksmann\" OR \"Glucksmann\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 67,
+        "off_topic": 0,
+        "oppose": 93,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 40
+      },
+      "top_topics": [
+        "Reactions to US strikes on Cuba",
+        "Hollande rivalry and Socialist Party divisions",
+        "Mayoral endorsements and election polls",
+        "Georgia, Ukraine and Russia foreign policy",
+        "Media coverage and controversies over antisemitism"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.15,
+      "candidate_id": "faure",
+      "engagement": null,
+      "mentions": 138,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Olivier Faure\") lang:fr",
+      "sample_size": 17,
+      "sentiment": null,
+      "stance": {
+        "neutral": 5,
+        "off_topic": 0,
+        "oppose": 12,
+        "posts_drawn": 17,
+        "read_all": false,
+        "support": 0
+      },
+      "top_topics": [
+        "Socialist Party and left-wing alliances",
+        "Relations with Glucksmann and LFI",
+        "US strikes on Cuba"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.2222,
+      "candidate_id": "royal",
+      "engagement": null,
+      "mentions": 322,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Ségolène Royal\") lang:fr",
+      "sample_size": 14,
+      "sentiment": null,
+      "stance": {
+        "neutral": 7,
+        "off_topic": 0,
+        "oppose": 7,
+        "posts_drawn": 14,
+        "read_all": false,
+        "support": 0
+      },
+      "top_topics": [
+        "Positions on Cuba",
+        "Relations with La France insoumise",
+        "Public spending and truck taxes",
+        "2007 presidential campaign"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0278,
+      "candidate_id": "guedj",
+      "engagement": null,
+      "mentions": 463,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jérôme Guedj\" OR \"Guedj\") lang:fr",
+      "sample_size": 32,
+      "sentiment": null,
+      "stance": {
+        "neutral": 4,
+        "off_topic": 5,
+        "oppose": 20,
+        "posts_drawn": 32,
+        "read_all": false,
+        "support": 3
+      },
+      "top_topics": [
+        "TV debate with Sarah Knafo",
+        "separatism and community comments",
+        "left-wing alliances and Glucksmann",
+        "Cuba and US strikes"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "maurel",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Emmanuel Maurel\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.072,
+      "candidate_id": "hollande",
+      "engagement": null,
+      "mentions": 2850,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"François Hollande\" OR \"Hollande\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 77,
+        "off_topic": 13,
+        "oppose": 97,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 13
+      },
+      "top_topics": [
+        "Hollande's possible 2027 presidential candidacy",
+        "competition with Glucksmann and the left",
+        "assessment of Hollande's presidency",
+        "reactions to US strikes on Cuba",
+        "public finances and Macron's legacy"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0844,
+      "candidate_id": "roussel",
+      "engagement": null,
+      "mentions": 1639,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Fabien Roussel\" OR \"Roussel\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 51,
+        "off_topic": 11,
+        "oppose": 114,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 24
+      },
+      "top_topics": [
+        "US strikes on Cuba and Roussel's stance on the Cuban regime",
+        "BFMTV interview on Cuba",
+        "2027 presidential election and left-wing alliances",
+        "Communism, China and historical legacy"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "cazeneuve",
+      "engagement": null,
+      "mentions": 31,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Bernard Cazeneuve\" OR \"Cazeneuve\") lang:fr",
+      "sample_size": 13,
+      "sentiment": null,
+      "stance": {
+        "neutral": 6,
+        "off_topic": 1,
+        "oppose": 4,
+        "posts_drawn": 13,
+        "read_all": true,
+        "support": 2
+      },
+      "top_topics": [
+        "endorsement of Glucksmann",
+        "left-wing political positioning",
+        "police and ministerial record",
+        "Cuba"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0,
+      "candidate_id": "batho",
+      "engagement": null,
+      "mentions": 4,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Delphine Batho\") lang:fr",
+      "sample_size": 2,
+      "sentiment": null,
+      "stance": {
+        "neutral": 2,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 2,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "2027 presidential candidacy",
+        "school uniforms"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0741,
+      "candidate_id": "philippe",
+      "engagement": null,
+      "mentions": 731,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Édouard Philippe\") lang:fr",
+      "sample_size": 94,
+      "sentiment": null,
+      "stance": {
+        "neutral": 39,
+        "off_topic": 0,
+        "oppose": 28,
+        "posts_drawn": 94,
+        "read_all": false,
+        "support": 27
+      },
+      "top_topics": [
+        "reaction to US strike on Cuba",
+        "presidential campaign and voting preferences",
+        "sponsorship figures",
+        "domestic policy proposals",
+        "campaign style and personal background"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0558,
+      "candidate_id": "attal",
+      "engagement": null,
+      "mentions": 1294,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Gabriel Attal\" OR \"Attal\") lang:fr",
+      "sample_size": 197,
+      "sentiment": null,
+      "stance": {
+        "neutral": 69,
+        "off_topic": 7,
+        "oppose": 94,
+        "posts_drawn": 197,
+        "read_all": false,
+        "support": 27
+      },
+      "top_topics": [
+        "Cuba crisis and European federalism",
+        "presidential campaign polls and centrist alliances",
+        "continuity with Macronism and past government record",
+        "domestic policy and presidential programme",
+        "media coverage and campaign endorsements"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.5,
+      "candidate_id": "becht",
+      "engagement": null,
+      "mentions": 3,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Olivier Becht\") lang:fr",
+      "sample_size": 1,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 1,
+        "posts_drawn": 1,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": [
+        "Statements on Gaza and other conflicts"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0207,
+      "candidate_id": "retailleau",
+      "engagement": null,
+      "mentions": 643,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Bruno Retailleau\" OR \"Retailleau\") lang:fr",
+      "sample_size": 178,
+      "sentiment": null,
+      "stance": {
+        "neutral": 76,
+        "off_topic": 0,
+        "oppose": 75,
+        "posts_drawn": 178,
+        "read_all": false,
+        "support": 27
+      },
+      "top_topics": [
+        "Right-wing alliances and possible withdrawal",
+        "Position on US action in Cuba",
+        "Polls and presidential endorsements",
+        "Immigration and Christian identity",
+        "Media coverage"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1003,
+      "candidate_id": "lisnard",
+      "engagement": null,
+      "mentions": 19784,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"David Lisnard\" OR \"Lisnard\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 61,
+        "off_topic": 2,
+        "oppose": 112,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 25
+      },
+      "top_topics": [
+        "institutional reforms and executive power",
+        "pensions, economy and public broadcasting",
+        "comparisons with Macron and political alliances",
+        "reaction to US strikes on Cuba",
+        "2027 presidential campaign and polls"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1316,
+      "candidate_id": "bertrand",
+      "engagement": null,
+      "mentions": 126,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Xavier Bertrand\") lang:fr",
+      "sample_size": 31,
+      "sentiment": null,
+      "stance": {
+        "neutral": 7,
+        "off_topic": 0,
+        "oppose": 20,
+        "posts_drawn": 31,
+        "read_all": false,
+        "support": 4
+      },
+      "top_topics": [
+        "2027 presidential candidacy",
+        "reaction to US strikes on Cuba",
+        "proposed seven-year presidential term",
+        "right-wing politics"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0707,
+      "candidate_id": "villepin",
+      "engagement": null,
+      "mentions": 7163,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Dominique de Villepin\" OR \"Villepin\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 61,
+        "off_topic": 13,
+        "oppose": 71,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 55
+      },
+      "top_topics": [
+        "Reaction to US strikes on Cuba",
+        "French diplomacy and international law",
+        "2027 presidential campaign and endorsements",
+        "Political alliances and electoral prospects",
+        "Former political record and Qatar ties"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0836,
+      "candidate_id": "le_pen",
+      "engagement": null,
+      "mentions": 11019,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Marine Le Pen\" OR \"Le Pen\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 65,
+        "off_topic": 12,
+        "oppose": 94,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 29
+      },
+      "top_topics": [
+        "Le Pen's condemnation of US strikes on Cuba",
+        "2027 presidential election and tactical voting",
+        "polls and popularity",
+        "comparisons with Lisnard and other candidates",
+        "foreign policy on Russia and Ukraine"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0739,
+      "candidate_id": "bardella",
+      "engagement": null,
+      "mentions": 811,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Jordan Bardella\" OR \"Bardella\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 68,
+        "off_topic": 1,
+        "oppose": 100,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 31
+      },
+      "top_topics": [
+        "RN leadership and 2027 election alliances",
+        "antisemitism allegations and foreign policy",
+        "Bardella's competence and public communication",
+        "popularity polls and media coverage",
+        "Bardella's book and cultural satire"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1309,
+      "candidate_id": "zemmour",
+      "engagement": null,
+      "mentions": 6869,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Éric Zemmour\" OR \"Zemmour\") lang:fr",
+      "sample_size": 200,
+      "sentiment": null,
+      "stance": {
+        "neutral": 43,
+        "off_topic": 0,
+        "oppose": 41,
+        "posts_drawn": 200,
+        "read_all": false,
+        "support": 116
+      },
+      "top_topics": [
+        "Voting intentions and campaign support",
+        "Alliances on the right and Sarah Knafo",
+        "Candidate endorsement signatures",
+        "Reactions to US strikes on Cuba",
+        "Immigration and national identity"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1111,
+      "candidate_id": "dupont_aignan",
+      "engagement": null,
+      "mentions": 402,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Nicolas Dupont-Aignan\" OR \"Dupont-Aignan\") lang:fr",
+      "sample_size": 82,
+      "sentiment": null,
+      "stance": {
+        "neutral": 27,
+        "off_topic": 0,
+        "oppose": 14,
+        "posts_drawn": 82,
+        "read_all": false,
+        "support": 41
+      },
+      "top_topics": [
+        "Presidential election preferences",
+        "Sovereignty and leaving the EU",
+        "Ukraine and Cuba foreign policy",
+        "Sovereignist alliances",
+        "Media coverage and sponsorships"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1036,
+      "candidate_id": "philippot",
+      "engagement": null,
+      "mentions": 589,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Florian Philippot\" OR \"Philippot\") lang:fr",
+      "sample_size": 110,
+      "sentiment": null,
+      "stance": {
+        "neutral": 32,
+        "off_topic": 4,
+        "oppose": 40,
+        "posts_drawn": 110,
+        "read_all": false,
+        "support": 34
+      },
+      "top_topics": [
+        "Frexit and rivalry with Asselineau",
+        "sovereignist alliances and presidential preferences",
+        "Russia, Ukraine and Cuba",
+        "campaign sponsorships and media coverage",
+        "free speech and party finances"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.122,
+      "candidate_id": "asselineau",
+      "engagement": null,
+      "mentions": 1706,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"François Asselineau\" OR \"Asselineau\") lang:fr",
+      "sample_size": 191,
+      "sentiment": null,
+      "stance": {
+        "neutral": 45,
+        "off_topic": 0,
+        "oppose": 11,
+        "posts_drawn": 191,
+        "read_all": false,
+        "support": 135
+      },
+      "top_topics": [
+        "2027 presidential voting intentions",
+        "Frexit and sovereignty",
+        "media coverage and candidate omissions",
+        "mayoral sponsorships",
+        "relations with other sovereignist candidates"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "bonnal",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Sébastien Bonnal\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.1184,
+      "candidate_id": "polony",
+      "engagement": null,
+      "mentions": 110,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Natacha Polony\" OR \"Polony\") lang:fr",
+      "sample_size": 66,
+      "sentiment": null,
+      "stance": {
+        "neutral": 31,
+        "off_topic": 0,
+        "oppose": 15,
+        "posts_drawn": 66,
+        "read_all": false,
+        "support": 20
+      },
+      "top_topics": [
+        "presidential sponsorship figures",
+        "inclusion in debates and media coverage",
+        "reaction to US strike on Cuba",
+        "policy proposals and alliances",
+        "candidate legitimacy"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0611,
+      "candidate_id": "riner",
+      "engagement": null,
+      "mentions": 832,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Teddy Riner\" OR \"Riner\") lang:fr",
+      "sample_size": 123,
+      "sentiment": null,
+      "stance": {
+        "neutral": 64,
+        "off_topic": 1,
+        "oppose": 47,
+        "posts_drawn": 123,
+        "read_all": false,
+        "support": 11
+      },
+      "top_topics": [
+        "Presidential campaign in overseas territories",
+        "election endorsements and polls",
+        "personal encounters and public image",
+        "media coverage",
+        "intervention in a street fight"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": 0.0916,
+      "candidate_id": "lagarde",
+      "engagement": null,
+      "mentions": 183,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Christine Lagarde\" OR \"Lagarde\") lang:fr",
+      "sample_size": 118,
+      "sentiment": null,
+      "stance": {
+        "neutral": 18,
+        "off_topic": 2,
+        "oppose": 98,
+        "posts_drawn": 118,
+        "read_all": false,
+        "support": 0
+      },
+      "top_topics": [
+        "Backlash over remarks on elderly people",
+        "Pensions and assisted dying",
+        "Possible presidential candidacy",
+        "Salary and institutional accountability",
+        "ECB succession"
+      ],
+      "unique_authors": null
+    },
+    {
+      "bot_share_estimate": null,
+      "candidate_id": "biaut",
+      "engagement": null,
+      "mentions": 0,
+      "mentions_method": "x_counts_endpoint",
+      "query": "(\"Patrick Biaut\" OR \"Biaut\") lang:fr",
+      "sample_size": 0,
+      "sentiment": null,
+      "stance": {
+        "neutral": 0,
+        "off_topic": 0,
+        "oppose": 0,
+        "posts_drawn": 0,
+        "read_all": true,
+        "support": 0
+      },
+      "top_topics": null,
+      "unique_authors": null
+    }
+  ],
+  "collected_at": "2026-12-29T00:58:49Z",
+  "double_labels": {
+    "counts": {
+      "neutral": {
+        "neutral": 185,
+        "off_topic": 1,
+        "oppose": 17,
+        "support": 4
+      },
+      "off_topic": {
+        "neutral": 6,
+        "off_topic": 11,
+        "oppose": 0,
+        "support": 0
+      },
+      "oppose": {
+        "neutral": 34,
+        "off_topic": 1,
+        "oppose": 241,
+        "support": 1
+      },
+      "support": {
+        "neutral": 15,
+        "off_topic": 0,
+        "oppose": 1,
+        "support": 116
+      }
+    },
+    "posts": 633
+  },
+  "query_method": "Grok Bot native X search, one query per candidate, lang:fr, routine v3",
+  "rubric_version": "stance-1",
+  "sampling": {
+    "automated_excluded": true,
+    "max_posts_per_author": 2,
+    "method": "random_spread",
+    "posts_per_candidate": 200,
+    "read_all_below": 100,
+    "relabel_share": 0.2,
+    "reposts_excluded": true
+  },
+  "schema_version": "1.0",
+  "window": {
+    "end": "2026-12-29T00:00:00Z",
+    "start": "2026-12-28T12:00:00Z"
+  }
+}
