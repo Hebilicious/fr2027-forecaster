@@ -1,0 +1,104 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-30T12:18:29Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "hollande"
+      ],
+      "feed": "bfmtv-politique",
+      "published_at": "2026-12-30T11:52:50Z",
+      "title": "Clip IA en référence à Retour vers le futur, parodie de La Flamme...quel objectif derrière les dernières vidéos partagées par François Hollande?",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-clip-ia-en-reference-a-retour-vers-le-futur-parodie-de-la-flamme-quel-objectif-derriere-les-dernieres-videos-partagees-par-francois-hollande_VN-202612300306.html"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Candidat déclaré à la présidentielle, Teddy Riner dévisse dans le classement des personnalités préférées des Français",
+      "url": "https://www.leparisien.fr/elections/presidentielle/candidat-declare-a-la-presidentielle-teddy-riner-devisse-dans-le-classement-des-personnalites-preferees-des-francais-30-12-2026-A6HFDDK5HNGBVI3GLLQOYA6I4E.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
