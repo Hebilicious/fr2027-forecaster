@@ -1,0 +1,105 @@
+{
+  "feeds": [
+    {
+      "error": null,
+      "id": "lemonde-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lemonde-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "lefigaro-elections",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "liberation-politique",
+      "items": 50,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "franceinfo-presidentielle",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-politique",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "bfmtv-presidentielle",
+      "items": 30,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "leparisien-politique",
+      "items": 100,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "20minutes-politique",
+      "items": 20,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "publicsenat",
+      "items": 60,
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "id": "france24-france",
+      "items": 30,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-12-31T07:18:36Z",
+  "items": [
+    {
+      "candidate_ids": [
+        "lisnard",
+        "philippe"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "DIRECT. Présidentielle 2027 : David Lisnard et Edouard Philippe en déplacement... La campagne se poursuit alors qu'Emmanuel Macron présente ses derniers vœux",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php"
+    },
+    {
+      "candidate_ids": [
+        "riner"
+      ],
+      "feed": "leparisien-politique",
+      "published_at": null,
+      "title": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php"
+    }
+  ],
+  "schema_version": "1.0"
+}
