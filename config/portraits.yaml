@@ -12,8 +12,9 @@ image_urls:
   # Sébastien Bonnal has no Wikipedia article. His publisher's author page for "Un chemin" (the book that
   # announces his candidacy, https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2) carries this photo.
   bonnal: https://res.cloudinary.com/librinova/image/upload/c_limit,w_1280,f_auto,q_auto/files/202608/115590/author-115590.jpg
+  # Patrick Biaut has no Wikipedia article. His campaign website (https://unnouvelespoir.fr) carries this portrait.
+  biaut: https://unnouvelespoir.fr/assets/photos/site/patrick-biaut-portrait.webp
 
 # Candidates shown with initials, and why. The portrait step adds a line here when it finds nothing
 # for a new candidate, and a test fails for a candidate who has neither a file nor a line.
-no_portrait:
-  biaut: Patrick Biaut has no Wikipedia article and no photo has been added yet; add an address under image_urls and remove this line.
+no_portrait: {}
