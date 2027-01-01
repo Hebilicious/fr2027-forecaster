@@ -4,7 +4,7 @@
 # Each candidate belongs to exactly one slot. A slot draws at most one option, and an option lists
 # the candidates who run together; 1 - sum(p) is the chance nobody from the slot runs.
 schema_version: "1.0"
-as_of: 2026-12-15
+as_of: 2027-01-01
 blocs: [far_left, left, centre, right, far_right, other]
 candidates:
   - id: arthaud
@@ -400,6 +400,219 @@ candidates:
     sources:
       - url: "https://unnouvelespoir.fr/documents/communique-presse"
         date: 2026-12-01
+  - id: lassalle
+    name: "Jean Lassalle"
+    party: "Résistons !"
+    bloc: other
+    status: declared
+    declared_on: 2026-12-07
+    notes: "Former member of parliament for Pyrénées-Atlantiques and leader of Résistons !; on the presidential ballot in 2017 and 2022. Declared on 7 December 2026 on Paris Première."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: cheve
+    name: "Joël Chevé"
+    party: "La France adulte"
+    bloc: other
+    status: declared
+    notes: "Physiotherapist from Granville (Manche); leads La France adulte and describes himself as apolitical."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: agnelli
+    name: "Philippe Agnelli"
+    party: "Réussir Ensemble !"
+    bloc: other
+    status: declared
+    notes: "President of Réussir Ensemble !; his party's website states that he is a candidate for the 2027 presidential election."
+    sources:
+      - url: "https://www.parti-reussirensemble.fr/"
+        date: 2027-01-01
+        note: "Undated campaign page; date is the date retrieved."
+  - id: martin_dupuy
+    name: "Martin Dupuy"
+    party: "Répop2027"
+    bloc: other
+    status: declared
+    notes: "Campaigns with Répop2027 for direct democracy; presents himself as neither left, right nor centre. His candidacy was already public by 24 November 2026; the exact declaration date is not established."
+    sources:
+      - url: "https://repop2027.fr/"
+        date: 2027-01-01
+        note: "Undated campaign page; date is the date retrieved."
+  - id: platret
+    name: "Gilles Platret"
+    party: "Divers droite (former Les Républicains)"
+    bloc: right
+    status: declared
+    declared_on: 2026-10-08
+    notes: "Mayor of Chalon-sur-Saône and former member of Les Républicains; declared on 8 October 2026."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746"
+        date: 2027-01-01
+  - id: lalanne
+    name: "Francis Lalanne"
+    party: "France Libre"
+    bloc: other
+    status: declared
+    notes: "Singer and political activist; announced his candidacy by a statement in August 2026."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: egger
+    name: "Clara Egger"
+    party: "Solution démocratique"
+    bloc: left
+    status: declared
+    notes: "Political scientist; cross-party candidate for Solution démocratique, advocating a constituent citizens' referendum. Also sought sponsorships for 2022 without obtaining enough."
+    sources:
+      - url: "https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746"
+        date: 2027-01-01
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: markovic
+    name: "Mira Markovic"
+    party: "Parti animaliste"
+    bloc: other
+    status: declared
+    declared_on: 2026-10-02
+    notes: "Co-founder of the Parti animaliste, which announced her candidacy on 2 October 2026; she describes it as a candidacy to give animals a voice."
+    sources:
+      - url: "https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746"
+        date: 2027-01-01
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: branco
+    name: "Juan Branco"
+    party: "Les Ruches"
+    bloc: far_left
+    status: declared
+    notes: "Lawyer and essayist; candidate for Les Ruches since December 2025."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: mikolajczak
+    name: "Antoine Mikolajczak"
+    party: "Équinoxe"
+    bloc: left
+    status: declared
+    notes: "Candidate for Équinoxe, listed among left-wing candidates by Linternaute."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: mlekuz
+    name: "Manolo Mlekuz"
+    party: "Trajectoire"
+    bloc: left
+    status: declared
+    notes: "Founder of Trajectoire; proposes a constituent assembly chosen by lot. At the end of 2026 he claimed about fifty sponsorship promises."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: collovati
+    name: "Christian Collovati"
+    party: "Le Peuple français"
+    bloc: other
+    status: declared
+    notes: "Candidate for Le Peuple français."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: durif
+    name: "Sylvain Durif"
+    party: "none (independent)"
+    bloc: other
+    status: declared
+    notes: "French web video creator and independent candidate."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: rohou
+    name: "Erwan Rohou"
+    party: "Mouvement écologiste indépendant"
+    bloc: other
+    status: declared
+    notes: "Engineer and candidate of the Mouvement écologiste indépendant; supports an ecology that is neither right nor left."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: billetdoux
+    name: "Augustin Billetdoux"
+    party: "none (independent)"
+    bloc: other
+    status: declared
+    notes: "Listed as a declared candidate without a party by LCP and Linternaute."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: legendre
+    name: "Jean-François Legendre"
+    party: "À nous maintenant"
+    bloc: other
+    status: declared
+    notes: "Former business owner from Riez; candidate for À nous maintenant, advocating participatory democracy."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: benoit_mathieu
+    name: "Benoît Mathieu"
+    party: "none (independent)"
+    bloc: other
+    status: declared
+    notes: "Independent citizen candidate touring France by bicycle since March 2026 to seek sponsorships."
+    sources:
+      - url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        date: 2026-12-30
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+  - id: dubuisson
+    name: "Emmanuel Dubuisson"
+    party: "La Paix pour les Français"
+    bloc: other
+    status: declared
+    notes: "Independent candidate campaigning under the banner La Paix pour les Français."
+    sources:
+      - url: "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+        date: 2027-01-01
+      - url: "https://dubuisson2027.fr/"
+        date: 2027-01-01
+        note: "Undated campaign page; date is the date retrieved."
+  - id: pierre_legrand
+    name: "Pierre Legrand"
+    party: "Citoyens souverains"
+    bloc: other
+    status: declared
+    notes: "RTL reported on 24 July 2026 that he announced his candidacy in a video; associated with the Citoyens souverains."
+    sources:
+      - url: "https://www.rtl.fr/actu/politique/presidentielle-2027-qui-est-pierre-legrand-le-candidat-qui-ne-contracte-pas-a-la-republique-7900657283"
+        date: 2026-07-24
 slots:
   - id: rn
     label: "Rassemblement national nominee"
@@ -530,3 +743,98 @@ slots:
     rationale: "Declared on 1 December 2026 in his own press release (Un Nouvel Espoir). First presidential run; no national-outlet report of the declaration found; 500 sponsorships not collected. Residual probability only, as for Sébastien Bonnal."
     options:
       - { run: [biaut], p: 0.02 }
+  - id: lassalle
+    label: "Jean Lassalle"
+    rationale: "Declared on 7 December 2026; previously on the presidential ballot in 2017 and 2022, but still needs 500 sponsorships. Own slot. The probability is a judgement call below Nicolas Dupont-Aignan (0.6, on the ballot in 2012, 2017 and 2022) and above François Asselineau (0.25, on the ballot in 2017 but not 2022)."
+    options:
+      - { run: [lassalle], p: 0.35 }
+  - id: cheve
+    label: "Joël Chevé"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [cheve], p: 0.02 }
+  - id: agnelli
+    label: "Philippe Agnelli"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [agnelli], p: 0.02 }
+  - id: martin_dupuy
+    label: "Martin Dupuy"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [martin_dupuy], p: 0.02 }
+  - id: platret
+    label: "Gilles Platret"
+    rationale: "Declared on 8 October 2026; sitting mayor, still needs 500 sponsorships. Own slot. The probability is a judgement call equal to Olivier Becht (0.1)."
+    options:
+      - { run: [platret], p: 0.1 }
+  - id: lalanne
+    label: "Francis Lalanne"
+    rationale: "Declared candidate and well-known public figure; still needs 500 sponsorships. Own slot. The probability is a judgement call below Teddy Riner (0.15) and above lesser-known citizen candidates (0.02)."
+    options:
+      - { run: [lalanne], p: 0.05 }
+  - id: egger
+    label: "Clara Egger"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [egger], p: 0.02 }
+  - id: markovic
+    label: "Mira Markovic"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [markovic], p: 0.02 }
+  - id: branco
+    label: "Juan Branco"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [branco], p: 0.02 }
+  - id: mikolajczak
+    label: "Antoine Mikolajczak"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [mikolajczak], p: 0.02 }
+  - id: mlekuz
+    label: "Manolo Mlekuz"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [mlekuz], p: 0.02 }
+  - id: collovati
+    label: "Christian Collovati"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [collovati], p: 0.02 }
+  - id: durif
+    label: "Sylvain Durif"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [durif], p: 0.02 }
+  - id: rohou
+    label: "Erwan Rohou"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [rohou], p: 0.02 }
+  - id: billetdoux
+    label: "Augustin Billetdoux"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [billetdoux], p: 0.02 }
+  - id: legendre
+    label: "Jean-François Legendre"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [legendre], p: 0.02 }
+  - id: benoit_mathieu
+    label: "Benoît Mathieu"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [benoit_mathieu], p: 0.02 }
+  - id: dubuisson
+    label: "Emmanuel Dubuisson"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [dubuisson], p: 0.02 }
+  - id: pierre_legrand
+    label: "Pierre Legrand"
+    rationale: "Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02)."
+    options:
+      - { run: [pierre_legrand], p: 0.02 }

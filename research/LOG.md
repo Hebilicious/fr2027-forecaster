@@ -2,6 +2,217 @@
 
 Dated entries for every assumption, parameter change, source added or dropped, and the reason. Newest first within a day.
 
+## 2027-01-01
+
+### Field: 2027-01-01-pierre-legrand-declares (via Grok Bot field_change `2027-01-01-pierre-legrand-declares`)
+
+Pierre Legrand is a declared candidate for the 2027 French presidential election (Citoyens souverains), as confirmed by RTL (24 July 2026).
+
+Added Pierre Legrand as a declared candidate in a new slot pierre_legrand with p 0.02, because the candidacy is confirmed by RTL (24 July 2026) and Pierre Legrand was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `pierre_legrand` (Pierre Legrand, other, declared) in slot `pierre_legrand` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027 : qui est Pierre Legrand, le candidat qui ne "contracte pas" à la République ?](https://www.rtl.fr/actu/politique/presidentielle-2027-qui-est-pierre-legrand-le-candidat-qui-ne-contracte-pas-a-la-republique-7900657283).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-dubuisson-declares (via Grok Bot field_change `2027-01-01-dubuisson-declares`)
+
+Emmanuel Dubuisson is a declared candidate for the 2027 French presidential election (La Paix pour les Français), as confirmed by Linternaute (1 January 2027) and his campaign website.
+
+Added Emmanuel Dubuisson as a declared candidate in a new slot dubuisson with p 0.02, because the candidacy is confirmed by Linternaute (1 January 2027) and his campaign website and Emmanuel Dubuisson was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `dubuisson` (Emmanuel Dubuisson, other, declared) in slot `dubuisson` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/), [Emmanuel DUBUISSON, candidat à l’élection présidentielle 2027 | La Paix pour les Français](https://dubuisson2027.fr/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-benoit-mathieu-declares (via Grok Bot field_change `2027-01-01-benoit-mathieu-declares`)
+
+Benoît Mathieu is a declared candidate for the 2027 French presidential election, as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Benoît Mathieu as a declared candidate in a new slot benoit_mathieu with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Benoît Mathieu was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `benoit_mathieu` (Benoît Mathieu, other, declared) in slot `benoit_mathieu` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-legendre-declares (via Grok Bot field_change `2027-01-01-legendre-declares`)
+
+Jean-François Legendre is a declared candidate for the 2027 French presidential election (À nous maintenant), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Jean-François Legendre as a declared candidate in a new slot legendre with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Jean-François Legendre was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `legendre` (Jean-François Legendre, other, declared) in slot `legendre` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-billetdoux-declares (via Grok Bot field_change `2027-01-01-billetdoux-declares`)
+
+Augustin Billetdoux is a declared candidate for the 2027 French presidential election, as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Augustin Billetdoux as a declared candidate in a new slot billetdoux with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Augustin Billetdoux was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `billetdoux` (Augustin Billetdoux, other, declared) in slot `billetdoux` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-rohou-declares (via Grok Bot field_change `2027-01-01-rohou-declares`)
+
+Erwan Rohou is a declared candidate for the 2027 French presidential election (Mouvement écologiste indépendant), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Erwan Rohou as a declared candidate in a new slot rohou with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Erwan Rohou was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `rohou` (Erwan Rohou, other, declared) in slot `rohou` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-durif-declares (via Grok Bot field_change `2027-01-01-durif-declares`)
+
+Sylvain Durif is a declared candidate for the 2027 French presidential election, as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Sylvain Durif as a declared candidate in a new slot durif with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Sylvain Durif was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `durif` (Sylvain Durif, other, declared) in slot `durif` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-collovati-declares (via Grok Bot field_change `2027-01-01-collovati-declares`)
+
+Christian Collovati is a declared candidate for the 2027 French presidential election (Le Peuple français), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Christian Collovati as a declared candidate in a new slot collovati with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Christian Collovati was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `collovati` (Christian Collovati, other, declared) in slot `collovati` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-mlekuz-declares (via Grok Bot field_change `2027-01-01-mlekuz-declares`)
+
+Manolo Mlekuz is a declared candidate for the 2027 French presidential election (Trajectoire), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Manolo Mlekuz as a declared candidate in a new slot mlekuz with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Manolo Mlekuz was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `mlekuz` (Manolo Mlekuz, left, declared) in slot `mlekuz` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-mikolajczak-declares (via Grok Bot field_change `2027-01-01-mikolajczak-declares`)
+
+Antoine Mikolajczak is a declared candidate for the 2027 French presidential election (Équinoxe), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Antoine Mikolajczak as a declared candidate in a new slot mikolajczak with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Antoine Mikolajczak was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `mikolajczak` (Antoine Mikolajczak, left, declared) in slot `mikolajczak` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-branco-declares (via Grok Bot field_change `2027-01-01-branco-declares`)
+
+Juan Branco is a declared candidate for the 2027 French presidential election (Les Ruches), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Juan Branco as a declared candidate in a new slot branco with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Juan Branco was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `branco` (Juan Branco, far_left, declared) in slot `branco` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2026-10-02-markovic-declares (via Grok Bot field_change `2026-10-02-markovic-declares`)
+
+Mira Markovic is a declared candidate for the 2027 French presidential election (Parti animaliste), as confirmed by CNews (1 January 2027) and LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Mira Markovic as a declared candidate in a new slot markovic with p 0.02, because the candidacy is confirmed by CNews (1 January 2027) and LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Mira Markovic was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `markovic` (Mira Markovic, other, declared) in slot `markovic` at p 0.02; `as_of` 2027-01-01.
+- Sources: [A 100 jours de la Présidentielle 2027, qui sont les candidats en lice ?](https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746), [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-egger-declares (via Grok Bot field_change `2027-01-01-egger-declares`)
+
+Clara Egger is a declared candidate for the 2027 French presidential election (Solution démocratique), as confirmed by CNews (1 January 2027) and LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Clara Egger as a declared candidate in a new slot egger with p 0.02, because the candidacy is confirmed by CNews (1 January 2027) and LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Clara Egger was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `egger` (Clara Egger, left, declared) in slot `egger` at p 0.02; `as_of` 2027-01-01.
+- Sources: [A 100 jours de la Présidentielle 2027, qui sont les candidats en lice ?](https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746), [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-lalanne-declares (via Grok Bot field_change `2027-01-01-lalanne-declares`)
+
+Francis Lalanne is a declared candidate for the 2027 French presidential election (France Libre), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Francis Lalanne as a declared candidate in a new slot lalanne with p 0.05, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Francis Lalanne was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate and well-known public figure; still needs 500 sponsorships. Own slot. The probability is a judgement call below Teddy Riner (0.15) and above lesser-known citizen candidates (0.02).
+
+- `config/candidates.yaml`: new candidate `lalanne` (Francis Lalanne, other, declared) in slot `lalanne` at p 0.05; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2026-10-08-platret-declares (via Grok Bot field_change `2026-10-08-platret-declares`)
+
+Gilles Platret is a declared candidate for the 2027 French presidential election (Divers droite (former Les Républicains)), as confirmed by LCP (updated 30 December 2026) and CNews (1 January 2027).
+
+Added Gilles Platret as a declared candidate in a new slot platret with p 0.1, because the candidacy is confirmed by LCP (updated 30 December 2026) and CNews (1 January 2027) and Gilles Platret was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared on 8 October 2026; sitting mayor, still needs 500 sponsorships. Own slot. The probability is a judgement call equal to Olivier Becht (0.1).
+
+- `config/candidates.yaml`: new candidate `platret` (Gilles Platret, right, declared) in slot `platret` at p 0.1; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [A 100 jours de la Présidentielle 2027, qui sont les candidats en lice ?](https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-martin-dupuy-declares (via Grok Bot field_change `2027-01-01-martin-dupuy-declares`)
+
+Martin Dupuy is a declared candidate for the 2027 French presidential election (Répop2027), as confirmed by his campaign website.
+
+Added Martin Dupuy as a declared candidate in a new slot martin_dupuy with p 0.02, because the candidacy is confirmed by his campaign website and Martin Dupuy was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `martin_dupuy` (Martin Dupuy, other, declared) in slot `martin_dupuy` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Répop2027 — Candidature à l’élection présidentielle de 2027](https://repop2027.fr/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-agnelli-declares (via Grok Bot field_change `2027-01-01-agnelli-declares`)
+
+Philippe Agnelli is a declared candidate for the 2027 French presidential election (Réussir Ensemble !), as confirmed by his party's website.
+
+Added Philippe Agnelli as a declared candidate in a new slot agnelli with p 0.02, because the candidacy is confirmed by his party's website and Philippe Agnelli was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `agnelli` (Philippe Agnelli, other, declared) in slot `agnelli` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Réussir Ensemble ! – Le parti citoyen pour 2027](https://www.parti-reussirensemble.fr/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2027-01-01-cheve-declares (via Grok Bot field_change `2027-01-01-cheve-declares`)
+
+Joël Chevé is a declared candidate for the 2027 French presidential election (La France adulte), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Joël Chevé as a declared candidate in a new slot cheve with p 0.02, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Joël Chevé was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared candidate with a minor campaign; 500 sponsorships still required. Own slot. The probability is a judgement call equal to the residual probability of Patrick Biaut and Sébastien Bonnal (0.02).
+
+- `config/candidates.yaml`: new candidate `cheve` (Joël Chevé, other, declared) in slot `cheve` at p 0.02; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
+### Field: 2026-12-07-lassalle-declares (via Grok Bot field_change `2026-12-07-lassalle-declares`)
+
+Jean Lassalle is a declared candidate for the 2027 French presidential election (Résistons !), as confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027).
+
+Added Jean Lassalle as a declared candidate in a new slot lassalle with p 0.35, because the candidacy is confirmed by LCP (updated 30 December 2026) and Linternaute (1 January 2027) and Jean Lassalle was missing from config/candidates.yaml. No accepted declaration event for this candidate is recorded in data/raw/events/. Declared on 7 December 2026; previously on the presidential ballot in 2017 and 2022, but still needs 500 sponsorships. Own slot. The probability is a judgement call below Nicolas Dupont-Aignan (0.6, on the ballot in 2012, 2017 and 2022) and above François Asselineau (0.25, on the ballot in 2017 but not 2022).
+
+- `config/candidates.yaml`: new candidate `lassalle` (Jean Lassalle, other, declared) in slot `lassalle` at p 0.35; `as_of` 2027-01-01.
+- Sources: [Présidentielle 2027: la liste des candidats déclarés et potentiels](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932), [Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l'année électorale débute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/).
+- Events: none.
+- Sent by Grok Bot fr2027 (checks-1, run `checks-2027-01-01T21:26Z`); checked and applied by the Live workflow.
+
 ## 2026-12-15
 
 ### Field: 2026-12-13-tondelier-withdraws (via Grok Bot field_change `2026-12-13-tondelier-withdraws`)
