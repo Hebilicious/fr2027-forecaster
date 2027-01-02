@@ -4953,73 +4953,165 @@ date,candidate_id,query,articles,total_articles,tone,total_tone,files,source_fil
 2026-12-29,tondelier,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Tondelier | Tondelier",0,8162,,-0.9835,96,data/raw/gdelt/2027-01-01.json
 2026-12-29,villepin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Dominique de Villepin | Villepin",2,8162,-0.8229,-0.9835,96,data/raw/gdelt/2027-01-01.json
 2026-12-29,zemmour,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Éric Zemmour | Zemmour",0,8162,,-0.9835,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,arthaud,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nathalie Arthaud | Arthaud",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,asselineau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Asselineau | Asselineau",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,attal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gabriel Attal | Attal",7,9257,0.7497,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,bardella,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jordan Bardella | Bardella",9,9257,-0.214,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,batho,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Delphine Batho",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,becht,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Becht",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,bertrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Xavier Bertrand",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,biaut,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Patrick Biaut | Biaut",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,bonnal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sébastien Bonnal",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,bouamrane,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Karim Bouamrane | Bouamrane",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,cazeneuve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bernard Cazeneuve | Cazeneuve",1,9257,-0.5102,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,dupont_aignan,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nicolas Dupont-Aignan | Dupont-Aignan",1,9257,-3.719,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,faure,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Faure",2,9257,0.1953,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,glucksmann,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Raphaël Glucksmann | Glucksmann",15,9257,-0.6452,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,guedj,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jérôme Guedj | Guedj",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,hollande,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Hollande | Hollande",21,9257,0.2047,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,kazib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Anasse Kazib | Kazib",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,labib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Selma Labib",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,lagarde,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christine Lagarde | Lagarde",1,9257,-1.7065,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,le_maire,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Le Maire",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,le_pen,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Le Pen | Le Pen",35,9257,-2.2501,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,lisnard,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: David Lisnard | Lisnard",70,9257,-1.0041,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,maurel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Maurel",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,melenchon,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-Luc Mélenchon | Mélenchon",33,9257,-2.3675,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,philippe,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Édouard Philippe",9,9257,-1.9229,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,philippot,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Florian Philippot | Philippot",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,polony,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Natacha Polony | Polony",1,9257,3.4272,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,retailleau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Retailleau | Retailleau",5,9257,-1.7129,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,riner,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Teddy Riner | Riner",18,9257,-1.446,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,roussel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Fabien Roussel | Roussel",1,9257,-2.381,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,royal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Ségolène Royal",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,ruffin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Ruffin | Ruffin",1,9257,0.0,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,tondelier,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Tondelier | Tondelier",7,9257,-1.4918,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,villepin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Dominique de Villepin | Villepin",7,9257,0.1683,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-30,zemmour,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Éric Zemmour | Zemmour",2,9257,0.3051,-0.9737,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,arthaud,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nathalie Arthaud | Arthaud",2,7346,1.1719,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,asselineau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Asselineau | Asselineau",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,attal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gabriel Attal | Attal",2,7346,-1.1822,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,bardella,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jordan Bardella | Bardella",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,batho,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Delphine Batho",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,becht,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Becht",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,bertrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Xavier Bertrand",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,biaut,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Patrick Biaut | Biaut",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,bonnal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sébastien Bonnal",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,bouamrane,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Karim Bouamrane | Bouamrane",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,cazeneuve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bernard Cazeneuve | Cazeneuve",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,dupont_aignan,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nicolas Dupont-Aignan | Dupont-Aignan",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,faure,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Faure",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,glucksmann,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Raphaël Glucksmann | Glucksmann",1,7346,-1.9048,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,guedj,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jérôme Guedj | Guedj",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,hollande,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Hollande | Hollande",11,7346,-0.0754,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,kazib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Anasse Kazib | Kazib",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,labib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Selma Labib",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,lagarde,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christine Lagarde | Lagarde",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,le_maire,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Le Maire",1,7346,-0.6787,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,le_pen,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Le Pen | Le Pen",15,7346,1.1609,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,lisnard,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: David Lisnard | Lisnard",6,7346,-1.0145,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,maurel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Maurel",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,melenchon,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-Luc Mélenchon | Mélenchon",5,7346,-4.453,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,philippe,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Édouard Philippe",4,7346,1.276,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,philippot,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Florian Philippot | Philippot",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,polony,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Natacha Polony | Polony",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,retailleau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Retailleau | Retailleau",2,7346,0.813,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,riner,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Teddy Riner | Riner",3,7346,-0.2856,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,roussel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Fabien Roussel | Roussel",1,7346,1.2987,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,royal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Ségolène Royal",3,7346,2.1354,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,ruffin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Ruffin | Ruffin",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,tondelier,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Tondelier | Tondelier",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,villepin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Dominique de Villepin | Villepin",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
-2026-12-31,zemmour,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Éric Zemmour | Zemmour",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-01.json
+2026-12-30,agnelli,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Philippe Agnelli | Agnelli",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,arthaud,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nathalie Arthaud | Arthaud",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,asselineau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Asselineau | Asselineau",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,attal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gabriel Attal | Attal",7,9257,0.7497,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,bardella,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jordan Bardella | Bardella",9,9257,-0.214,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,batho,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Delphine Batho",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,becht,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Becht",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,benoit_mathieu,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Benoît Mathieu",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,bertrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Xavier Bertrand",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,biaut,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Patrick Biaut | Biaut",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,billetdoux,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Augustin Billetdoux | Billetdoux",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,bonnal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sébastien Bonnal",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,bouamrane,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Karim Bouamrane | Bouamrane",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,branco,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Juan Branco | Branco",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,cazeneuve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bernard Cazeneuve | Cazeneuve",1,9257,-0.5102,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,cheve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Joël Chevé | Chevé",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,collovati,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christian Collovati | Collovati",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,dubuisson,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Dubuisson | Dubuisson",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,dupont_aignan,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nicolas Dupont-Aignan | Dupont-Aignan",1,9257,-3.719,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,durif,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sylvain Durif | Durif",1,9257,-0.7937,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,egger,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Clara Egger | Egger",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,faure,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Faure",2,9257,0.1953,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,glucksmann,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Raphaël Glucksmann | Glucksmann",15,9257,-0.6452,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,guedj,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jérôme Guedj | Guedj",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,hollande,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Hollande | Hollande",21,9257,0.2047,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,kazib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Anasse Kazib | Kazib",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,labib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Selma Labib",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,lagarde,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christine Lagarde | Lagarde",1,9257,-1.7065,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,lalanne,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Francis Lalanne | Lalanne",1,9257,1.0076,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,lassalle,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean Lassalle | Lassalle",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,le_maire,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Le Maire",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,le_pen,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Le Pen | Le Pen",35,9257,-2.2501,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,legendre,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-François Legendre",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,lisnard,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: David Lisnard | Lisnard",70,9257,-1.0041,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,markovic,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Mira Markovic",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,martin_dupuy,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Martin Dupuy",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,maurel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Maurel",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,melenchon,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-Luc Mélenchon | Mélenchon",33,9257,-2.3675,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,mikolajczak,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Antoine Mikolajczak | Mikolajczak",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,mlekuz,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Manolo Mlekuz | Mlekuz",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,philippe,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Édouard Philippe",9,9257,-1.9229,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,philippot,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Florian Philippot | Philippot",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,pierre_legrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Pierre Legrand",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,platret,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gilles Platret | Platret",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,polony,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Natacha Polony | Polony",1,9257,3.4272,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,retailleau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Retailleau | Retailleau",5,9257,-1.7129,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,riner,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Teddy Riner | Riner",18,9257,-1.446,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,rohou,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Erwan Rohou",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,roussel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Fabien Roussel | Roussel",1,9257,-2.381,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,royal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Ségolène Royal",0,9257,,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,ruffin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Ruffin | Ruffin",1,9257,0.0,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,tondelier,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Tondelier | Tondelier",7,9257,-1.4918,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,villepin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Dominique de Villepin | Villepin",7,9257,0.1683,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-30,zemmour,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Éric Zemmour | Zemmour",2,9257,0.3051,-0.9737,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,agnelli,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Philippe Agnelli | Agnelli",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,arthaud,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nathalie Arthaud | Arthaud",2,7346,1.1719,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,asselineau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Asselineau | Asselineau",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,attal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gabriel Attal | Attal",2,7346,-1.1822,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,bardella,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jordan Bardella | Bardella",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,batho,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Delphine Batho",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,becht,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Becht",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,benoit_mathieu,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Benoît Mathieu",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,bertrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Xavier Bertrand",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,biaut,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Patrick Biaut | Biaut",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,billetdoux,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Augustin Billetdoux | Billetdoux",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,bonnal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sébastien Bonnal",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,bouamrane,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Karim Bouamrane | Bouamrane",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,branco,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Juan Branco | Branco",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,cazeneuve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bernard Cazeneuve | Cazeneuve",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,cheve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Joël Chevé | Chevé",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,collovati,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christian Collovati | Collovati",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,dubuisson,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Dubuisson | Dubuisson",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,dupont_aignan,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nicolas Dupont-Aignan | Dupont-Aignan",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,durif,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sylvain Durif | Durif",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,egger,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Clara Egger | Egger",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,faure,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Faure",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,glucksmann,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Raphaël Glucksmann | Glucksmann",1,7346,-1.9048,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,guedj,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jérôme Guedj | Guedj",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,hollande,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Hollande | Hollande",11,7346,-0.0754,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,kazib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Anasse Kazib | Kazib",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,labib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Selma Labib",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,lagarde,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christine Lagarde | Lagarde",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,lalanne,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Francis Lalanne | Lalanne",2,7346,-0.5068,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,lassalle,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean Lassalle | Lassalle",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,le_maire,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Le Maire",1,7346,-0.6787,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,le_pen,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Le Pen | Le Pen",15,7346,1.1609,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,legendre,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-François Legendre",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,lisnard,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: David Lisnard | Lisnard",6,7346,-1.0145,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,markovic,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Mira Markovic",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,martin_dupuy,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Martin Dupuy",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,maurel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Maurel",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,melenchon,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-Luc Mélenchon | Mélenchon",5,7346,-4.453,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,mikolajczak,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Antoine Mikolajczak | Mikolajczak",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,mlekuz,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Manolo Mlekuz | Mlekuz",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,philippe,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Édouard Philippe",4,7346,1.276,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,philippot,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Florian Philippot | Philippot",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,pierre_legrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Pierre Legrand",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,platret,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gilles Platret | Platret",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,polony,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Natacha Polony | Polony",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,retailleau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Retailleau | Retailleau",2,7346,0.813,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,riner,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Teddy Riner | Riner",3,7346,-0.2856,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,rohou,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Erwan Rohou",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,roussel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Fabien Roussel | Roussel",1,7346,1.2987,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,royal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Ségolène Royal",3,7346,2.1354,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,ruffin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Ruffin | Ruffin",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,tondelier,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Tondelier | Tondelier",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,villepin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Dominique de Villepin | Villepin",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2026-12-31,zemmour,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Éric Zemmour | Zemmour",0,7346,,-0.8306,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,agnelli,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Philippe Agnelli | Agnelli",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,arthaud,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nathalie Arthaud | Arthaud",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,asselineau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Asselineau | Asselineau",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,attal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gabriel Attal | Attal",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,bardella,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jordan Bardella | Bardella",3,5742,-0.0825,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,batho,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Delphine Batho",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,becht,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Becht",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,benoit_mathieu,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Benoît Mathieu",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,bertrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Xavier Bertrand",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,biaut,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Patrick Biaut | Biaut",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,billetdoux,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Augustin Billetdoux | Billetdoux",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,bonnal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sébastien Bonnal",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,bouamrane,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Karim Bouamrane | Bouamrane",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,branco,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Juan Branco | Branco",1,5742,2.6365,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,cazeneuve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bernard Cazeneuve | Cazeneuve",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,cheve,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Joël Chevé | Chevé",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,collovati,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christian Collovati | Collovati",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,dubuisson,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Dubuisson | Dubuisson",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,dupont_aignan,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Nicolas Dupont-Aignan | Dupont-Aignan",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,durif,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Sylvain Durif | Durif",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,egger,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Clara Egger | Egger",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,faure,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Olivier Faure",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,glucksmann,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Raphaël Glucksmann | Glucksmann",3,5742,1.9441,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,guedj,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jérôme Guedj | Guedj",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,hollande,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Hollande | Hollande",2,5742,0.6892,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,kazib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Anasse Kazib | Kazib",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,labib,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Selma Labib",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,lagarde,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Christine Lagarde | Lagarde",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,lalanne,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Francis Lalanne | Lalanne",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,lassalle,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean Lassalle | Lassalle",2,5742,-6.7403,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,le_maire,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Le Maire",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,le_pen,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Le Pen | Le Pen",4,5742,-2.7698,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,legendre,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-François Legendre",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,lisnard,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: David Lisnard | Lisnard",8,5742,-1.2421,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,markovic,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Mira Markovic",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,martin_dupuy,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Martin Dupuy",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,maurel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Emmanuel Maurel",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,melenchon,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Jean-Luc Mélenchon | Mélenchon",5,5742,-2.0936,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,mikolajczak,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Antoine Mikolajczak | Mikolajczak",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,mlekuz,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Manolo Mlekuz | Mlekuz",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,philippe,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Édouard Philippe",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,philippot,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Florian Philippot | Philippot",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,pierre_legrand,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Pierre Legrand",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,platret,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Gilles Platret | Platret",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,polony,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Natacha Polony | Polony",1,5742,1.5957,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,retailleau,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Bruno Retailleau | Retailleau",2,5742,-2.6167,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,riner,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Teddy Riner | Riner",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,rohou,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Erwan Rohou",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,roussel,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Fabien Roussel | Roussel",1,5742,-3.014,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,royal,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Ségolène Royal",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,ruffin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: François Ruffin | Ruffin",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,tondelier,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Marine Tondelier | Tondelier",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,villepin,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Dominique de Villepin | Villepin",0,5742,,-0.6765,96,data/raw/gdelt/2027-01-02.json
+2027-01-01,zemmour,"GDELT GKG translation stream, srclc:fra, every file; title or URL slug: Éric Zemmour | Zemmour",1,5742,-1.3393,-0.6765,96,data/raw/gdelt/2027-01-02.json
